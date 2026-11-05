@@ -1,0 +1,636 @@
+{
+  "file": "04_ai_onboarding.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\session_menu\\04_ai_onboarding.md",
+  "block_count": 6,
+  "step_count": 24,
+  "total_reward": 64.0,
+  "avg_reward": 2.6666666666666665,
+  "illegal_repeat_rate": 0.125,
+  "type_mismatch_rate": 0.041666666666666664,
+  "blocks": [
+    {
+      "card_type": "titleCenterCard",
+      "step_count": 2,
+      "total_reward": 8.5,
+      "avg_reward": 4.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "0626 产品入职培训 · AI 笔记本入门",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "5 楼培训室 · 教练 周艾娃",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "commonStyleServiceListDesc",
+      "step_count": 9,
+      "total_reward": 8.881784197001252e-16,
+      "avg_reward": 9.868649107779169e-17,
+      "illegal_repeat_steps": 3,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.9962587356567383,
+          "reward": 5.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "3 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            2
+          ],
+          "pred_label": "desc",
+          "confidence": 1.0,
+          "reward": 5.4,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:入职练习手册, src:https://example.com/assets/onboarding-cover.png, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F入职练习手册.pdf&title=%E5%85%A5%E8%81%8C%E7%BB%83%E4%B9%A0%E6%89%8B%E5%86%8C",
+          "element_src": "https://example.com/assets/onboarding-cover.png",
+          "element_alt": "入职练习手册",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F入职练习手册.pdf&title=%E5%85%A5%E8%81%8C%E7%BB%83%E4%B9%A0%E6%89%8B%E5%86%8C",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "icon",
+          "confidence": 0.9669294357299805,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "title",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**请按页跟练**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.9495095014572144,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:入职练习手册, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F入职练习手册.pdf&title=%E5%85%A5%E8%81%8C%E7%BB%83%E4%B9%A0%E6%89%8B%E5%86%8C",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "入职练习手册",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F入职练习手册.pdf&title=%E5%85%A5%E8%81%8C%E7%BB%83%E4%B9%A0%E6%89%8B%E5%86%8C",
+          "action": [
+            0,
+            3
+          ],
+          "pred_label": "sync",
+          "confidence": 0.9999394416809082,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "3MB · 学习发展组发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.6523109674453735,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "icon",
+          "element_text": "📊",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "film",
+          "element_text": "label:签到表, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F签到表.xlsx&title=%E7%AD%BE%E5%88%B0%E8%A1%A8",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "签到表",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F签到表.xlsx&title=%E7%AD%BE%E5%88%B0%E8%A1%A8",
+          "action": [
+            0,
+            4
+          ],
+          "pred_label": "more",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "今天 8:40 更新",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 0.5536354184150696,
+          "reward": -0.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 10.5,
+      "avg_reward": 3.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "课堂转写",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "工作坊流程：新建笔记本、挂载制度文件，再让助手基于引用起草会议简报。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999880790710449,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:查看 AI 摘要, href:https://example.com/ai/summary",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "查看 AI 摘要",
+          "element_href": "https://example.com/ai/summary",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 11.5,
+      "avg_reward": 3.8333333333333335,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "实验清单",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:打开实操清单, href:https://example.com/lab/ai-notebook-checklist",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "打开实操清单",
+          "element_href": "https://example.com/lab/ai-notebook-checklist",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999666213989258,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "共 7 步 · 已完成 3 步",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "知识卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:事实锚定与幻觉, src:https://example.com/assets/kc-grounding.png, href:https://example.com/knowledge/grounding",
+          "element_src": "https://example.com/assets/kc-grounding.png",
+          "element_alt": "事实锚定与幻觉",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/grounding",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.9999997615814209,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:提示词脚手架, src:https://example.com/assets/kc-prompt-scaffold.png, href:https://example.com/knowledge/prompt-scaffold",
+          "element_src": "https://example.com/assets/kc-prompt-scaffold.png",
+          "element_alt": "提示词脚手架",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/prompt-scaffold",
+          "action": 5,
+          "pred_label": "topImage",
+          "confidence": 0.9998296499252319,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "preview",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "已生成 6 张卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 2,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 3,
+      "total_reward": 13.5,
+      "avg_reward": 4.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "课程回放",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:混合教室录制, src:https://example.com/assets/onboarding-replay.png, href:https://example.com/replay/onboarding-0626",
+          "element_src": "https://example.com/assets/onboarding-replay.png",
+          "element_alt": "混合教室录制",
+          "element_label": "",
+          "element_href": "https://example.com/replay/onboarding-0626",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.9999995231628418,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "68 分钟 · 已分章节",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null,
+  "image_label_fallback_enabled": true,
+  "image_label_fallback_corrections": 4
+}

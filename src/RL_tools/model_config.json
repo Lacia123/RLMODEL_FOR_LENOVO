@@ -1,0 +1,9 @@
+{
+  "xml_dir": "card_xml",
+  "model_path": "models/linear_model.json",
+  "model_type": "softmax",
+  "learning_rate": 0.1,
+  "epochs": 40,
+  "l2": 0.0001,
+  "seed": 0
+}

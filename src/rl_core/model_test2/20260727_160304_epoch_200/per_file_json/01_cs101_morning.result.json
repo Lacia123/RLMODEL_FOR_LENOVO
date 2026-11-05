@@ -1,0 +1,416 @@
+{
+  "file": "01_cs101_morning.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\schedule\\01_cs101_morning.md",
+  "block_count": 2,
+  "step_count": 13,
+  "total_reward": 37.0,
+  "avg_reward": 2.8461538461538463,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 20.5,
+      "avg_reward": 5.125,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "数据结构实验课",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:08:30 - 10:00, href:https://example.com/schedule/0830-1000",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "08:30 - 10:00",
+          "element_href": "https://example.com/schedule/0830-1000",
+          "action": 6,
+          "pred_label": "primaryAction",
+          "confidence": 0.9993047714233398,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "实验楼 B2-03",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 1.0,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "李伟老师",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 1.0,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 4.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "contentDisplayCard",
+      "step_count": 9,
+      "total_reward": 16.5,
+      "avg_reward": 1.8333333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "rating",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "2 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9977587461471558,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:链表热身课件, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "链表热身课件",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "action": 0,
+          "pred_label": "image",
+          "confidence": 0.9999990463256836,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "url",
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**请自带电脑并克隆 starter 仓库**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9942927360534668,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:链表热身, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "链表热身",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "action": 7,
+          "pred_label": "cta",
+          "confidence": 0.8825411796569824,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "6MB · 由李伟老师发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "subtitle",
+          "confidence": 0.9915879368782043,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 6,
+          "pred_label": "price",
+          "confidence": 0.9999502897262573,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "film",
+          "element_text": "label:实验清单, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "实验清单",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.9999743700027466,
+          "reward": -2.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "助教小陈 20 分钟前发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 1.0,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [
+              "time",
+              "short"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 2.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "image_with_entity_metadata"
+    }
+  ],
+  "labeled_md": "<confirmableCard>\n  <title>数据结构实验课</title>\n  <primaryAction href=\"https://example.com/schedule/0830-1000\">08:30 - 10:00</primaryAction>\n  <tag>实验楼 B2-03</tag>\n  <body>李伟老师</body>\n</confirmableCard>\n\n<contentDisplayCard>\n  <rating>相关文件</rating>\n  <tags>2 个相关文件</tags>\n  <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\"></image>\n  <tags>**请自带电脑并克隆 starter 仓库**</tags>\n  <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\">链表热身</cta>\n  <subtitle>6MB · 由李伟老师发送</subtitle>\n  <price>📄</price>\n  <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&amp;title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95\">实验清单</title>\n  <tags>助教小陈 20 分钟前发送</tags>\n</contentDisplayCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <confirmableCard>\n      <title>数据结构实验课</title>\n      <primaryAction href=\"https://example.com/schedule/0830-1000\">08:30 - 10:00</primaryAction>\n      <tag>实验楼 B2-03</tag>\n      <body>李伟老师</body>\n    </confirmableCard>\n\n    <contentDisplayCard>\n      <rating>相关文件</rating>\n      <tags>2 个相关文件</tags>\n      <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\"></image>\n      <tags>**请自带电脑并克隆 starter 仓库**</tags>\n      <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\">链表热身</cta>\n      <subtitle>6MB · 由李伟老师发送</subtitle>\n      <price>📄</price>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&amp;title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95\">实验清单</title>\n      <tags>助教小陈 20 分钟前发送</tags>\n    </contentDisplayCard>\n\n  </layout:column>\n</layout:root>\n"
+}

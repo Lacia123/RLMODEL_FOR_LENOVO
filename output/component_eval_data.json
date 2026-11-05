@@ -1,0 +1,192 @@
+[
+  {
+    "component": "summaryCard",
+    "example": "示例1: 默认纵向",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例2: 带图标",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例3: 横向布局 + 预览",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例4: 图标 + 预览",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例5: 上图 + 小按钮",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例6: 上图 + 宽按钮",
+    "error": "None"
+  },
+  {
+    "component": "summaryCard",
+    "example": "示例7: 背景图 + 宽按钮",
+    "error": "None"
+  },
+  {
+    "component": "pairedImageTextCard",
+    "example": "示例1: 带 label",
+    "error": "None"
+  },
+  {
+    "component": "pairedImageTextCard",
+    "example": "示例2: 不带 label",
+    "error": "None"
+  },
+  {
+    "component": "multiActionCard",
+    "example": "示例1: 标准",
+    "error": "None"
+  },
+  {
+    "component": "multiActionCard",
+    "example": "示例2: 带标题",
+    "error": "None"
+  },
+  {
+    "component": "multiActionCard",
+    "example": "示例3: 简洁",
+    "error": "None"
+  },
+  {
+    "component": "layeredActionCard",
+    "example": "示例1: 图标 + 双按钮",
+    "error": "None"
+  },
+  {
+    "component": "layeredActionCard",
+    "example": "示例2: 标签 + 单按钮",
+    "error": "None"
+  },
+  {
+    "component": "layeredActionCard",
+    "example": "示例3: 纯标题 + 单按钮",
+    "error": "None"
+  },
+  {
+    "component": "layeredActionCard",
+    "example": "示例4: 图标 + titleAccent + 单按钮",
+    "error": "None"
+  },
+  {
+    "component": "layeredActionCard",
+    "example": "示例5: 标签 + titleAccent + 双按钮",
+    "error": "None"
+  },
+  {
+    "component": "confirmableCard",
+    "example": "示例1: 左上图片 + 右上静态图标",
+    "error": "None"
+  },
+  {
+    "component": "confirmableCard",
+    "example": "示例2: 左上 tag + 右上可点击图标 + 底部按钮",
+    "error": "None"
+  },
+  {
+    "component": "confirmableCard",
+    "example": "示例3: 左上图片 + 正文 + 底部按钮",
+    "error": "None"
+  },
+  {
+    "component": "confirmableCard",
+    "example": "示例4: 左上 tag + 右上静态图标 + 底部按钮",
+    "error": "None"
+  },
+  {
+    "component": "heroCard",
+    "example": "示例1: 带封面图片 + 双 CTA",
+    "error": "None"
+  },
+  {
+    "component": "heroCard",
+    "example": "示例2: 无封面（渐变背景） + 双 CTA",
+    "error": "None"
+  },
+  {
+    "component": "heroCard",
+    "example": "示例3: 带 command 行（代码块）",
+    "error": "None"
+  },
+  {
+    "component": "heroCard",
+    "example": "示例4: 封面 + 仅 metrics（无 CTA）",
+    "error": "None"
+  },
+  {
+    "component": "titleCenterCard",
+    "example": "titleCenterCard",
+    "error": "None"
+  },
+  {
+    "component": "label",
+    "example": "示例1",
+    "error": "None"
+  },
+  {
+    "component": "label",
+    "example": "示例2: 带事件绑定，有跳转箭头",
+    "error": "None"
+  },
+  {
+    "component": "bannerImagePanel",
+    "example": "bannerImagePanel",
+    "error": "None"
+  },
+  {
+    "component": "textCard / textCenterCard",
+    "example": "示例1: 文本靠左，无副标题",
+    "error": "None"
+  },
+  {
+    "component": "textCard / textCenterCard",
+    "example": "示例2: 文本靠左，有副标题",
+    "error": "None"
+  },
+  {
+    "component": "textCard / textCenterCard",
+    "example": "示例3: 文本居中展示",
+    "error": "None"
+  },
+  {
+    "component": "commonStyleListItemRow",
+    "example": "commonStyleListItemRow",
+    "error": "None"
+  },
+  {
+    "component": "commonStyleList + commonStyleListItem",
+    "example": "commonStyleList + commonStyleListItem",
+    "error": "None"
+  },
+  {
+    "component": "commonStyleServiceList",
+    "example": "commonStyleServiceList",
+    "error": "None"
+  },
+  {
+    "component": "commonStyleServiceListDesc",
+    "example": "commonStyleServiceListDesc",
+    "error": "None"
+  },
+  {
+    "component": "commonStyleServiceListCompact",
+    "example": "commonStyleServiceListCompact",
+    "error": "None"
+  },
+  {
+    "component": "tableCommonStyle",
+    "example": "tableCommonStyle",
+    "error": "None"
+  }
+]

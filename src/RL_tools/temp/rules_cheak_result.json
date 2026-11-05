@@ -1,0 +1,824 @@
+{
+  "block_count": 13,
+  "blocks": [
+    {
+      "kind": "parsed_block",
+      "block_index": 1,
+      "block_tag": "card:bannerPanel",
+      "opening_tag": "<card:bannerPanel>",
+      "closing_tag": "</card:bannerPanel>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "今日股市信息"
+        },
+        {
+          "type": "paragraph",
+          "content": "🏷️ 数据更新时间：2025年4月5日 15:00（收盘后）"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 2,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "01"
+        },
+        {
+          "type": "h3",
+          "content": "📊 大盘概览"
+        },
+        {
+          "type": "paragraph",
+          "content": "实时行情与关键指标快照"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 3,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "02"
+        },
+        {
+          "type": "h3",
+          "content": "🔥 板块热度TOP5"
+        },
+        {
+          "type": "paragraph",
+          "content": "资金驱动下的结构性机会"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 4,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "chart",
+          "content": "| 板块 | 净流入（亿元） | 领涨个股 | 涨幅均值 |\n|------|----------------|------------|------------|\n| 半导体设备 | +42.6 | 中微公司 | +5.2% |\n| AI服务器 | +38.1 | 寒武纪 | +6.8% |\n| 创新药 | +29.3 | 恒瑞医药 | +4.1% |\n| 汽车智能化 | +25.7 | 德赛西威 | +5.9% |\n| 低空经济 | +21.4 | 万丰奥威 | +7.3% |",
+          "chart_type": "barh",
+          "title": "主力资金净流入TOP5",
+          "headers": [
+            "板块",
+            "净流入（亿元）",
+            "领涨个股",
+            "涨幅均值"
+          ],
+          "rows": [
+            [
+              "半导体设备",
+              "+42.6",
+              "中微公司",
+              "+5.2%"
+            ],
+            [
+              "AI服务器",
+              "+38.1",
+              "寒武纪",
+              "+6.8%"
+            ],
+            [
+              "创新药",
+              "+29.3",
+              "恒瑞医药",
+              "+4.1%"
+            ],
+            [
+              "汽车智能化",
+              "+25.7",
+              "德赛西威",
+              "+5.9%"
+            ],
+            [
+              "低空经济",
+              "+21.4",
+              "万丰奥威",
+              "+7.3%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "📌 **解读**：科技主线全面激活，半导体与AI硬件领涨；低空经济延续政策催化行情，单周涨幅居首。"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 5,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "03"
+        },
+        {
+          "type": "h3",
+          "content": "📰 政策与要闻速递"
+        },
+        {
+          "type": "paragraph",
+          "content": "影响市场的三则关键动态"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 6,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "🟢 国务院印发《人工智能赋能新型工业化专项行动方案》，明确2025年AI芯片国产化率目标达60%（今日发布）"
+        },
+        {
+          "type": "metrics",
+          "text": "🟢 工信部联合五部门启动智能网联汽车“车路云一体化”应用试点扩围，新增12城（昨日落地）"
+        },
+        {
+          "type": "metrics",
+          "text": "🟢 北交所优化新股申购机制，打新门槛下调至50万元，中签率预计提升30%（本周生效）"
+        },
+        {
+          "type": "metrics",
+          "text": "标签：政策驱动｜科技主线｜制度优化"
+        },
+        {
+          "type": "metrics",
+          "text": "⭐ **重要性**：高｜高｜中"
+        },
+        {
+          "type": "metrics",
+          "text": "✅ 查看详情"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 7,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "04"
+        },
+        {
+          "type": "h3",
+          "content": "📈 关键技术信号"
+        },
+        {
+          "type": "paragraph",
+          "content": "基于MACD/RSI/BOLL的多周期共振判断"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 8,
+      "block_tag": "card:headerCard",
+      "opening_tag": "<card:headerCard>",
+      "closing_tag": "</card:headerCard>",
+      "elements": [
+        {
+          "type": "h3",
+          "content": "上证综指（日线）"
+        },
+        {
+          "type": "chart",
+          "content": "| 日期 | MACD值 | 信号线 | RSI(14) | BOLL中轨 |\n|------|---------|----------|----------|-------------|\n| 4/1 | 0.21 | 0.18 | 48.6 | 3,012.4 |\n| 4/2 | 0.25 | 0.20 | 51.2 | 3,021.7 |\n| 4/3 | 0.29 | 0.23 | 54.7 | 3,028.9 |\n| 4/4 | 0.33 | 0.26 | 58.3 | 3,035.2 |\n| 4/5 | 0.37 | 0.29 | 61.5 | 3,042.7 |",
+          "chart_type": "line",
+          "title": "MACD & RSI双指标",
+          "headers": [
+            "日期",
+            "MACD值",
+            "信号线",
+            "RSI(14)",
+            "BOLL中轨"
+          ],
+          "rows": [
+            [
+              "4/1",
+              "0.21",
+              "0.18",
+              "48.6",
+              "3,012.4"
+            ],
+            [
+              "4/2",
+              "0.25",
+              "0.20",
+              "51.2",
+              "3,021.7"
+            ],
+            [
+              "4/3",
+              "0.29",
+              "0.23",
+              "54.7",
+              "3,028.9"
+            ],
+            [
+              "4/4",
+              "0.33",
+              "0.26",
+              "58.3",
+              "3,035.2"
+            ],
+            [
+              "4/5",
+              "0.37",
+              "0.29",
+              "61.5",
+              "3,042.7"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "content": "**MACD**：红柱持续放大，DIF上穿DEA形成金叉（第3日）\n**RSI**：突破50中轴并站稳60，未达超买区（70）\n**BOLL**：股价沿中轨稳步上行，布林带开口初现扩张迹象",
+          "items": [
+            "**MACD**：红柱持续放大，DIF上穿DEA形成金叉（第3日）",
+            "**RSI**：突破50中轴并站稳60，未达超买区（70）",
+            "**BOLL**：股价沿中轨稳步上行，布林带开口初现扩张迹象"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "📌 **结论**：短期技术面呈现「温和放量+动能增强+通道打开」三重确认，处于可操作窗口。"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 9,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "05"
+        },
+        {
+          "type": "h3",
+          "content": "⚖️ 市场温度计"
+        },
+        {
+          "type": "paragraph",
+          "content": "估值、情绪与流动性综合评估"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 10,
+      "block_tag": "card:bannerPanel",
+      "opening_tag": "<card:bannerPanel>",
+      "closing_tag": "</card:bannerPanel>",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "📈 **综合判断**：市场处于「估值安全、情绪修复、资金回补」三重改善阶段，但尚未进入过热区间。"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 11,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "06"
+        },
+        {
+          "type": "h3",
+          "content": "🧠 决策信号汇总"
+        },
+        {
+          "type": "paragraph",
+          "content": "模型输出与操作建议"
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 12,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "当前模型信号："
+        },
+        {
+          "type": "metrics",
+          "text": "**偏多（轻仓加码 / 关注科技主线）**"
+        },
+        {
+          "type": "metrics",
+          "text": "半导体设备板块连续5日资金净流入，且RSI突破60阈值"
+        },
+        {
+          "type": "metrics",
+          "text": "AI服务器概念成交额占全市场比重升至4.7%，创年内新高"
+        },
+        {
+          "type": "metrics",
+          "text": "北证50突破年线压制，小盘风格或迎来阶段性修复"
+        },
+        {
+          "type": "metrics",
+          "text": "📌 建议："
+        }
+      ]
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 13,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "**仓位管理**：权益类仓位可由60%适度提升至65%-70%；"
+        },
+        {
+          "type": "metrics",
+          "text": "**方向聚焦**：优先配置具备订单验证的半导体设备、AI服务器链；"
+        },
+        {
+          "type": "metrics",
+          "text": "**风险提示**：若上证综指单日放量跌破3,020点，需警惕短线获利回吐压力。"
+        },
+        {
+          "type": "metrics",
+          "text": "✅ 建议执行节点：下周一早盘前完成调仓确认"
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "kind": "raw_text",
+      "text": "\n   <eventCard>\n  <image src=\"https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&amp;w=1600&amp;auto=format&amp;fit=crop\"></image>\n</eventCard>\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 1,
+      "block_tag": "card:bannerPanel",
+      "opening_tag": "<card:bannerPanel>",
+      "closing_tag": "</card:bannerPanel>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "今日股市信息"
+        },
+        {
+          "type": "paragraph",
+          "content": "🏷️ 数据更新时间：2025年4月5日 15:00（收盘后）"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n<actionCard>\n  <title>全市场核心动向速览</title>\n  <description>涵盖大盘走势、板块轮动、资金流向、热点事件与技术信号五大维度，聚焦A股主要指数及关键标的。</description>\n</actionCard>\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 2,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "01"
+        },
+        {
+          "type": "h3",
+          "content": "📊 大盘概览"
+        },
+        {
+          "type": "paragraph",
+          "content": "实时行情与关键指标快照"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n<tableCard>\n  <table>\n| 指标 | 数值 | 日涨跌幅 | 5日趋势 |\n|------|------|-----------|------------|\n| 上证综指 | 3,042.68 | +0.82% | ↑↑↑ |\n| 深证成指 | 9,375.14 | +1.35% | ↑↑↑ |\n| 创业板指 | 1,826.93 | +1.97% | ↑↑↑ |\n| 北证50 | 984.32 | +2.41% | ↑↑↑ |\n| 两市成交额 | ¥1.28万亿 | +12.3% | 连续3日放量 |\n| 涨跌家数比 | 3,421 : 789 | — | 市场情绪显著回暖 |\n  </table>\n</tableCard>\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 3,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "02"
+        },
+        {
+          "type": "h3",
+          "content": "🔥 板块热度TOP5"
+        },
+        {
+          "type": "paragraph",
+          "content": "资金驱动下的结构性机会"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 4,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "chart",
+          "content": "| 板块 | 净流入（亿元） | 领涨个股 | 涨幅均值 |\n|------|----------------|------------|------------|\n| 半导体设备 | +42.6 | 中微公司 | +5.2% |\n| AI服务器 | +38.1 | 寒武纪 | +6.8% |\n| 创新药 | +29.3 | 恒瑞医药 | +4.1% |\n| 汽车智能化 | +25.7 | 德赛西威 | +5.9% |\n| 低空经济 | +21.4 | 万丰奥威 | +7.3% |",
+          "chart_type": "barh",
+          "title": "主力资金净流入TOP5",
+          "headers": [
+            "板块",
+            "净流入（亿元）",
+            "领涨个股",
+            "涨幅均值"
+          ],
+          "rows": [
+            [
+              "半导体设备",
+              "+42.6",
+              "中微公司",
+              "+5.2%"
+            ],
+            [
+              "AI服务器",
+              "+38.1",
+              "寒武纪",
+              "+6.8%"
+            ],
+            [
+              "创新药",
+              "+29.3",
+              "恒瑞医药",
+              "+4.1%"
+            ],
+            [
+              "汽车智能化",
+              "+25.7",
+              "德赛西威",
+              "+5.9%"
+            ],
+            [
+              "低空经济",
+              "+21.4",
+              "万丰奥威",
+              "+7.3%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "📌 **解读**：科技主线全面激活，半导体与AI硬件领涨；低空经济延续政策催化行情，单周涨幅居首。"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 5,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "03"
+        },
+        {
+          "type": "h3",
+          "content": "📰 政策与要闻速递"
+        },
+        {
+          "type": "paragraph",
+          "content": "影响市场的三则关键动态"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 6,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "🟢 国务院印发《人工智能赋能新型工业化专项行动方案》，明确2025年AI芯片国产化率目标达60%（今日发布）"
+        },
+        {
+          "type": "metrics",
+          "text": "🟢 工信部联合五部门启动智能网联汽车“车路云一体化”应用试点扩围，新增12城（昨日落地）"
+        },
+        {
+          "type": "metrics",
+          "text": "🟢 北交所优化新股申购机制，打新门槛下调至50万元，中签率预计提升30%（本周生效）"
+        },
+        {
+          "type": "metrics",
+          "text": "标签：政策驱动｜科技主线｜制度优化"
+        },
+        {
+          "type": "metrics",
+          "text": "⭐ **重要性**：高｜高｜中"
+        },
+        {
+          "type": "metrics",
+          "text": "✅ 查看详情"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 7,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "04"
+        },
+        {
+          "type": "h3",
+          "content": "📈 关键技术信号"
+        },
+        {
+          "type": "paragraph",
+          "content": "基于MACD/RSI/BOLL的多周期共振判断"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 8,
+      "block_tag": "card:headerCard",
+      "opening_tag": "<card:headerCard>",
+      "closing_tag": "</card:headerCard>",
+      "elements": [
+        {
+          "type": "h3",
+          "content": "上证综指（日线）"
+        },
+        {
+          "type": "chart",
+          "content": "| 日期 | MACD值 | 信号线 | RSI(14) | BOLL中轨 |\n|------|---------|----------|----------|-------------|\n| 4/1 | 0.21 | 0.18 | 48.6 | 3,012.4 |\n| 4/2 | 0.25 | 0.20 | 51.2 | 3,021.7 |\n| 4/3 | 0.29 | 0.23 | 54.7 | 3,028.9 |\n| 4/4 | 0.33 | 0.26 | 58.3 | 3,035.2 |\n| 4/5 | 0.37 | 0.29 | 61.5 | 3,042.7 |",
+          "chart_type": "line",
+          "title": "MACD & RSI双指标",
+          "headers": [
+            "日期",
+            "MACD值",
+            "信号线",
+            "RSI(14)",
+            "BOLL中轨"
+          ],
+          "rows": [
+            [
+              "4/1",
+              "0.21",
+              "0.18",
+              "48.6",
+              "3,012.4"
+            ],
+            [
+              "4/2",
+              "0.25",
+              "0.20",
+              "51.2",
+              "3,021.7"
+            ],
+            [
+              "4/3",
+              "0.29",
+              "0.23",
+              "54.7",
+              "3,028.9"
+            ],
+            [
+              "4/4",
+              "0.33",
+              "0.26",
+              "58.3",
+              "3,035.2"
+            ],
+            [
+              "4/5",
+              "0.37",
+              "0.29",
+              "61.5",
+              "3,042.7"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "content": "**MACD**：红柱持续放大，DIF上穿DEA形成金叉（第3日）\n**RSI**：突破50中轴并站稳60，未达超买区（70）\n**BOLL**：股价沿中轨稳步上行，布林带开口初现扩张迹象",
+          "items": [
+            "**MACD**：红柱持续放大，DIF上穿DEA形成金叉（第3日）",
+            "**RSI**：突破50中轴并站稳60，未达超买区（70）",
+            "**BOLL**：股价沿中轨稳步上行，布林带开口初现扩张迹象"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "📌 **结论**：短期技术面呈现「温和放量+动能增强+通道打开」三重确认，处于可操作窗口。"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 9,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "05"
+        },
+        {
+          "type": "h3",
+          "content": "⚖️ 市场温度计"
+        },
+        {
+          "type": "paragraph",
+          "content": "估值、情绪与流动性综合评估"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n<tableCard>\n  <table>\n| 维度 | 当前值 | 历史分位 | 信号 |\n|------|--------|------------|------|\n| 沪深300 PE(TTM) | 11.8x | 38% | 中性偏低 |\n| 全A股破净率 | 6.2% | 12% | 破净股减少，资产重估启动 |\n| 融资余额 | ¥1.52万亿 | 57% | 杠杆资金温和回升 |\n| 沪深300波动率（IV） | 16.3% | 41% | 风险偏好稳定抬升 |\n| 新发基金规模（周） | ¥286亿 | 63% | 增量资金回流提速 |\n  </table>\n</tableCard>\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 10,
+      "block_tag": "card:bannerPanel",
+      "opening_tag": "<card:bannerPanel>",
+      "closing_tag": "</card:bannerPanel>",
+      "elements": [
+        {
+          "type": "paragraph",
+          "content": "📈 **综合判断**：市场处于「估值安全、情绪修复、资金回补」三重改善阶段，但尚未进入过热区间。"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 11,
+      "block_tag": "card:minimalistChartCard",
+      "opening_tag": "<card:minimalistChartCard>",
+      "closing_tag": "</card:minimalistChartCard>",
+      "elements": [
+        {
+          "type": "h2",
+          "content": "06"
+        },
+        {
+          "type": "h3",
+          "content": "🧠 决策信号汇总"
+        },
+        {
+          "type": "paragraph",
+          "content": "模型输出与操作建议"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n<layout:row>\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 12,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "当前模型信号："
+        },
+        {
+          "type": "metrics",
+          "text": "**偏多（轻仓加码 / 关注科技主线）**"
+        },
+        {
+          "type": "metrics",
+          "text": "半导体设备板块连续5日资金净流入，且RSI突破60阈值"
+        },
+        {
+          "type": "metrics",
+          "text": "AI服务器概念成交额占全市场比重升至4.7%，创年内新高"
+        },
+        {
+          "type": "metrics",
+          "text": "北证50突破年线压制，小盘风格或迎来阶段性修复"
+        },
+        {
+          "type": "metrics",
+          "text": "📌 建议："
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n\n"
+    },
+    {
+      "kind": "parsed_block",
+      "block_index": 13,
+      "block_tag": "heroCard",
+      "opening_tag": "<heroCard>",
+      "closing_tag": "</heroCard>",
+      "elements": [
+        {
+          "type": "title",
+          "text": "**仓位管理**：权益类仓位可由60%适度提升至65%-70%；"
+        },
+        {
+          "type": "metrics",
+          "text": "**方向聚焦**：优先配置具备订单验证的半导体设备、AI服务器链；"
+        },
+        {
+          "type": "metrics",
+          "text": "**风险提示**：若上证综指单日放量跌破3,020点，需警惕短线获利回吐压力。"
+        },
+        {
+          "type": "metrics",
+          "text": "✅ 建议执行节点：下周一早盘前完成调仓确认"
+        }
+      ]
+    },
+    {
+      "kind": "raw_text",
+      "text": "\n</layout:row>\n\n    "
+    }
+  ],
+  "wrap_document_in_layout_column": true
+}

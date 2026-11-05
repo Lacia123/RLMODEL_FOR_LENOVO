@@ -1,0 +1,135 @@
+{
+  "technology": [
+    {
+      "title": "Cyberpunk City",
+      "image_url": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=1600&auto=format&fit=crop",
+      "description": "未来都市、霓虹灯、赛博朋克、蓝紫色调、雨夜街道"
+    },
+    {
+      "title": "AI Data Flow",
+      "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop",
+      "description": "人工智能、数据网络、抽象科技背景、神经网络"
+    },
+    {
+      "title": "Mechanical Tech",
+      "image_url": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?q=80&w=1600&auto=format&fit=crop",
+      "description": "机器人、工业科技、金属结构、未来工厂"
+    },
+    {
+      "title": "HUD Interface",
+      "image_url": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1600&auto=format&fit=crop",
+      "description": "HUD UI、未来界面、数字可视化、蓝色科技感"
+    },
+    {
+      "title": "Chip Circuit",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop",
+      "description": "CPU、电路板、电子元件、硬件科技"
+    },
+    {
+      "title": "Astronaut Space",
+      "image_url": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1600&auto=format&fit=crop",
+      "description": "宇宙探索、NASA风格、深空、未来感"
+    },
+    {
+      "title": "Blue Abstract Tech",
+      "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop",
+      "description": "蓝色粒子、科技背景、抽象数字空间"
+    },
+    {
+      "title": "VR Reality",
+      "image_url": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=1600&auto=format&fit=crop",
+      "description": "VR眼镜、元宇宙、沉浸式科技"
+    },
+    {
+      "title": "Hacker Code",
+      "image_url": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?q=80&w=1600&auto=format&fit=crop",
+      "description": "黑客、代码、终端、网络安全"
+    },
+    {
+      "title": "Future City Skyline",
+      "image_url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1600&auto=format&fit=crop",
+      "description": "高楼、夜景、未来城市、广角镜头"
+    }
+  ],
+  "lifestyle": [
+    {
+      "title": "Cafe Lifestyle",
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop",
+      "description": "咖啡、文艺、暖光、生活方式"
+    },
+    {
+      "title": "Home Office",
+      "image_url": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600&auto=format&fit=crop",
+      "description": "极简桌面、MacBook、自由职业"
+    },
+    {
+      "title": "City Commute",
+      "image_url": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=1600&auto=format&fit=crop",
+      "description": "都市生活、街头、现代城市"
+    },
+    {
+      "title": "Youth Social",
+      "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1600&auto=format&fit=crop",
+      "description": "年轻人聚会、夜晚、真实抓拍"
+    },
+    {
+      "title": "Night Convenience Store",
+      "image_url": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1600&auto=format&fit=crop",
+      "description": "深夜城市、霓虹灯、孤独感"
+    }
+  ],
+  "food": [
+    {
+      "title": "Steak Food",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1600&auto=format&fit=crop",
+      "description": "牛排、高级料理、电影级布光"
+    },
+    {
+      "title": "Sushi Japanese Food",
+      "image_url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1600&auto=format&fit=crop",
+      "description": "日料、寿司、暖色日系"
+    },
+    {
+      "title": "Coffee Cup",
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop",
+      "description": "咖啡、木桌、文艺感"
+    },
+    {
+      "title": "Burger Food",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1600&auto=format&fit=crop",
+      "description": "美式快餐、高饱和、美食摄影"
+    },
+    {
+      "title": "Dessert Cake",
+      "image_url": "https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1600&auto=format&fit=crop",
+      "description": "蛋糕、甜品、奶油、粉色系"
+    }
+  ],
+  "sports": [
+    {
+      "title": "Basketball Sport",
+      "image_url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop",
+      "description": "篮球比赛、运动抓拍"
+    },
+    {
+      "title": "Football Sport",
+      "image_url": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1600&auto=format&fit=crop",
+      "description": "足球场、冲刺、竞技"
+    },
+    {
+      "title": "Gym Workout",
+      "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop",
+      "description": "健身、力量训练、汗水"
+    },
+    {
+      "title": "Running Sport",
+      "image_url": "https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=1600&auto=format&fit=crop",
+      "description": "夜跑、速度感、运动摄影"
+    },
+    {
+      "title": "Swimming Pool",
+      "image_url": "https://images.unsplash.com/photo-1519315901367-f34ff9154487?q=80&w=1600&auto=format&fit=crop",
+      "description": "水下摄影、泳池、蓝色调"
+    }
+  ]
+}

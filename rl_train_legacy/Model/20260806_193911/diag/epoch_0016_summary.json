@@ -1,0 +1,1326 @@
+{
+  "epoch": 16,
+  "metrics": {
+    "avg_reward": 1.2718309859154928,
+    "steps": 142,
+    "avg_entropy": 0.18390536327066417,
+    "avg_logp": -0.1909164393871603,
+    "illegal_ratio": 0.18309859154929578,
+    "illegal_steps": 26,
+    "mask_blocked_ratio": 0.5099739809193409,
+    "mask_all_blocked_steps": 26,
+    "avg_changed_dims": 11.584507042253522,
+    "files": 5,
+    "blocks": 25
+  },
+  "aggregate": {
+    "illegal_by_card_etype_label_reason": {
+      "textCard|paragraph|text_subtitle|illegal_repeat": 15,
+      "textCard|icon|text_subtitle|illegal_repeat": 3,
+      "summaryCard|paragraph|command|type_mismatch": 3,
+      "textCard|quote|text_title|illegal_repeat": 2,
+      "textCard|h3|text_subtitle|illegal_repeat": 1,
+      "textCard|paragraph|text_title|illegal_repeat": 1,
+      "targetStatCard|paragraph|text|illegal_repeat": 1
+    },
+    "mask_all_by_card_etype": {
+      "textCard|paragraph": 16,
+      "textCard|icon": 3,
+      "summaryCard|paragraph": 3,
+      "textCard|quote": 2,
+      "textCard|h3": 1,
+      "targetStatCard|paragraph": 1
+    },
+    "illegal_by_file_card_etype_label": {
+      "02_contents_source_legend.md|textCard|paragraph|text_subtitle": 8,
+      "01_math_final_dashboard.md|textCard|paragraph|text_subtitle": 7,
+      "02_contents_source_legend.md|textCard|icon|text_subtitle": 3,
+      "03_functions_applications_notes.md|textCard|quote|text_title": 2,
+      "01_math_final_dashboard.md|textCard|h3|text_subtitle": 1,
+      "03_functions_applications_notes.md|summaryCard|paragraph|command": 1,
+      "03_functions_applications_notes.md|textCard|paragraph|text_title": 1,
+      "04_advanced_calculus_hero.md|summaryCard|paragraph|command": 1,
+      "04_advanced_calculus_hero.md|targetStatCard|paragraph|text": 1,
+      "05_showcase_media_blocks.md|summaryCard|paragraph|command": 1
+    },
+    "mask_all_by_file_card_etype": {
+      "02_contents_source_legend.md|textCard|paragraph": 8,
+      "01_math_final_dashboard.md|textCard|paragraph": 7,
+      "02_contents_source_legend.md|textCard|icon": 3,
+      "03_functions_applications_notes.md|textCard|quote": 2,
+      "01_math_final_dashboard.md|textCard|h3": 1,
+      "03_functions_applications_notes.md|summaryCard|paragraph": 1,
+      "03_functions_applications_notes.md|textCard|paragraph": 1,
+      "04_advanced_calculus_hero.md|summaryCard|paragraph": 1,
+      "04_advanced_calculus_hero.md|targetStatCard|paragraph": 1,
+      "05_showcase_media_blocks.md|summaryCard|paragraph": 1
+    },
+    "illegal_event_count": 26,
+    "mask_all_event_count": 26
+  },
+  "diag_events_truncated": 0,
+  "illegal_samples": [
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$a_n y^{(n)} + a_{n-1} y^{(n-1)} + \\cdots + a_1 y' + a_0 y = f(x)$$",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "where each $a_i$ is constant and $f(x)$ is a known forcing function.",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 5,
+      "ei": 5,
+      "et": "h3",
+      "ec": "Homogeneous Equations",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_title"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 6,
+      "ei": 6,
+      "et": "paragraph",
+      "ec": "When $f(x) = 0$, the equation is homogeneous. The general solution $y_h(x)$ comes from the characteristic equation:",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 7,
+      "ei": 7,
+      "et": "paragraph",
+      "ec": "$$a_n r^n + a_{n-1} r^{n-1} + \\cdots + a_1 r + a_0 = 0$$",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 8,
+      "ei": 8,
+      "et": "paragraph",
+      "ec": "**Distinct Real Roots:** $y_h(x) = C_1 e^{r_1 x} + \\cdots + C_n e^{r_n x}$",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 9,
+      "ei": 9,
+      "et": "paragraph",
+      "ec": "**Repeated Real Roots:** If $r$ has multiplicity $k$, include $e^{rx}$, $xe^{rx}$, up to $x^{k-1}e^{rx}$.",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 10,
+      "ei": 10,
+      "et": "paragraph",
+      "ec": "**Complex Conjugate Roots:** Include $e^{\\alpha x}\\cos(\\beta x)$ and $e^{\\alpha x}\\sin(\\beta x)$.",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -3.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Live classroom recording",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 4,
+      "ei": 4,
+      "et": "icon",
+      "ec": "🟣",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 5,
+      "ei": 5,
+      "et": "paragraph",
+      "ec": "Blackboard Photo",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 6,
+      "ei": 6,
+      "et": "paragraph",
+      "ec": "Board capture from lecture",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 7,
+      "ei": 7,
+      "et": "icon",
+      "ec": "🟠",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 8,
+      "ei": 8,
+      "et": "paragraph",
+      "ec": "Handwritten Note",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 9,
+      "ei": 9,
+      "et": "paragraph",
+      "ec": "Tablet ink export",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 10,
+      "ei": 10,
+      "et": "icon",
+      "ec": "🟢",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 11,
+      "ei": 11,
+      "et": "paragraph",
+      "ec": "Slide Card",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 12,
+      "ei": 12,
+      "et": "paragraph",
+      "ec": "Deck knowledge snippet",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 13,
+      "ei": 13,
+      "et": "paragraph",
+      "ec": "4 source types",
+      "label": "text_subtitle",
+      "label_idx": 1,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -3.5
+    },
+    {
+      "kind": "illegal",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 3,
+      "ei": 3,
+      "et": "quote",
+      "ec": "HANDWRITTEN INSIGHT",
+      "label": "text_title",
+      "label_idx": 0,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 4,
+      "ei": 4,
+      "et": "quote",
+      "ec": "Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (...",
+      "label": "text_title",
+      "label_idx": 0,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -3.5
+    },
+    {
+      "kind": "illegal",
+      "file": "03_functions_applications_notes.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+      "label": "command",
+      "label_idx": 8,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -0.7999999999999998
+    },
+    {
+      "kind": "illegal",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 3,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$$",
+      "label": "text_title",
+      "label_idx": 0,
+      "new_item": null,
+      "expected": [
+        "text_text"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -5.5
+    },
+    {
+      "kind": "illegal",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "summaryCard",
+      "bi": 0,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "<button>⬇ Export Full Wiki (PDF)</button>",
+      "label": "command",
+      "label_idx": 8,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -0.7999999999999998
+    },
+    {
+      "kind": "illegal",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "targetStatCard",
+      "bi": 4,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "<button>查看报告</button>",
+      "label": "text",
+      "label_idx": 2,
+      "new_item": null,
+      "expected": [
+        "caption",
+        "title"
+      ],
+      "mismatch_etype": "",
+      "ir": 1,
+      "tm": 0,
+      "mutex": 0,
+      "reason": "illegal_repeat",
+      "reward": -2.5
+    },
+    {
+      "kind": "illegal",
+      "file": "05_showcase_media_blocks.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+      "label": "command",
+      "label_idx": 8,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -0.7999999999999998
+    }
+  ],
+  "mask_all_blocked_samples": [
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$a_n y^{(n)} + a_{n-1} y^{(n-1)} + \\cdots + a_1 y' + a_0 y = f(x)$$",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "where each $a_i$ is constant and $f(x)$ is a known forcing function.",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 5,
+      "ei": 5,
+      "et": "h3",
+      "ec": "Homogeneous Equations",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 6,
+      "ei": 6,
+      "et": "paragraph",
+      "ec": "When $f(x) = 0$, the equation is homogeneous. The general solution $y_h(x)$ comes from the characteristic equation:",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 7,
+      "ei": 7,
+      "et": "paragraph",
+      "ec": "$$a_n r^n + a_{n-1} r^{n-1} + \\cdots + a_1 r + a_0 = 0$$",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 8,
+      "ei": 8,
+      "et": "paragraph",
+      "ec": "**Distinct Real Roots:** $y_h(x) = C_1 e^{r_1 x} + \\cdots + C_n e^{r_n x}$",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 9,
+      "ei": 9,
+      "et": "paragraph",
+      "ec": "**Repeated Real Roots:** If $r$ has multiplicity $k$, include $e^{rx}$, $xe^{rx}$, up to $x^{k-1}e^{rx}$.",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "01_math_final_dashboard.md",
+      "card": "textCard",
+      "bi": 5,
+      "si": 10,
+      "ei": 10,
+      "et": "paragraph",
+      "ec": "**Complex Conjugate Roots:** Include $e^{\\alpha x}\\cos(\\beta x)$ and $e^{\\alpha x}\\sin(\\beta x)$.",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Live classroom recording",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 4,
+      "ei": 4,
+      "et": "icon",
+      "ec": "🟣",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 5,
+      "ei": 5,
+      "et": "paragraph",
+      "ec": "Blackboard Photo",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 6,
+      "ei": 6,
+      "et": "paragraph",
+      "ec": "Board capture from lecture",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 7,
+      "ei": 7,
+      "et": "icon",
+      "ec": "🟠",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 8,
+      "ei": 8,
+      "et": "paragraph",
+      "ec": "Handwritten Note",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 9,
+      "ei": 9,
+      "et": "paragraph",
+      "ec": "Tablet ink export",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 10,
+      "ei": 10,
+      "et": "icon",
+      "ec": "🟢",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 11,
+      "ei": 11,
+      "et": "paragraph",
+      "ec": "Slide Card",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 12,
+      "ei": 12,
+      "et": "paragraph",
+      "ec": "Deck knowledge snippet",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "02_contents_source_legend.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 13,
+      "ei": 13,
+      "et": "paragraph",
+      "ec": "4 source types",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_subtitle",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 3,
+      "ei": 3,
+      "et": "quote",
+      "ec": "HANDWRITTEN INSIGHT",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_title",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 1,
+      "si": 4,
+      "ei": 4,
+      "et": "quote",
+      "ec": "Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (...",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_title",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "03_functions_applications_notes.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "preview": 1
+      },
+      "chosen": "command",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "03_functions_applications_notes.md",
+      "card": "textCard",
+      "bi": 3,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$$",
+      "blocked": 4,
+      "total": 4,
+      "open_labels": [],
+      "blocked_labels": [
+        "text_title",
+        "text_subtitle",
+        "text_text",
+        "cta"
+      ],
+      "used": {
+        "text_title": 1,
+        "text_subtitle": 1,
+        "text_text": 1
+      },
+      "chosen": "text_title",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "summaryCard",
+      "bi": 0,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "<button>⬇ Export Full Wiki (PDF)</button>",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "preview": 1
+      },
+      "chosen": "command",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "targetStatCard",
+      "bi": 4,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "<button>查看报告</button>",
+      "blocked": 5,
+      "total": 5,
+      "open_labels": [],
+      "blocked_labels": [
+        "subtitle",
+        "title",
+        "text",
+        "caption",
+        "button"
+      ],
+      "used": {
+        "subtitle": 1,
+        "title": 1,
+        "text": 1,
+        "caption": 1
+      },
+      "chosen": "text",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "05_showcase_media_blocks.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "preview": 1
+      },
+      "chosen": "command",
+      "new_item": null
+    }
+  ]
+}

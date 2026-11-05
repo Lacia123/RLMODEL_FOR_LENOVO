@@ -1,0 +1,36 @@
+# Slab 支持的 Markdown 元素（解析产出类型）
+
+本仓库 `src_slab/tools/markdown_parser.py` 会把 Markdown 解析为下列元素。
+生成训练语料时，**只能使用这些可解析写法**；不要发明解析器不认识的自定义标签。
+
+`---` / `***` 单独成行 → 水平分割线 `hr`，同时用作页面布局块分隔（与 expect 语料一致）。
+
+## 元素一览
+
+| type | 中文名 | Markdown 写法 | 说明 |
+|---|---|---|---|
+| h1–h6 | 标题 | `#` … `######` | 一块内层级清晰，避免跳级过多 |
+| paragraph | 普通段落 | 普通文本行 | 多行会按行拆成多个 paragraph |
+| focus_paragraph | 重点段落 | 整行 `**加粗文本**`（无换行） | 用于副标题/强调句 |
+| long_p | 长段落 | 去空白后 >120 字的段落 | 适合转写摘要、定义展开；短句不要硬凑 |
+| quote | 引用 | `> 引用内容` | 可选 |
+| code | 代码块 | ` ```lang ` 围栏 | 编程/命令场景使用 |
+| math | 块级公式 | `$$` … `$$` | 数学/物理公式 |
+| ul | 无序列表 | `- 项` / `* 项` | |
+| ol | 有序列表 | `1. 项` | |
+| image | 图片 | `![alt](src)` 或可点击 `[![alt](src)](href)` | 封面、示意图优先可点击图 |
+| film | 内部文档跳转 | `[文件名](ding://...)` | **仅** `ding:` 开头目标 |
+| button | 按钮/外链 | `[文字](https://...)` 或非 ding 目标；纯 URL 行也是 button | 操作 CTA、日程时段、摘要入口 |
+| table | 表格 | `\| a \| b \|` | |
+| chart | 图表 | `[chart:类型\|标题]` + 下一行起表格 | 如 bar/line |
+| icon | 图标行 | 单行纯 emoji/符号，长度 ≤6 | 如 `📄` `📊` |
+| hr | 分割线 | `---` | 布局分块 |
+
+## 已废弃 / 不要用
+- 不要期望产出独立 `link` 类型：普通 `[文字](url)` → `button`；`ding:` → `film`。
+- 不要写解析器未定义的扩展语法（除 `chart:` 与 `ding://` 约定外）。
+
+## 推荐组合（按场景）
+1. **今日日程短页**：h1 + button(时段) + paragraph(地点/老师) + hr + h2 + image(可点击封面) + focus_paragraph + film + icon + paragraph(meta)
+2. **课堂菜单长页**：h1 + paragraph(meta) + 多个 hr 分块；块内交替使用 h2、film、image、button、long_p/paragraph、icon；可选 ul/ol、table
+3. **知识点概念卡**：h1 + paragraph(类比) + 多个 button(操作) + hr + h2 + paragraph/long_p + button(术语 glossary) + image + math/code（按需）+ ul/ol（步骤）

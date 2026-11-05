@@ -1,0 +1,414 @@
+{
+  "file": "05_eigenvector.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\knowledge_card\\05_eigenvector.md",
+  "block_count": 4,
+  "step_count": 17,
+  "total_reward": 48.6,
+  "avg_reward": 2.8588235294117648,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.17647058823529413,
+  "blocks": [
+    {
+      "card_type": "multiActionCard",
+      "step_count": 5,
+      "total_reward": 15.0,
+      "avg_reward": 3.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "特征向量（Eigenvector）",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "label",
+          "confidence": 0.9999998807907104,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "把线性变换想象成一台「拉伸箭头」的机器：多数箭头会被旋转并改长度，但特征向量只变长或变短——方向仍落在同一条直线上。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "description",
+          "confidence": 0.8232983350753784,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:高亮, href:https://example.com/action/highlight",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "高亮",
+          "element_href": "https://example.com/action/highlight",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.999972939491272,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:重新生成, href:https://example.com/action/regenerate",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "重新生成",
+          "element_href": "https://example.com/action/regenerate",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.999025821685791,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "button",
+          "element_text": "label:收藏, href:https://example.com/action/save",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "收藏",
+          "element_href": "https://example.com/action/save",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.9973015189170837,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "核心定义",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "非零向量 v 满足 Av = λv，其中标量 λ 称为特征值。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 0.9974939823150635,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:特征值, href:https://example.com/glossary/eigenvalue",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "特征值",
+          "element_href": "https://example.com/glossary/eigenvalue",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 0.999907374382019,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "也可描述为线性映射 A 的「不变方向」。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 6,
+      "total_reward": 5.1,
+      "avg_reward": 0.85,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 3,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "直观理解：Av = λv",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:特征向量沿直线被拉伸, src:https://example.com/assets/eigenvector-stretch.png, href:https://example.com/learn/eigenvector",
+          "element_src": "https://example.com/assets/eigenvector-stretch.png",
+          "element_alt": "特征向量沿直线被拉伸",
+          "element_label": "",
+          "element_href": "https://example.com/learn/eigenvector",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.999997615814209,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "focus_paragraph",
+          "element_text": "**步骤清单：**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "li",
+          "element_text": "解 det(A − λI) = 0",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9980733394622803,
+          "reward": -2.8,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "mismatch_etype": "li",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "li",
+          "element_text": "对每个 λ，解 (A − λI)v = 0",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9997978806495667,
+          "reward": -2.8,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "mismatch_etype": "li",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "li",
+          "element_text": "排除零向量",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9996280670166016,
+          "reward": -1.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "mismatch_etype": "li",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "titleCenterCard",
+      "step_count": 2,
+      "total_reward": 8.5,
+      "avg_reward": 4.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "易错提醒",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "求出 λ 还不够。你仍需找到真正落在特征线上的零空间向量。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null
+}

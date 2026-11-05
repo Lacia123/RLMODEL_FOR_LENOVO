@@ -1,0 +1,1022 @@
+{
+  "file": "image_copy.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\expect\\image_copy.md",
+  "block_count": 10,
+  "step_count": 40,
+  "total_reward": 143.5,
+  "avg_reward": 3.5875,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.05,
+  "blocks": [
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 15.5,
+      "avg_reward": 5.166666666666667,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "0714 高等数学",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 0.9999953508377075,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "401 教室 · 张老师",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999991655349731,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "今日课堂材料：相关文件、转写摘要、知识卡片、智能相机与手写空间。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 5,
+      "total_reward": 15.2,
+      "avg_reward": 3.04,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "4 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:课件方案封面图, src:https://example.com/assets/courseware-cover.png, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6",
+          "element_src": "https://example.com/assets/courseware-cover.png",
+          "element_alt": "课件方案封面图",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.99986732006073,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**高效规划课堂课件与授课节奏**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9992088675498962,
+          "reward": -2.8,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "mismatch_etype": "focus_paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:高等数学课件, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "高等数学课件",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6",
+          "action": 2,
+          "pred_label": "commit",
+          "confidence": 0.9959104061126709,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "commonStyleServiceList",
+      "step_count": 3,
+      "total_reward": 12.700000000000001,
+      "avg_reward": 4.233333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            1,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 0.9999986886978149,
+          "reward": 5.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "film",
+          "element_text": "label:专利资料汇总, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FPatent_collection.docx&title=%E4%B8%93%E5%88%A9%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "专利资料汇总",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FPatent_collection.docx&title=%E4%B8%93%E5%88%A9%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB",
+          "action": [
+            1,
+            4
+          ],
+          "pred_label": "sync",
+          "confidence": 0.9999994039535522,
+          "reward": 2.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "Rebecca 一小时前发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            2
+          ],
+          "pred_label": "content",
+          "confidence": 0.999998927116394,
+          "reward": 3.9000000000000004,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -1.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "commonStyleServiceList",
+      "step_count": 3,
+      "total_reward": 12.700000000000001,
+      "avg_reward": 4.233333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "icon",
+          "element_text": "📊",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            1,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 0.9999986886978149,
+          "reward": 5.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "film",
+          "element_text": "label:LSM AI 实验笔记, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FLSM_AI_notebooks.xlsx&title=LSM%20AI%20%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "LSM AI 实验笔记",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FLSM_AI_notebooks.xlsx&title=LSM%20AI%20%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0",
+          "action": [
+            1,
+            4
+          ],
+          "pred_label": "sync",
+          "confidence": 0.9999994039535522,
+          "reward": 2.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "Maggie 于 7 月 18 日创建",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            2
+          ],
+          "pred_label": "content",
+          "confidence": 0.9999977350234985,
+          "reward": 3.9000000000000004,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -1.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "commonStyleServiceList",
+      "step_count": 3,
+      "total_reward": 12.700000000000001,
+      "avg_reward": 4.233333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            1,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 0.9999986886978149,
+          "reward": 5.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "film",
+          "element_text": "label:专利资料补充版, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FPatent_collection_2.docx&title=%E4%B8%93%E5%88%A9%E8%B5%84%E6%96%99%E8%A1%A5%E5%85%85%E7%89%88",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "专利资料补充版",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FPatent_collection_2.docx&title=%E4%B8%93%E5%88%A9%E8%B5%84%E6%96%99%E8%A1%A5%E5%85%85%E7%89%88",
+          "action": [
+            1,
+            4
+          ],
+          "pred_label": "sync",
+          "confidence": 0.9999994039535522,
+          "reward": 2.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "Rebecca 一小时前发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            2
+          ],
+          "pred_label": "content",
+          "confidence": 0.999998927116394,
+          "reward": 3.9000000000000004,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -1.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "titleCenterCard",
+      "step_count": 2,
+      "total_reward": 8.5,
+      "avg_reward": 4.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "图片资源",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "4 张图片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "转写摘要",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999996423721313,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "课堂转写已整理完成",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999996423721313,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "联想 AI Now 是一款面向个人与多设备场景的智能助手，能够自然融入学习、办公与内容整理流程，帮助用户提升信息获取、总结归纳与任务处理效率。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:查看 AI 摘要, href:https://example.com/ai/summary",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "查看 AI 摘要",
+          "element_href": "https://example.com/ai/summary",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 1.0,
+          "reward": 9.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 13.2,
+      "avg_reward": 3.3,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "智能相机",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:智能相机抓拍内容, src:https://example.com/assets/smart-camera-stack.png, href:https://example.com/smart-camera",
+          "element_src": "https://example.com/assets/smart-camera-stack.png",
+          "element_alt": "智能相机抓拍内容",
+          "element_label": "",
+          "element_href": "https://example.com/smart-camera",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.9999997615814209,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "自动整理拍摄内容并生成课堂材料索引。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "4 张图片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9990050196647644,
+          "reward": -1.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "pairedImageTextCard",
+      "step_count": 9,
+      "total_reward": 12.5,
+      "avg_reward": 1.3888888888888888,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "知识卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "primary_body",
+          "confidence": 0.9999639987945557,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "本节生成的两张知识卡",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "secondary_title",
+          "confidence": 0.9830777049064636,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "系统根据板书与课程内容自动整理知识卡，可继续扩展为完整的知识图谱。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.9985179305076599,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "image",
+          "element_text": "alt:复数根的对称之美知识卡, src:https://example.com/assets/knowledge-card-complex-roots.png, href:https://example.com/knowledge/complex-roots",
+          "element_src": "https://example.com/assets/knowledge-card-complex-roots.png",
+          "element_alt": "复数根的对称之美知识卡",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/complex-roots",
+          "action": 6,
+          "pred_label": "primary_image",
+          "confidence": 0.9999645948410034,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "secondary_image",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 4,
+          "element_type": "paragraph",
+          "element_text": "复数根的对称之美",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "content",
+          "confidence": 0.9965999722480774,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "围绕复数根的结构特点，帮助快速回顾本节概念重点。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "secondary_body",
+          "confidence": 0.9997676014900208,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "image",
+          "element_text": "alt:隐私边界主题知识卡, src:https://example.com/assets/knowledge-card-privacy.png, href:https://example.com/knowledge/privacy",
+          "element_src": "https://example.com/assets/knowledge-card-privacy.png",
+          "element_alt": "隐私边界主题知识卡",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/privacy",
+          "action": 3,
+          "pred_label": "primary_image",
+          "confidence": 0.9999455213546753,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "paragraph",
+          "element_text": "隐私边界主题卡",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "primary_title",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "展示概念拆解、案例提示与延伸阅读入口。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "label",
+          "confidence": 1.0,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 20.5,
+      "avg_reward": 5.125,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "手写空间",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:概率附加题手写笔记, src:https://example.com/assets/handwriting-probability.png, href:https://example.com/handwriting/probability",
+          "element_src": "https://example.com/assets/handwriting-probability.png",
+          "element_alt": "概率附加题手写笔记",
+          "element_label": "",
+          "element_href": "https://example.com/handwriting/probability",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.9999997615814209,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "概率附加题手写笔记，包含集合运算与维恩图草稿。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:查看笔记, href:https://example.com/handwriting/probability",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "查看笔记",
+          "element_href": "https://example.com/handwriting/probability",
+          "action": 2,
+          "pred_label": "commit",
+          "confidence": 0.9979119896888733,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null,
+  "image_label_fallback_enabled": true,
+  "image_label_fallback_corrections": 4
+}

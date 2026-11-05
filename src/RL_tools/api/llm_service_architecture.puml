@@ -1,0 +1,83 @@
+@startuml
+skinparam ActivityFontSize 11
+skinparam NoteFontSize 10
+skinparam monochrome true
+skinparam shadowing false
+skinparam maxMessageSize 220
+
+title LLM Markdown 生成：函数调用与各函数职责（llm_markdown_service 为主）
+
+start
+
+floating note left
+输入: LLMMarkdownGenerateRequest
+- intent / system_prompt
+- model, temperature, top_p, max_tokens
+- save_artifacts
+end note
+
+:generate_llm_markdown(request)\n--\n编排整条链路：校验、拼 prompt、调模型、\n清洗与校验正文、组 summary、可选落盘、\n封装 LLMMarkdownGenerateResponse;
+
+:_validate_request(request)\n--\n检查 intent 与 system_prompt 非空；\nmax_tokens 不小于 256；\n不满足则抛 ValueError;
+
+:uuid.uuid4().hex -> request_id\n--\n为本次请求生成唯一目录名与响应 request_id;
+
+partition "_build_prompt_bundle(request) -> PromptBundle" {
+
+  :_load_rule_library()  (lru_cache)\n--\n读 RULE_LIBRARY_FILE 全文；\n_parse_modes 抽「模式」块(代码/标题/元素序/适用意图/短语习惯等)；\n_parse_global_rules 抽写作约束；\n_parse_intent_preferences、_parse_document_mode_map；\n组装不可变 RuleLibrary;
+
+  :_load_prompt_sample_documents()\n--\n在 PROMPT_MD_DIR 下按 PROMPT_SAMPLE_MD_FILENAMES\n白名单读 md；超长按 MAX_PROMPT_SAMPLE_CHARS_PER_FILE 截断；\n用 document_mode_map 标 inferred_modes；\n得到 PromptSourceDocument 元组;
+
+  :_build_mode_metadata(library)\n--\n把 library.modes 逐项转成 dict 列表\n(含 code/title/element_sequence/usage/phrase_habits 等)\n供响应 prompt 字段与调试展示，\nreason 固定为「整体纳入 prompt」;
+
+  :_build_document_metadata(source_documents)\n--\n为每个样例文档生成 dict\n(name/path/excerpt 截断、inferred_modes、char_count 等)\n供响应展示，reason 为「选用 @md 样例纳入 prompt」;
+
+  :_build_expression_hints_from_library(library)\n--\n拼固定写作提示若干条，并追加 global_rules 前两条，\n上限 MAX_EXPRESSION_HINTS，用于引导模型排版与排比;
+
+  :_render_expression_learning_section(expression_hints)\n--\n生成「表达方式学习重点」段落字符串\n(无 hints 时给默认一句);
+
+  :再次 read RULE_LIBRARY_FILE + _render_rule_library_prompt(raw)\n--\n包一层「表达方式库」标题与说明，\n把规则库原文塞进 user prompt;
+
+  if (source_documents 非空?) then (是)
+    :_render_prompt_document_corpus(source_documents)\n--\n按篇输出「样例文档 N」标题、主用模式、\n字符数与正文，拼成 user prompt 中的语料段;
+  else (否)
+  endif
+
+  :拼接 user_prompt 多段文本 + PromptBundle(...)\n--\nsystem_prompt 取 request.system_prompt.strip()；\nuser 含任务说明、用户意图、表达学习、规则库、\n样例语料(若有)、global_rules 底线、最终输出要求;
+}
+
+:_call_qwen(prompt_bundle, request)\n--\n若未安装 openai 抛 RuntimeError；\n_resolve_runtime_config(lru_cache)：\n读 TOOLS2_LLM_API_KEY / BASE_URL / TIMEOUT_SECONDS\n(或硬编码兜底)，无 key 抛 RuntimeError；\nOpenAI 客户端 chat.completions.create(\nmodel/temperature/top_p/max_tokens,\nmessages=[system,user])；\n取 choices[0].message.content 为 response_text，\n空则抛 RuntimeError;
+
+:_normalize_markdown_response(response_text)\n--\nstrip；若整体被 markdown 或 md 代码围栏包住则去围栏，\n得到纯 Markdown 字符串;
+
+:_validate_generated_markdown(markdown)\n--\n空正文 -> errors；\n否则统计 chart 行与表格分隔行，\nchart 多于表分隔则 warning；\n无 ---、无 # 标题、长度过短等给对应 warnings；\n返回含 errors 与 warnings 两列表的字典;
+
+:prompt_bundle.to_payload()\n--\n把 PromptBundle 序列化为 dict\n(system_prompt/user_prompt/matched_modes 等)\n写入响应 prompt 字段;
+
+if (save_artifacts 为假?) then (是)
+  :追加 warning\n「当前未保存流程产物到 workspace」;
+else (否)
+endif
+
+:构建 summary 字典\n--\n再次 _resolve_runtime_config().base_url；\nmatched_mode/example/hint 数量；\n_count_blocks(markdown)：按 --- 切分非空块数(无则 1)；\n正则统计 chart 行数、has_table；\nvalidation 是否通过与 errors/warnings 列表;
+
+if (save_artifacts 为真?) then (是)
+  :_prepare_workspace(request_id)  (service.py)\n--\n在 api/workspace 下建 request_id 目录及\ninput/step3_rule/step3_model 子目录，\n并清理超出上限的旧 workspace;
+  :写入四文件到 workspace 根目录\n--\nllm_prompt.json：prompt_payload；\nllm_markdown_output.md：清洗后 markdown；\nllm_raw_response.txt：模型原始字符串；\nllm_summary.json：summary 字典;
+  :paths 补充 workspace_root 与各文件路径;
+else (否)
+endif
+
+:duration_ms = (perf_counter 差值) 毫秒;
+
+:return LLMMarkdownGenerateResponse\n--\nconfig 含 intent/save_artifacts/model 等\n及 _resolve_runtime_config().timeout_seconds；\noutputs.markdown 与 raw_response_text；\nerrors 来自 validation.errors；\nwarnings 含未落盘提示与 validation.warnings;
+
+floating note right
+输出: LLMMarkdownGenerateResponse
+request_id / config / prompt / summary /
+outputs / paths / errors / warnings / duration_ms
+end note
+
+stop
+
+@enduml

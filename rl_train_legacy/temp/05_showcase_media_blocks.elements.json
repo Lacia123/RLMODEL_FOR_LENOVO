@@ -1,0 +1,127 @@
+{
+  "file": "05_showcase_media_blocks.md",
+  "source_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\05_showcase_media_blocks.md",
+  "blocks_count": 4,
+  "blocks": [
+    {
+      "block_index": 0,
+      "card_type": "showcaseCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "🖼 Smart Camera",
+          "content": "🖼 Smart Camera"
+        },
+        {
+          "id": "image_1",
+          "type": "image",
+          "alt": "板书文档拍图",
+          "src": "https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&h=700",
+          "content": "alt:板书文档拍图, src:https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&h=700"
+        },
+        {
+          "id": "image_2",
+          "type": "image",
+          "alt": "课堂数据图表",
+          "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+          "content": "alt:课堂数据图表, src:https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "4 Images",
+          "content": "4 Images"
+        }
+      ]
+    },
+    {
+      "block_index": 1,
+      "card_type": "showcaseCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "📂 Knowledge card",
+          "content": "📂 Knowledge card"
+        },
+        {
+          "id": "image_1",
+          "type": "image",
+          "alt": "The Perfect Symmetry of Complex Roots",
+          "src": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&h=700",
+          "content": "alt:The Perfect Symmetry of Complex Roots, src:https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&h=700"
+        },
+        {
+          "id": "image_2",
+          "type": "image",
+          "alt": "Article 1: The Soul of Privacy",
+          "src": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&h=700",
+          "content": "alt:Article 1: The Soul of Privacy, src:https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&h=700"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "12 cards generated",
+          "content": "12 cards generated"
+        }
+      ]
+    },
+    {
+      "block_index": 2,
+      "card_type": "summaryCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "✏️ Handwriting space",
+          "content": "✏️ Handwriting space"
+        },
+        {
+          "id": "image_1",
+          "type": "image",
+          "alt": "手写集合运算与德摩根律笔记",
+          "src": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&h=900",
+          "content": "alt:手写集合运算与德摩根律笔记, src:https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&h=900"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Union · Intersection · De-Morgan's Law",
+          "content": "Union · Intersection · De-Morgan's Law"
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+          "content": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$"
+        }
+      ]
+    },
+    {
+      "block_index": 3,
+      "card_type": "textCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "📝 Transcription",
+          "content": "📝 Transcription"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Lenovo AI Now is a cutting-edge personal AI assistant developed by Lenovo, aiming to revolutionize the way users interact with their PCs.",
+          "content": "Lenovo AI Now is a cutting-edge personal AI assistant developed by Lenovo, aiming to revolutionize the way users interact with their PCs."
+        },
+        {
+          "id": "button_1",
+          "type": "button",
+          "label": "✦ View AI Summary",
+          "href": "https://example.com/ai/summary",
+          "content": "label:✦ View AI Summary, href:https://example.com/ai/summary"
+        }
+      ]
+    }
+  ]
+}

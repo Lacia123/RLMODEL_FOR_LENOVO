@@ -1,0 +1,30 @@
+{
+  "model_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\model2_epoch_150.pth",
+  "model_tag": "20260806_200254_epoch_150",
+  "data_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep",
+  "output_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\preview_epoch_150",
+  "device": "cpu",
+  "deterministic": true,
+  "tested_files": 5,
+  "grand_steps": 142,
+  "grand_total_reward": 492.3,
+  "grand_avg_reward": 3.4669014084507044,
+  "grand_illegal_repeat_rate": 0.0,
+  "grand_type_mismatch_rate": 0.028169014084507043,
+  "skipped_blocks": 0,
+  "per_file_json_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\preview_epoch_150\\per_file_json",
+  "per_file_psuip_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\preview_epoch_150\\psuip",
+  "per_file_labeled_md_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\preview_epoch_150\\labeled_md",
+  "skip_illegal_elements_in_psuip": false,
+  "images_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_200254\\preview_epoch_150\\images",
+  "screenshot_ok_count": 5,
+  "screenshot_fail_count": 0,
+  "screenshot_ok_files": [
+    "01_math_final_dashboard.png",
+    "02_contents_source_legend.png",
+    "03_functions_applications_notes.png",
+    "04_advanced_calculus_hero.png",
+    "05_showcase_media_blocks.png"
+  ],
+  "screenshot_fail_files": []
+}

@@ -1,0 +1,656 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\项目进展报告.md",
+  "element_count": 84,
+  "type_counts": {
+    "h6": 1,
+    "hr": 16,
+    "h2": 4,
+    "h3": 10,
+    "paragraph": 39,
+    "link": 4,
+    "h4": 2,
+    "image": 1,
+    "h1": 2,
+    "chart": 3,
+    "icon": 1,
+    "table": 1
+  },
+  "elements": [
+    {
+      "id": "h6_1",
+      "type": "h6",
+      "text": "报告起止时间：2025年9月29日-2025年10月5日",
+      "content": "报告起止时间：2025年9月29日-2025年10月5日"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "项目小结",
+      "content": "项目小结"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "数据来源gitlab & 项目跟踪表",
+      "content": "数据来源gitlab & 项目跟踪表"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "需求新增情况",
+      "content": "需求新增情况"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "数据来源：gitlab",
+      "content": "数据来源：gitlab"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "本周gitlab新增需求共34个",
+      "content": "本周gitlab新增需求共34个"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "其中AIOS群组新增需求20个，AIGUI群组新增需求14个",
+      "content": "其中AIOS群组新增需求20个，AIGUI群组新增需求14个"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "研发进展情况",
+      "content": "研发进展情况"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "数据来源：项目跟踪表",
+      "content": "数据来源：项目跟踪表"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "其中已完成交付的需求35个，未完成/进行中的需求5个",
+      "content": "其中已完成交付的需求35个，未完成/进行中的需求5个"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "本周进入项目研发阶段需求**共40个**",
+      "content": "本周进入项目研发阶段需求**共40个**"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "周新增需求情况分析",
+      "content": "周新增需求情况分析"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "数据来源gitlab",
+      "content": "数据来源gitlab"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "gitlab数据统计",
+      "content": "gitlab数据统计"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "新增需求统计",
+      "content": "新增需求统计"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "📅 2025年9月29日-2025年10月5日",
+      "content": "📅 2025年9月29日-2025年10月5日"
+    },
+    {
+      "id": "link_1",
+      "type": "link",
+      "label": "产品需求输出",
+      "href": "https://example.com/promo",
+      "content": "label:产品需求输出, href:https://example.com/promo"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "Groups-all",
+      "content": "Groups-all"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "周新增",
+      "content": "周新增"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "⭐",
+      "content": "⭐"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "新增34个Epic",
+      "content": "新增34个Epic"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "Groups-AIGUI",
+      "content": "Groups-AIGUI"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "周新增",
+      "content": "周新增"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "⭐",
+      "content": "⭐"
+    },
+    {
+      "id": "h4_1",
+      "type": "h4",
+      "text": "新增需求14个",
+      "content": "新增需求14个"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "需求总数量/location>",
+      "content": "需求总数量/location>"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "新增13个Epic",
+      "content": "新增13个Epic"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h3_7",
+      "type": "h3",
+      "text": "Groups-AIOS",
+      "content": "Groups-AIOS"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "周新增",
+      "content": "周新增"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "⭐",
+      "content": "⭐"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "新20个Epic",
+      "content": "新20个Epic"
+    },
+    {
+      "id": "hr_9",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_8",
+      "type": "h3",
+      "text": "周需求完成情况分析",
+      "content": "周需求完成情况分析"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "数据来源项目跟踪表",
+      "content": "数据来源项目跟踪表"
+    },
+    {
+      "id": "hr_10",
+      "type": "hr"
+    },
+    {
+      "id": "h3_9",
+      "type": "h3",
+      "text": "周需求交付",
+      "content": "周需求交付"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "87.50%",
+      "content": "87.50%"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "需求整体完成率",
+      "content": "需求整体完成率"
+    },
+    {
+      "id": "hr_11",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "⚙ 操作系统基座部门",
+      "content": "⚙ 操作系统基座部门"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "周完成需求11个；共14个",
+      "content": "周完成需求11个；共14个"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "84.01%",
+      "content": "84.01%"
+    },
+    {
+      "id": "link_2",
+      "type": "link",
+      "label": "需求完成度84.01%",
+      "href": "https://example.com/monitor",
+      "content": "label:需求完成度84.01%, href:https://example.com/monitor"
+    },
+    {
+      "id": "hr_12",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "📊 数据智能体验部门",
+      "content": "📊 数据智能体验部门"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "周完成需求13个；共14个",
+      "content": "周完成需求13个；共14个"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "92.85%",
+      "content": "92.85%"
+    },
+    {
+      "id": "link_3",
+      "type": "link",
+      "label": " 需求完成度 92.85%",
+      "href": "https://example.com/monitor",
+      "content": "label: 需求完成度 92.85%, href:https://example.com/monitor"
+    },
+    {
+      "id": "hr_13",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "🛠 服务生成与组装部门",
+      "content": "🛠 服务生成与组装部门"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "周完成需求11个；共13个",
+      "content": "周完成需求11个；共13个"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "84.61%",
+      "content": "84.61%"
+    },
+    {
+      "id": "link_4",
+      "type": "link",
+      "label": " 需求完成度84.61%",
+      "href": "https://example.com/monitor",
+      "content": "label: 需求完成度84.61%, href:https://example.com/monitor"
+    },
+    {
+      "id": "hr_14",
+      "type": "hr"
+    },
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/r9z5w6y27nmhyr2yi0ptnzn3614rb37k20251210175146312.png",
+      "content": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/r9z5w6y27nmhyr2yi0ptnzn3614rb37k20251210175146312.png"
+    },
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "**3.2 需求完成情况分析**",
+      "content": "**3.2 需求完成情况分析**"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "**105版本测试完成, 暂不上线，共2个epic**：【输入框】【功能逻辑实现】新会话创建与消息发送、【任务下发】基于新接口格式封装下发任务。",
+      "content": "**105版本测试完成, 暂不上线，共2个epic**：【输入框】【功能逻辑实现】新会话创建与消息发送、【任务下发】基于新接口格式封装下发任务。"
+    },
+    {
+      "id": "paragraph_35",
+      "type": "paragraph",
+      "text": "**随系统OTA，共1个epic**：【系统设置-关于此系统】增加OS版本展示。",
+      "content": "**随系统OTA，共1个epic**：【系统设置-关于此系统】增加OS版本展示。"
+    },
+    {
+      "id": "paragraph_36",
+      "type": "paragraph",
+      "text": "**服务生成&组装模块存在大量未完成任务，需重点关注**，当前仅完成1个需求，剩余30个待处理。",
+      "content": "**服务生成&组装模块存在大量未完成任务，需重点关注**，当前仅完成1个需求，剩余30个待处理。"
+    },
+    {
+      "id": "paragraph_37",
+      "type": "paragraph",
+      "text": "**操作系统基座与数据智能&用户体验已基本完成**，无明显阻塞项。",
+      "content": "**操作系统基座与数据智能&用户体验已基本完成**，无明显阻塞项。"
+    },
+    {
+      "id": "hr_15",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_10",
+      "type": "h3",
+      "text": "研发质量分析",
+      "content": "研发质量分析"
+    },
+    {
+      "id": "paragraph_38",
+      "type": "paragraph",
+      "text": "数据来源gitlab",
+      "content": "数据来源gitlab"
+    },
+    {
+      "id": "h4_2",
+      "type": "h4",
+      "text": "**Open-bug变化趋势及各团队占比**",
+      "content": "**Open-bug变化趋势及各团队占比**"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "line",
+      "title": "近4周Open-bug变化趋势",
+      "headers": [
+        "品牌",
+        "新增bug"
+      ],
+      "rows": [
+        [
+          "9月29日-10月5日",
+          "56"
+        ],
+        [
+          "10月6日-10月12日",
+          "47"
+        ],
+        [
+          "10月13日-10月19日",
+          "58"
+        ],
+        [
+          "10月20日-10月27日",
+          "61"
+        ]
+      ],
+      "content": "| 品牌 | 新增bug |\n|------|----------|\n| 9月29日-10月5日 | 56 |\n| 10月6日-10月12日 | 47 |\n| 10月13日-10月19日 | 58 |\n| 10月20日-10月27日 | 61 |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "各团队Open-bug占比",
+      "headers": [
+        "品牌",
+        "open bug"
+      ],
+      "rows": [
+        [
+          "服务生成与组装",
+          "32"
+        ],
+        [
+          "操作系统基座",
+          "11"
+        ],
+        [
+          "数据智能&用户体验",
+          "17"
+        ],
+        [
+          "战略运营",
+          "1"
+        ]
+      ],
+      "content": "| 品牌 | open bug |\n|------|----------|\n| 服务生成与组装 | 32 |\n| 操作系统基座 | 11 |\n| 数据智能&用户体验 | 17 |\n| 战略运营 | 1 |"
+    },
+    {
+      "id": "chart_3",
+      "type": "chart",
+      "chart_type": "barh",
+      "title": "Open-bug Top5",
+      "headers": [
+        "品牌",
+        "open bug"
+      ],
+      "rows": [
+        [
+          "张子键",
+          "9"
+        ],
+        [
+          "丁波",
+          "8"
+        ],
+        [
+          "赵敏强",
+          "7"
+        ],
+        [
+          "李晋豪",
+          "5"
+        ],
+        [
+          "王行健",
+          "4"
+        ]
+      ],
+      "content": "| 品牌 | open bug |\n|------|----------|\n| 张子键 | 9|\n| 丁波 |8 |\n| 赵敏强 |7 |\n| 李晋豪 | 5 |\n|  王行健| 4  |"
+    },
+    {
+      "id": "hr_16",
+      "type": "hr"
+    },
+    {
+      "id": "icon_1",
+      "type": "icon",
+      "text": "📊",
+      "content": "📊"
+    },
+    {
+      "id": "h1_2",
+      "type": "h1",
+      "text": "**附：指派人Open-bug数量明细**",
+      "content": "**附：指派人Open-bug数量明细**"
+    },
+    {
+      "id": "paragraph_39",
+      "type": "paragraph",
+      "text": "基于指派人维度汇总未解决缺陷（Open Bug）数据，数据来源gitlab。",
+      "content": "基于指派人维度汇总未解决缺陷（Open Bug）数据，数据来源gitlab。"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "Open-bug指派人",
+        "数量",
+        "占比"
+      ],
+      "rows": [
+        [
+          "张子键",
+          "9",
+          "14.75%"
+        ],
+        [
+          "丁波",
+          "8",
+          "13.11%"
+        ],
+        [
+          "赵敏强",
+          "7",
+          "11.48%"
+        ],
+        [
+          "李晋豪",
+          "5",
+          "8.2%"
+        ],
+        [
+          "王行健",
+          "4",
+          "6.56%"
+        ],
+        [
+          "倪雪佳",
+          "4",
+          "6.56%"
+        ],
+        [
+          "王佳冀",
+          "4",
+          "6.56%"
+        ],
+        [
+          "曲祥",
+          "4",
+          "6.56%"
+        ],
+        [
+          "孙英杰",
+          "2",
+          "3.28%"
+        ],
+        [
+          "王自瑞",
+          "2",
+          "3.28%"
+        ],
+        [
+          "高楠",
+          "1",
+          "1.64%"
+        ],
+        [
+          "斯日古楞",
+          "1",
+          "1.64%"
+        ],
+        [
+          "闫立刚",
+          "1",
+          "1.64%"
+        ],
+        [
+          "吕军",
+          "1",
+          "1.64%"
+        ],
+        [
+          "张志刚",
+          "1",
+          "1.64%"
+        ],
+        [
+          "张焱",
+          "1",
+          "1.64%"
+        ]
+      ],
+      "content": "| Open-bug指派人| 数量| 占比|\n| --- | --- | --- |\n| 张子键 | 9| 14.75% |\n| 丁波 |8 | 13.11% |\n| 赵敏强 |7 | 11.48% |\n| 李晋豪 | 5 | 8.2% |\n|  王行健| 4  |6.56%  |\n|  倪雪佳| 4  |6.56%  |\n|  王佳冀| 4  |6.56%  |\n|  曲祥| 4  |6.56%  |\n| 孙英杰 |2|3.28%|\n| 王自瑞 |2|3.28%|\n| 高楠 |1|1.64%|\n| 斯日古楞 |1|1.64%|\n| 闫立刚 |1|1.64%|\n| 吕军 |1|1.64%|\n| 张志刚 |1|1.64%|\n| 张焱 |1|1.64%|"
+    }
+  ]
+}

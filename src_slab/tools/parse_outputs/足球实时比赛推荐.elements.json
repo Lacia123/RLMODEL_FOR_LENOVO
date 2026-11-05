@@ -1,0 +1,830 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\足球实时比赛推荐.md",
+  "element_count": 103,
+  "type_counts": {
+    "image": 5,
+    "h2": 6,
+    "focus_paragraph": 7,
+    "h1": 3,
+    "paragraph": 48,
+    "hr": 9,
+    "h3": 9,
+    "link": 12,
+    "table": 2,
+    "chart": 2
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "世界杯实时比赛/赛程分析",
+      "content": "世界杯实时比赛/赛程分析"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**实时赛况**",
+      "content": "**实时赛况**"
+    },
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "世界杯比赛实时分析",
+      "content": "世界杯比赛实时分析"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "涵盖赛前对位分析、赛中数据流、赛后回顾，助你全面掌握比赛动态。",
+      "content": "涵盖赛前对位分析、赛中数据流、赛后回顾，助你全面掌握比赛动态。"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "⚽ 赛前对位分析",
+      "content": "⚽ 赛前对位分析"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "突出显示关键对决并对比相关数据",
+      "content": "突出显示关键对决并对比相关数据"
+    },
+    {
+      "id": "focus_paragraph_2",
+      "type": "focus_paragraph",
+      "text": "**🌟 明星边锋**",
+      "content": "**🌟 明星边锋**"
+    },
+    {
+      "id": "image_2",
+      "type": "image",
+      "alt": "image",
+      "src": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400",
+      "content": "alt:image, src:https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "利昂内尔·梅西 (ARG)",
+      "content": "利昂内尔·梅西 (ARG)"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心",
+      "content": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "盘带大师 · 视野卓越 · 关键传球",
+      "content": "盘带大师 · 视野卓越 · 关键传球"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。",
+      "content": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "xG贡献: 0.63",
+      "content": "xG贡献: 0.63"
+    },
+    {
+      "id": "link_1",
+      "type": "link",
+      "label": "查看球员档案",
+      "href": "https://example.com/player/messi",
+      "content": "label:查看球员档案, href:https://example.com/player/messi"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "focus_paragraph_3",
+      "type": "focus_paragraph",
+      "text": "**🌟 明星边锋**",
+      "content": "**🌟 明星边锋**"
+    },
+    {
+      "id": "image_3",
+      "type": "image",
+      "alt": "image",
+      "src": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400",
+      "content": "alt:image, src:https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "利昂内尔·梅西 (ARG)",
+      "content": "利昂内尔·梅西 (ARG)"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心",
+      "content": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "盘带大师 · 视野卓越 · 关键传球",
+      "content": "盘带大师 · 视野卓越 · 关键传球"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。",
+      "content": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "xG贡献: 0.63",
+      "content": "xG贡献: 0.63"
+    },
+    {
+      "id": "link_2",
+      "type": "link",
+      "label": "查看球员档案",
+      "href": "https://example.com/player/messi",
+      "content": "label:查看球员档案, href:https://example.com/player/messi"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "focus_paragraph_4",
+      "type": "focus_paragraph",
+      "text": "**🌟 明星边锋**",
+      "content": "**🌟 明星边锋**"
+    },
+    {
+      "id": "image_4",
+      "type": "image",
+      "alt": "image",
+      "src": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400",
+      "content": "alt:image, src:https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=600&h=400"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "利昂内尔·梅西 (ARG)",
+      "content": "利昂内尔·梅西 (ARG)"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心",
+      "content": "⭐⭐⭐⭐⭐ 4.9 | 右路组织核心"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "盘带大师 · 视野卓越 · 关键传球",
+      "content": "盘带大师 · 视野卓越 · 关键传球"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。",
+      "content": "本赛季场均关键传球 2.4 次，创造 xG 0.63。在右肋部活动频繁，偏好内切策应。"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "xG贡献: 0.63",
+      "content": "xG贡献: 0.63"
+    },
+    {
+      "id": "link_3",
+      "type": "link",
+      "label": "查看球员档案",
+      "href": "https://example.com/player/messi",
+      "content": "label:查看球员档案, href:https://example.com/player/messi"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "📊 赛中数据流",
+      "content": "📊 赛中数据流"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "实时xG走势图与比赛事件时间轴",
+      "content": "实时xG走势图与比赛事件时间轴"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "📈 **实时xG走势图**",
+      "content": "📈 **实时xG走势图**"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "比赛过程中双方获胜概率的波动曲线",
+      "content": "比赛过程中双方获胜概率的波动曲线"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "时间",
+        "主队 xG",
+        "客队 xG"
+      ],
+      "rows": [
+        [
+          "0'",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "10'",
+          "0.2",
+          "0.1"
+        ],
+        [
+          "20'",
+          "0.4",
+          "0.3"
+        ],
+        [
+          "30'",
+          "0.6",
+          "0.5"
+        ],
+        [
+          "40'",
+          "0.8",
+          "0.7"
+        ],
+        [
+          "50'",
+          "1.0",
+          "0.8"
+        ],
+        [
+          "60'",
+          "1.2",
+          "0.9"
+        ],
+        [
+          "70'",
+          "1.4",
+          "1.0"
+        ],
+        [
+          "80'",
+          "1.6",
+          "1.1"
+        ],
+        [
+          "90'",
+          "1.8",
+          "1.2"
+        ]
+      ],
+      "content": "| 时间 | 主队 xG | 客队 xG |\n|------|---------|---------|\n| 0'   | 0.0     | 0.0     |\n| 10'  | 0.2     | 0.1     |\n| 20'  | 0.4     | 0.3     |\n| 30'  | 0.6     | 0.5     |\n| 40'  | 0.8     | 0.7     |\n| 50'  | 1.0     | 0.8     |\n| 60'  | 1.2     | 0.9     |\n| 70'  | 1.4     | 1.0     |\n| 80'  | 1.6     | 1.1     |\n| 90'  | 1.8     | 1.2     |"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "📌 **走势解析**：通过xG走势图可以直观看到双方在比赛中的进攻威胁变化。",
+      "content": "📌 **走势解析**：通过xG走势图可以直观看到双方在比赛中的进攻威胁变化。"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "🕒 **比赛事件时间轴**",
+      "content": "🕒 **比赛事件时间轴**"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "集成视频回放链接，将进球、换人、VAR事件等标记在时间线上",
+      "content": "集成视频回放链接，将进球、换人、VAR事件等标记在时间线上"
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "headers": [
+        "时间",
+        "事件类型",
+        "描述",
+        "回放链接"
+      ],
+      "rows": [
+        [
+          "10'",
+          "进球",
+          "主队进球",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "20'",
+          "换人",
+          "主队换人",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "30'",
+          "VAR",
+          "判罚点球",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "40'",
+          "进球",
+          "客队进球",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "50'",
+          "换人",
+          "客队换人",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "60'",
+          "VAR",
+          "取消进球",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "70'",
+          "进球",
+          "主队进球",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "80'",
+          "换人",
+          "主队换人",
+          "[观看回放](https://example.com/replay)"
+        ],
+        [
+          "90'",
+          "VAR",
+          "判罚点球",
+          "[观看回放](https://example.com/replay)"
+        ]
+      ],
+      "content": "| 时间 | 事件类型 | 描述 | 回放链接 |\n|------|----------|------|----------|\n| 10'  | 进球     | 主队进球 | [观看回放](https://example.com/replay) |\n| 20'  | 换人     | 主队换人 | [观看回放](https://example.com/replay) |\n| 30'  | VAR      | 判罚点球 | [观看回放](https://example.com/replay) |\n| 40'  | 进球     | 客队进球 | [观看回放](https://example.com/replay) |\n| 50'  | 换人     | 客队换人 | [观看回放](https://example.com/replay) |\n| 60'  | VAR      | 取消进球 | [观看回放](https://example.com/replay) |\n| 70'  | 进球     | 主队进球 | [观看回放](https://example.com/replay) |\n| 80'  | 换人     | 主队换人 | [观看回放](https://example.com/replay) |\n| 90'  | VAR      | 判罚点球 | [观看回放](https://example.com/replay) |"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "📌 **时间轴解析**：通过时间轴可以清晰了解比赛中的关键事件，并通过回放链接观看具体细节。",
+      "content": "📌 **时间轴解析**：通过时间轴可以清晰了解比赛中的关键事件，并通过回放链接观看具体细节。"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "grouped_line",
+      "title": "实时预期进球 (xG) 与胜率变化",
+      "headers": [
+        "时间",
+        "阿根廷 xG",
+        "法国 xG",
+        "阿根廷胜率",
+        "法国胜率"
+      ],
+      "rows": [
+        [
+          "12'",
+          "0.12",
+          "0.05",
+          "48%",
+          "42%"
+        ],
+        [
+          "27'",
+          "0.12",
+          "0.31",
+          "39%",
+          "54%"
+        ],
+        [
+          "45+1'",
+          "0.21",
+          "0.31",
+          "41%",
+          "52%"
+        ],
+        [
+          "58'",
+          "0.45",
+          "0.42",
+          "49%",
+          "46%"
+        ],
+        [
+          "76'",
+          "0.68",
+          "0.51",
+          "58%",
+          "38%"
+        ],
+        [
+          "89'",
+          "0.68",
+          "0.72",
+          "47%",
+          "49%"
+        ],
+        [
+          "90+5'",
+          "0.71",
+          "0.81",
+          "44%",
+          "53%"
+        ]
+      ],
+      "content": "| 时间 | 阿根廷 xG | 法国 xG | 阿根廷胜率 | 法国胜率 |\n|------|----------|--------|------------|----------|\n| 12'  | 0.12     | 0.05   | 48%        | 42%      |\n| 27'  | 0.12     | 0.31   | 39%        | 54%      |\n| 45+1'| 0.21    | 0.31   | 41%        | 52%      |\n| 58'  | 0.45     | 0.42   | 49%        | 46%      |\n| 76'  | 0.68     | 0.51   | 58%        | 38%      |\n| 89'  | 0.68     | 0.72   | 47%        | 49%      |\n| 90+5'| 0.71    | 0.81   | 44%        | 53%      |"
+    },
+    {
+      "id": "focus_paragraph_5",
+      "type": "focus_paragraph",
+      "text": "**比赛结束**",
+      "content": "**比赛结束**"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "全场",
+      "content": "全场"
+    },
+    {
+      "id": "focus_paragraph_6",
+      "type": "focus_paragraph",
+      "text": "**总预期进球 xG**",
+      "content": "**总预期进球 xG**"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "阿根廷 0.71 - 0.81 法国",
+      "content": "阿根廷 0.71 - 0.81 法国"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "📈 法国略占优势",
+      "content": "📈 法国略占优势"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "射门分布",
+      "headers": [
+        "区域",
+        "占比"
+      ],
+      "rows": [
+        [
+          "禁区正面",
+          "52%"
+        ],
+        [
+          "两侧肋部",
+          "31%"
+        ],
+        [
+          "远射",
+          "17%"
+        ]
+      ],
+      "content": "| 区域 | 占比 |\n|------|------|\n| 禁区正面 | 52% |\n| 两侧肋部 | 31% |\n| 远射 | 17% |"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "⚽️ 控球与镜头区域图",
+      "content": "⚽️ 控球与镜头区域图"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "用两个半场的颜色深浅展示双方主导区域",
+      "content": "用两个半场的颜色深浅展示双方主导区域"
+    },
+    {
+      "id": "image_5",
+      "type": "image",
+      "alt": "image",
+      "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&h=900",
+      "content": "alt:image, src:https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&h=900"
+    },
+    {
+      "id": "h3_7",
+      "type": "h3",
+      "text": "控球与镜头区域图",
+      "content": "控球与镜头区域图"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "用颜色深浅展示双方在球场上的主导区域",
+      "content": "用颜色深浅展示双方在球场上的主导区域"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "控球率",
+      "content": "控球率"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "镜头区域",
+      "content": "镜头区域"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "📊 **主队控球率**：60%；📊 **客队控球率**：40%；📍 **主队主导区域**：左侧和中路；📍 **客队主导区域**：右侧和后场。",
+      "content": "📊 **主队控球率**：60%；📊 **客队控球率**：40%；📍 **主队主导区域**：左侧和中路；📍 **客队主导区域**：右侧和后场。"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "✅ 查看详情",
+      "content": "✅ 查看详情"
+    },
+    {
+      "id": "link_4",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/details",
+      "content": "label:查看详情, href:https://example.com/details"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_8",
+      "type": "h3",
+      "text": "⏱️ 比赛事件时间轴",
+      "content": "⏱️ 比赛事件时间轴"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "分析最新世界杯比赛动态",
+      "content": "分析最新世界杯比赛动态"
+    },
+    {
+      "id": "h1_2",
+      "type": "h1",
+      "text": "⏱️ 全场事件记录",
+      "content": "⏱️ 全场事件记录"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "点击可跳转至精彩瞬间回放",
+      "content": "点击可跳转至精彩瞬间回放"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "⚽ **姆巴佩 27'** 打入一记世界波！禁区外左脚兜射直挂死角。",
+      "content": "⚽ **姆巴佩 27'** 打入一记世界波！禁区外左脚兜射直挂死角。"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "27:15",
+      "content": "27:15"
+    },
+    {
+      "id": "link_5",
+      "type": "link",
+      "label": "▶️ 回看进球",
+      "href": "https://example.com/replay/mbappe-goal",
+      "content": "label:▶️ 回看进球, href:https://example.com/replay/mbappe-goal"
+    },
+    {
+      "id": "paragraph_35",
+      "type": "paragraph",
+      "text": "🔁 **换人调整：**迪马利亚 → 劳塔罗（阿根廷），第46分钟。",
+      "content": "🔁 **换人调整：**迪马利亚 → 劳塔罗（阿根廷），第46分钟。"
+    },
+    {
+      "id": "paragraph_36",
+      "type": "paragraph",
+      "text": "46:00",
+      "content": "46:00"
+    },
+    {
+      "id": "link_6",
+      "type": "link",
+      "label": "ℹ️ 更多信息",
+      "href": "https://example.com/replay/substitution-dimar",
+      "content": "label:ℹ️ 更多信息, href:https://example.com/replay/substitution-dimar"
+    },
+    {
+      "id": "paragraph_37",
+      "type": "paragraph",
+      "text": "🖥️ **VAR介入：**第53分钟，裁判回看梅西越位进球无效。",
+      "content": "🖥️ **VAR介入：**第53分钟，裁判回看梅西越位进球无效。"
+    },
+    {
+      "id": "paragraph_38",
+      "type": "paragraph",
+      "text": "53:22",
+      "content": "53:22"
+    },
+    {
+      "id": "link_7",
+      "type": "link",
+      "label": "🔍 查看判定过程",
+      "href": "https://example.com/replay/var-call",
+      "content": "label:🔍 查看判定过程, href:https://example.com/replay/var-call"
+    },
+    {
+      "id": "paragraph_39",
+      "type": "paragraph",
+      "text": "🟨 **黄牌警告：**楚阿梅尼犯规，破坏反击机会。",
+      "content": "🟨 **黄牌警告：**楚阿梅尼犯规，破坏反击机会。"
+    },
+    {
+      "id": "paragraph_40",
+      "type": "paragraph",
+      "text": "68:41",
+      "content": "68:41"
+    },
+    {
+      "id": "link_8",
+      "type": "link",
+      "label": "🎥 回放",
+      "href": "https://example.com/replay/yellow-card",
+      "content": "label:🎥 回放, href:https://example.com/replay/yellow-card"
+    },
+    {
+      "id": "paragraph_41",
+      "type": "paragraph",
+      "text": "⚽ **格列兹曼 76'** 接传中头球破门！将比分扳平！",
+      "content": "⚽ **格列兹曼 76'** 接传中头球破门！将比分扳平！"
+    },
+    {
+      "id": "paragraph_42",
+      "type": "paragraph",
+      "text": "76:03",
+      "content": "76:03"
+    },
+    {
+      "id": "link_9",
+      "type": "link",
+      "label": "▶️ 回看进球",
+      "href": "https://example.com/replay/griezmann-header",
+      "content": "label:▶️ 回看进球, href:https://example.com/replay/griezmann-header"
+    },
+    {
+      "id": "paragraph_43",
+      "type": "paragraph",
+      "text": "🏁 **终场哨响！法国队以 2-1 逆转取胜，晋级半决赛！**",
+      "content": "🏁 **终场哨响！法国队以 2-1 逆转取胜，晋级半决赛！**"
+    },
+    {
+      "id": "paragraph_44",
+      "type": "paragraph",
+      "text": "90+5'",
+      "content": "90+5'"
+    },
+    {
+      "id": "link_10",
+      "type": "link",
+      "label": "🔊 听现场声音",
+      "href": "https://example.com/replay/final-whistle",
+      "content": "label:🔊 听现场声音, href:https://example.com/replay/final-whistle"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "05",
+      "content": "05"
+    },
+    {
+      "id": "h3_9",
+      "type": "h3",
+      "text": "💡 温馨提示",
+      "content": "💡 温馨提示"
+    },
+    {
+      "id": "paragraph_45",
+      "type": "paragraph",
+      "text": "分析最新世界杯比赛动态",
+      "content": "分析最新世界杯比赛动态"
+    },
+    {
+      "id": "focus_paragraph_7",
+      "type": "focus_paragraph",
+      "text": "**💡 温馨提示**",
+      "content": "**💡 温馨提示**"
+    },
+    {
+      "id": "h1_3",
+      "type": "h1",
+      "text": "世界杯比赛实时分析",
+      "content": "世界杯比赛实时分析"
+    },
+    {
+      "id": "paragraph_46",
+      "type": "paragraph",
+      "text": "涵盖赛前对位分析、赛中数据流、赛后回顾，助你全面掌握比赛动态。",
+      "content": "涵盖赛前对位分析、赛中数据流、赛后回顾，助你全面掌握比赛动态。"
+    },
+    {
+      "id": "hr_9",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_47",
+      "type": "paragraph",
+      "text": "🔔 订阅我们的世界杯赛事更新",
+      "content": "🔔 订阅我们的世界杯赛事更新"
+    },
+    {
+      "id": "paragraph_48",
+      "type": "paragraph",
+      "text": "获取最新的比赛更新、数据分析和独家优惠信息。",
+      "content": "获取最新的比赛更新、数据分析和独家优惠信息。"
+    },
+    {
+      "id": "link_11",
+      "type": "link",
+      "label": "提醒我上线",
+      "href": "https://example.com/subscribe",
+      "content": "label:提醒我上线, href:https://example.com/subscribe"
+    },
+    {
+      "id": "link_12",
+      "type": "link",
+      "label": "查看往期推荐",
+      "href": "https://example.com/unsubscribe",
+      "content": "label:查看往期推荐, href:https://example.com/unsubscribe"
+    }
+  ]
+}

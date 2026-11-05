@@ -1,0 +1,623 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\足球夺冠分析推荐.md",
+  "element_count": 79,
+  "type_counts": {
+    "image": 5,
+    "h2": 6,
+    "hr": 11,
+    "paragraph": 34,
+    "h1": 9,
+    "h3": 5,
+    "icon": 3,
+    "table": 2,
+    "chart": 2,
+    "link": 2
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "足球世界杯夺冠预测",
+      "content": "足球世界杯夺冠预测"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "🏷️ 实时概率",
+      "content": "🏷️ 实时概率"
+    },
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "主流数据机构夺冠概率",
+      "content": "主流数据机构夺冠概率"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "展示Opta、538等数据机构的实时夺冠概率，帮助你全面了解各队的夺冠可能性。",
+      "content": "展示Opta、538等数据机构的实时夺冠概率，帮助你全面了解各队的夺冠可能性。"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "📊 多模型概率聚合视图",
+      "content": "📊 多模型概率聚合视图"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "展示主流数据机构的实时夺冠概率",
+      "content": "展示主流数据机构的实时夺冠概率"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "icon_1",
+      "type": "icon",
+      "text": "📈",
+      "content": "📈"
+    },
+    {
+      "id": "h1_2",
+      "type": "h1",
+      "text": "Opta夺冠概率",
+      "content": "Opta夺冠概率"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "实时概率",
+      "content": "实时概率"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "球队",
+        "概率"
+      ],
+      "rows": [
+        [
+          "巴西",
+          "25%"
+        ],
+        [
+          "德国",
+          "20%"
+        ],
+        [
+          "法国",
+          "15%"
+        ],
+        [
+          "阿根廷",
+          "10%"
+        ],
+        [
+          "英格兰",
+          "10%"
+        ],
+        [
+          "西班牙",
+          "8%"
+        ],
+        [
+          "意大利",
+          "7%"
+        ],
+        [
+          "葡萄牙",
+          "5%"
+        ]
+      ],
+      "content": "| 球队 | 概率 |\n|------|------|\n| 巴西 | 25% |\n| 德国 | 20% |\n| 法国 | 15% |\n| 阿根廷 | 10% |\n| 英格兰 | 10% |\n| 西班牙 | 8% |\n| 意大利 | 7% |\n| 葡萄牙 | 5% |"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "📌 基于Opta数据的实时夺冠概率",
+      "content": "📌 基于Opta数据的实时夺冠概率"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "icon_2",
+      "type": "icon",
+      "text": "📈",
+      "content": "📈"
+    },
+    {
+      "id": "h1_3",
+      "type": "h1",
+      "text": "538夺冠概率",
+      "content": "538夺冠概率"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "实时概率",
+      "content": "实时概率"
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "headers": [
+        "球队",
+        "概率"
+      ],
+      "rows": [
+        [
+          "巴西",
+          "24%"
+        ],
+        [
+          "德国",
+          "21%"
+        ],
+        [
+          "法国",
+          "16%"
+        ],
+        [
+          "阿根廷",
+          "9%"
+        ],
+        [
+          "英格兰",
+          "10%"
+        ],
+        [
+          "西班牙",
+          "7%"
+        ],
+        [
+          "意大利",
+          "6%"
+        ],
+        [
+          "葡萄牙",
+          "7%"
+        ]
+      ],
+      "content": "| 球队 | 概率 |\n|------|------|\n| 巴西 | 24% |\n| 德国 | 21% |\n| 法国 | 16% |\n| 阿根廷 | 9% |\n| 英格兰 | 10% |\n| 西班牙 | 7% |\n| 意大利 | 6% |\n| 葡萄牙 | 7% |"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "📌 基于538数据的实时夺冠概率",
+      "content": "📌 基于538数据的实时夺冠概率"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "📊 进入关键阶段的概率分布",
+      "content": "📊 进入关键阶段的概率分布"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "分析最新概率",
+      "content": "分析最新概率"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "grouped_line",
+      "title": "各队进入四强/决赛/夺冠模拟占比",
+      "headers": [
+        "国家队",
+        "四强 (%)",
+        "决赛 (%)",
+        "夺冠 (%)"
+      ],
+      "rows": [
+        [
+          "巴西",
+          "48.2",
+          "31.5",
+          "22.6"
+        ],
+        [
+          "法国",
+          "45.1",
+          "30.8",
+          "20.1"
+        ],
+        [
+          "阿根廷",
+          "39.4",
+          "25.6",
+          "16.7"
+        ],
+        [
+          "英格兰",
+          "36.7",
+          "23.4",
+          "14.2"
+        ],
+        [
+          "西班牙",
+          "28.9",
+          "16.1",
+          "9.7"
+        ],
+        [
+          "德国",
+          "24.3",
+          "13.2",
+          "6.3"
+        ]
+      ],
+      "content": "| 国家队 | 四强 (%) | 决赛 (%) | 夺冠 (%) |\n|--------|---------|----------|-----------|\n| 巴西 | 48.2 | 31.5 | 22.6 |\n| 法国 | 45.1 | 30.8 | 20.1 |\n| 阿根廷 | 39.4 | 25.6 | 16.7 |\n| 英格兰 | 36.7 | 23.4 | 14.2 |\n| 西班牙 | 28.9 | 16.1 | 9.7 |\n| 德国 | 24.3 | 13.2 | 6.3 |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "点球大战胜率预测（前五）",
+      "headers": [
+        "国家队",
+        "点球胜率"
+      ],
+      "rows": [
+        [
+          "意大利",
+          "68%"
+        ],
+        [
+          "德国",
+          "65%"
+        ],
+        [
+          "阿根廷",
+          "63%"
+        ],
+        [
+          "葡萄牙",
+          "61%"
+        ],
+        [
+          "荷兰",
+          "59%"
+        ]
+      ],
+      "content": "| 国家队 | 点球胜率 |\n|--------|----------|\n| 意大利 | 68% |\n| 德国 | 65% |\n| 阿根廷 | 63% |\n| 葡萄牙 | 61% |\n| 荷兰 | 59% |"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "📊 蒙特卡洛模拟可视化",
+      "content": "📊 蒙特卡洛模拟可视化"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "展示蒙特卡洛模拟结果",
+      "content": "展示蒙特卡洛模拟结果"
+    },
+    {
+      "id": "image_2",
+      "type": "image",
+      "alt": "",
+      "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400",
+      "content": "alt:, src:https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400"
+    },
+    {
+      "id": "h1_4",
+      "type": "h1",
+      "text": "晋级路径树图",
+      "content": "晋级路径树图"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "展示某队最可能的晋级路径及概率",
+      "content": "展示某队最可能的晋级路径及概率"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "标签：巴西",
+      "content": "标签：巴西"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "📈 晋级概率：80%",
+      "content": "📈 晋级概率：80%"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "基于蒙特卡洛模拟，巴西队最可能的晋级路径是小组赛第一出线，随后依次战胜德国、法国和阿根廷，最终夺冠。",
+      "content": "基于蒙特卡洛模拟，巴西队最可能的晋级路径是小组赛第一出线，随后依次战胜德国、法国和阿根廷，最终夺冠。"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "✅ 查看详情",
+      "content": "✅ 查看详情"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "image_3",
+      "type": "image",
+      "alt": "",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400",
+      "content": "alt:, src:https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400"
+    },
+    {
+      "id": "h1_5",
+      "type": "h1",
+      "text": "概率分布图",
+      "content": "概率分布图"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "条形图显示各队进入四强、决赛、夺冠的模拟次数百分比",
+      "content": "条形图显示各队进入四强、决赛、夺冠的模拟次数百分比"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "标签：多队",
+      "content": "标签：多队"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "📈 四强概率：巴西 70%，德国 60%，法国 50%",
+      "content": "📈 四强概率：巴西 70%，德国 60%，法国 50%"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "基于蒙特卡洛模拟，巴西队进入四强的概率最高，其次是德国和法国。最终夺冠的概率分布也在此图中展示。",
+      "content": "基于蒙特卡洛模拟，巴西队进入四强的概率最高，其次是德国和法国。最终夺冠的概率分布也在此图中展示。"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "✅ 查看详情",
+      "content": "✅ 查看详情"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "📊 情景模拟器",
+      "content": "📊 情景模拟器"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "自定义条件下的概率变化",
+      "content": "自定义条件下的概率变化"
+    },
+    {
+      "id": "image_4",
+      "type": "image",
+      "alt": "",
+      "src": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400",
+      "content": "alt:, src:https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400"
+    },
+    {
+      "id": "h1_6",
+      "type": "h1",
+      "text": "情景模拟器",
+      "content": "情景模拟器"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "自定义条件下的概率变化",
+      "content": "自定义条件下的概率变化"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "标签：假设A队核心球员伤愈",
+      "content": "标签：假设A队核心球员伤愈"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "📈 A队夺冠概率：从20%提升至25%",
+      "content": "📈 A队夺冠概率：从20%提升至25%"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "通过情景模拟器，你可以自定义条件（如“假设A队核心球员伤愈”），系统将动态重新计算并展示概率变化。",
+      "content": "通过情景模拟器，你可以自定义条件（如“假设A队核心球员伤愈”），系统将动态重新计算并展示概率变化。"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "✅ 查看详情",
+      "content": "✅ 查看详情"
+    },
+    {
+      "id": "hr_9",
+      "type": "hr"
+    },
+    {
+      "id": "image_5",
+      "type": "image",
+      "alt": "",
+      "src": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400",
+      "content": "alt:, src:https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400"
+    },
+    {
+      "id": "h1_7",
+      "type": "h1",
+      "text": "情景模拟器",
+      "content": "情景模拟器"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "自定义条件下的概率变化",
+      "content": "自定义条件下的概率变化"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "标签：假设B队主力受伤",
+      "content": "标签：假设B队主力受伤"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "📈 B队夺冠概率：从15%降至10%",
+      "content": "📈 B队夺冠概率：从15%降至10%"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "通过情景模拟器，你可以自定义条件（如“假设B队主力受伤”），系统将动态重新计算并展示概率变化。",
+      "content": "通过情景模拟器，你可以自定义条件（如“假设B队主力受伤”），系统将动态重新计算并展示概率变化。"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "✅ 查看详情",
+      "content": "✅ 查看详情"
+    },
+    {
+      "id": "hr_10",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "05",
+      "content": "05"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "📌 温馨提示",
+      "content": "📌 温馨提示"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "分析最新夺冠预测与概率",
+      "content": "分析最新夺冠预测与概率"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "📌 温馨提示",
+      "content": "📌 温馨提示"
+    },
+    {
+      "id": "h1_8",
+      "type": "h1",
+      "text": "夺冠预测与概率",
+      "content": "夺冠预测与概率"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "本页面展示了主流数据机构的实时夺冠概率、蒙特卡洛模拟结果以及情景模拟器，帮助你全面了解各队的夺冠可能性。",
+      "content": "本页面展示了主流数据机构的实时夺冠概率、蒙特卡洛模拟结果以及情景模拟器，帮助你全面了解各队的夺冠可能性。"
+    },
+    {
+      "id": "hr_11",
+      "type": "hr"
+    },
+    {
+      "id": "icon_3",
+      "type": "icon",
+      "text": "🔔",
+      "content": "🔔"
+    },
+    {
+      "id": "h1_9",
+      "type": "h1",
+      "text": "订阅我们的足球资讯",
+      "content": "订阅我们的足球资讯"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "获取最新的足球资讯、比赛分析和独家优惠信息。",
+      "content": "获取最新的足球资讯、比赛分析和独家优惠信息。"
+    },
+    {
+      "id": "link_1",
+      "type": "link",
+      "label": "提醒我上线",
+      "href": "https://example.com/subscribe",
+      "content": "label:提醒我上线, href:https://example.com/subscribe"
+    },
+    {
+      "id": "link_2",
+      "type": "link",
+      "label": "查看往期推荐",
+      "href": "https://example.com/unsubscribe",
+      "content": "label:查看往期推荐, href:https://example.com/unsubscribe"
+    }
+  ]
+}

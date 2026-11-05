@@ -1,0 +1,614 @@
+{
+  "file": "02_english_speaking.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\session_menu\\02_english_speaking.md",
+  "block_count": 6,
+  "step_count": 24,
+  "total_reward": 67.0,
+  "avg_reward": 2.7916666666666665,
+  "illegal_repeat_rate": 0.125,
+  "type_mismatch_rate": 0.041666666666666664,
+  "blocks": [
+    {
+      "card_type": "titleCenterCard",
+      "step_count": 2,
+      "total_reward": 8.5,
+      "avg_reward": 4.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "0718 大学英语 · 口语工作室",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "语言中心 210 · Harper 老师",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "commonStyleServiceListDesc",
+      "step_count": 9,
+      "total_reward": 8.881784197001252e-16,
+      "avg_reward": 9.868649107779169e-17,
+      "illegal_repeat_steps": 3,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.9962587356567383,
+          "reward": 5.9,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "3 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            2
+          ],
+          "pred_label": "desc",
+          "confidence": 1.0,
+          "reward": 5.4,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:雅思话题卡合集, src:https://example.com/assets/ielts-cue-cover.png, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "element_src": "https://example.com/assets/ielts-cue-cover.png",
+          "element_alt": "雅思话题卡合集",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.966896116733551,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**两人练习用 Part 2 题卡**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.9462251663208008,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:雅思话题卡, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "雅思话题卡",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "action": [
+            0,
+            3
+          ],
+          "pred_label": "sync",
+          "confidence": 0.9999445676803589,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "820KB · Harper 老师已共享",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            1
+          ],
+          "pred_label": "title",
+          "confidence": 0.6525875329971313,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": true,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "film",
+          "element_text": "label:发音重点清单, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F发音重点清单.pdf&title=%E5%8F%91%E9%9F%B3%E9%87%8D%E7%82%B9%E6%B8%85%E5%8D%95",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "发音重点清单",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F发音重点清单.pdf&title=%E5%8F%91%E9%9F%B3%E9%87%8D%E7%82%B9%E6%B8%85%E5%8D%95",
+          "action": [
+            0,
+            4
+          ],
+          "pred_label": "more",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "new_item_aligned": false,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "语言中心 昨天发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": [
+            0,
+            0
+          ],
+          "pred_label": "icon",
+          "confidence": 0.7698619365692139,
+          "reward": -0.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 10.5,
+      "avg_reward": 3.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "课堂转写",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "本节重点：两分钟陈述如何用开场钩子、两个例子和清晰收尾观点搭结构。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999881982803345,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:查看 AI 摘要, href:https://example.com/ai/summary",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "查看 AI 摘要",
+          "element_href": "https://example.com/ai/summary",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 3,
+      "total_reward": 13.5,
+      "avg_reward": 4.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "课程回放",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:口语课录制, src:https://example.com/assets/speaking-replay.png, href:https://example.com/replay/speaking-0718",
+          "element_src": "https://example.com/assets/speaking-replay.png",
+          "element_alt": "口语课录制",
+          "element_label": "",
+          "element_href": "https://example.com/replay/speaking-0718",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9999995231628418,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "42 分钟 · 已生成字幕",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "知识卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:提升流利度的话语标记, src:https://example.com/assets/kc-discourse.png, href:https://example.com/knowledge/discourse-markers",
+          "element_src": "https://example.com/assets/kc-discourse.png",
+          "element_alt": "提升流利度的话语标记",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/discourse-markers",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9999997615814209,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:叙事中的过去完成时, src:https://example.com/assets/kc-past-perfect.png, href:https://example.com/knowledge/past-perfect",
+          "element_src": "https://example.com/assets/kc-past-perfect.png",
+          "element_alt": "叙事中的过去完成时",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/past-perfect",
+          "action": 5,
+          "pred_label": "preview",
+          "confidence": 0.9998290538787842,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "已生成 5 张卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 3,
+      "total_reward": 14.5,
+      "avg_reward": 4.833333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "讨论区",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:进入分组反馈帖, href:https://example.com/discussion/speaking-0718",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "进入分组反馈帖",
+          "element_href": "https://example.com/discussion/speaking-0718",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 0.9999998807907104,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "12 条回复 · 3 分钟前有更新",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999874830245972,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null
+}

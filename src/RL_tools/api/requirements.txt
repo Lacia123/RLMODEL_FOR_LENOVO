@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+jinja2
+openai
+langgraph
+langchain-core
+langchain-openai

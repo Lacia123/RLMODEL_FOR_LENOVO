@@ -1,0 +1,758 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\基金数据分析推荐.md",
+  "element_count": 100,
+  "type_counts": {
+    "image": 1,
+    "h2": 10,
+    "focus_paragraph": 13,
+    "paragraph": 46,
+    "hr": 9,
+    "h3": 9,
+    "link": 8,
+    "chart": 3,
+    "table": 1
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "基金分析与评估报表",
+      "content": "基金分析与评估报表"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**基金简介**",
+      "content": "**基金简介**"
+    },
+    {
+      "id": "focus_paragraph_2",
+      "type": "focus_paragraph",
+      "text": "**基金名称：华夏成长混合**",
+      "content": "**基金名称：华夏成长混合**"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "基金代码：000001",
+      "content": "基金代码：000001"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "基金类型：混合型",
+      "content": "基金类型：混合型"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "基金经理：张三",
+      "content": "基金经理：张三"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "成立时间：2010-01-01",
+      "content": "成立时间：2010-01-01"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "关键指标卡",
+      "content": "关键指标卡"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "查看基金的关键指标",
+      "content": "查看基金的关键指标"
+    },
+    {
+      "id": "focus_paragraph_3",
+      "type": "focus_paragraph",
+      "text": "**正常**",
+      "content": "**正常**"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "最新净值",
+      "content": "最新净值"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "单位净值：1.2345",
+      "content": "单位净值：1.2345"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "+0.02%",
+      "content": "+0.02%"
+    },
+    {
+      "id": "focus_paragraph_4",
+      "type": "focus_paragraph",
+      "text": "**正常**",
+      "content": "**正常**"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "日涨跌幅",
+      "content": "日涨跌幅"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "涨跌幅：-0.5%",
+      "content": "涨跌幅：-0.5%"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "-0.1%",
+      "content": "-0.1%"
+    },
+    {
+      "id": "focus_paragraph_5",
+      "type": "focus_paragraph",
+      "text": "**正常**",
+      "content": "**正常**"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "近一年收益",
+      "content": "近一年收益"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "年化收益率：15.2%",
+      "content": "年化收益率：15.2%"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "+1.5%",
+      "content": "+1.5%"
+    },
+    {
+      "id": "focus_paragraph_6",
+      "type": "focus_paragraph",
+      "text": "**正常**",
+      "content": "**正常**"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "夏普比率",
+      "content": "夏普比率"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "夏普比率：0.8",
+      "content": "夏普比率：0.8"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "+0.1",
+      "content": "+0.1"
+    },
+    {
+      "id": "focus_paragraph_7",
+      "type": "focus_paragraph",
+      "text": "**正常**",
+      "content": "**正常**"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "最大回撤",
+      "content": "最大回撤"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "最大回撤：-12.5%",
+      "content": "最大回撤：-12.5%"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "-0.5%",
+      "content": "-0.5%"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "基金动态",
+      "content": "基金动态"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "最新的基金公告与变动",
+      "content": "最新的基金公告与变动"
+    },
+    {
+      "id": "focus_paragraph_8",
+      "type": "focus_paragraph",
+      "text": "**分红公告**",
+      "content": "**分红公告**"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "华夏成长混合基金将于2023年12月31日进行年度分红，每份分红金额为0.1元。",
+      "content": "华夏成长混合基金将于2023年12月31日进行年度分红，每份分红金额为0.1元。"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "分红",
+      "content": "分红"
+    },
+    {
+      "id": "link_1",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/dividend",
+      "content": "label:查看详情, href:https://example.com/dividend"
+    },
+    {
+      "id": "focus_paragraph_9",
+      "type": "focus_paragraph",
+      "text": "**基金经理变动**",
+      "content": "**基金经理变动**"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "自2023年10月1日起，原基金经理李四离职，新任基金经理王五接任。",
+      "content": "自2023年10月1日起，原基金经理李四离职，新任基金经理王五接任。"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "经理变动",
+      "content": "经理变动"
+    },
+    {
+      "id": "link_2",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/manager-change",
+      "content": "label:查看详情, href:https://example.com/manager-change"
+    },
+    {
+      "id": "focus_paragraph_10",
+      "type": "focus_paragraph",
+      "text": "**定期报告摘要**",
+      "content": "**定期报告摘要**"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "华夏成长混合基金2023年第三季度报告已发布，主要内容包括持仓调整、业绩回顾和未来展望。",
+      "content": "华夏成长混合基金2023年第三季度报告已发布，主要内容包括持仓调整、业绩回顾和未来展望。"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "定期报告",
+      "content": "定期报告"
+    },
+    {
+      "id": "link_3",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/report",
+      "content": "label:查看详情, href:https://example.com/report"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "市场观点",
+      "content": "市场观点"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "所属赛道的近期政策与舆情热点",
+      "content": "所属赛道的近期政策与舆情热点"
+    },
+    {
+      "id": "focus_paragraph_11",
+      "type": "focus_paragraph",
+      "text": "**新能源政策热点**",
+      "content": "**新能源政策热点**"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "近期国家发改委发布了《关于促进新能源汽车产业高质量发展的指导意见》，旨在推动新能源汽车产业发展。",
+      "content": "近期国家发改委发布了《关于促进新能源汽车产业高质量发展的指导意见》，旨在推动新能源汽车产业发展。"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "政策",
+      "content": "政策"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "📈 政策利好",
+      "content": "📈 政策利好"
+    },
+    {
+      "id": "link_4",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/policy",
+      "content": "label:查看详情, href:https://example.com/policy"
+    },
+    {
+      "id": "focus_paragraph_12",
+      "type": "focus_paragraph",
+      "text": "**消费行业舆情热点**",
+      "content": "**消费行业舆情热点**"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "双十一购物节期间，消费行业表现强劲，多家电商平台销售额创新高，市场信心提振。",
+      "content": "双十一购物节期间，消费行业表现强劲，多家电商平台销售额创新高，市场信心提振。"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "舆情",
+      "content": "舆情"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "📊 消费增长",
+      "content": "📊 消费增长"
+    },
+    {
+      "id": "link_5",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/consumer-news",
+      "content": "label:查看详情, href:https://example.com/consumer-news"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "净值曲线图",
+      "content": "净值曲线图"
+    },
+    {
+      "id": "paragraph_35",
+      "type": "paragraph",
+      "text": "基金净值与业绩比较基准对比",
+      "content": "基金净值与业绩比较基准对比"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "grouped_line",
+      "title": "净值曲线",
+      "headers": [
+        "日期",
+        "单位净值",
+        "业绩比较基准"
+      ],
+      "rows": [
+        [
+          "2023-01-01",
+          "1.20",
+          "1.18"
+        ],
+        [
+          "2023-02-01",
+          "1.22",
+          "1.19"
+        ],
+        [
+          "2023-03-01",
+          "1.25",
+          "1.21"
+        ],
+        [
+          "2023-04-01",
+          "1.28",
+          "1.23"
+        ],
+        [
+          "2023-05-01",
+          "1.30",
+          "1.25"
+        ],
+        [
+          "2023-06-01",
+          "1.32",
+          "1.27"
+        ],
+        [
+          "2023-07-01",
+          "1.35",
+          "1.29"
+        ],
+        [
+          "2023-08-01",
+          "1.38",
+          "1.31"
+        ],
+        [
+          "2023-09-01",
+          "1.40",
+          "1.33"
+        ],
+        [
+          "2023-10-01",
+          "1.42",
+          "1.35"
+        ],
+        [
+          "2023-11-01",
+          "1.45",
+          "1.37"
+        ]
+      ],
+      "content": "| 日期 | 单位净值 | 业绩比较基准 |\n| --- | --- | --- |\n| 2023-01-01 | 1.20 | 1.18 |\n| 2023-02-01 | 1.22 | 1.19 |\n| 2023-03-01 | 1.25 | 1.21 |\n| 2023-04-01 | 1.28 | 1.23 |\n| 2023-05-01 | 1.30 | 1.25 |\n| 2023-06-01 | 1.32 | 1.27 |\n| 2023-07-01 | 1.35 | 1.29 |\n| 2023-08-01 | 1.38 | 1.31 |\n| 2023-09-01 | 1.40 | 1.33 |\n| 2023-10-01 | 1.42 | 1.35 |\n| 2023-11-01 | 1.45 | 1.37 |"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "05",
+      "content": "05"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "资产配置图",
+      "content": "资产配置图"
+    },
+    {
+      "id": "paragraph_36",
+      "type": "paragraph",
+      "text": "最新的股/债/现金分布",
+      "content": "最新的股/债/现金分布"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "资产配置（%）",
+      "headers": [
+        "类型",
+        "占比"
+      ],
+      "rows": [
+        [
+          "股票",
+          "60%"
+        ],
+        [
+          "债券",
+          "30%"
+        ],
+        [
+          "现金",
+          "10%"
+        ]
+      ],
+      "content": "| 类型 | 占比 |\n| ------ | ------ |\n| 股票 | 60% |\n| 债券 | 30% |\n| 现金 | 10% |"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h2_7",
+      "type": "h2",
+      "text": "06",
+      "content": "06"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "行业/持仓分析",
+      "content": "行业/持仓分析"
+    },
+    {
+      "id": "paragraph_37",
+      "type": "paragraph",
+      "text": "前十大重仓行业或个股",
+      "content": "前十大重仓行业或个股"
+    },
+    {
+      "id": "chart_3",
+      "type": "chart",
+      "chart_type": "barh",
+      "title": "前十大重仓行业",
+      "headers": [
+        "行业",
+        "持仓比例"
+      ],
+      "rows": [
+        [
+          "新能源汽车",
+          "15.2%"
+        ],
+        [
+          "消费电子",
+          "12.5%"
+        ],
+        [
+          "医药生物",
+          "10.8%"
+        ],
+        [
+          "金融",
+          "9.5%"
+        ],
+        [
+          "互联网",
+          "8.2%"
+        ],
+        [
+          "食品饮料",
+          "7.8%"
+        ],
+        [
+          "机械设备",
+          "6.5%"
+        ],
+        [
+          "房地产",
+          "5.3%"
+        ],
+        [
+          "农林牧渔",
+          "4.1%"
+        ],
+        [
+          "交通运输",
+          "3.9%"
+        ]
+      ],
+      "content": "| 行业 | 持仓比例 |\n| ------ | ------ |\n| 新能源汽车 | 15.2% |\n| 消费电子 | 12.5% |\n| 医药生物 | 10.8% |\n| 金融 | 9.5% |\n| 互联网 | 8.2% |\n| 食品饮料 | 7.8% |\n| 机械设备 | 6.5% |\n| 房地产 | 5.3% |\n| 农林牧渔 | 4.1% |\n| 交通运输 | 3.9% |"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "h2_8",
+      "type": "h2",
+      "text": "07",
+      "content": "07"
+    },
+    {
+      "id": "h3_7",
+      "type": "h3",
+      "text": "综合评价",
+      "content": "综合评价"
+    },
+    {
+      "id": "paragraph_38",
+      "type": "paragraph",
+      "text": "从业绩、风险、稳定性、经理能力等维度给出星级或评分",
+      "content": "从业绩、风险、稳定性、经理能力等维度给出星级或评分"
+    },
+    {
+      "id": "paragraph_39",
+      "type": "paragraph",
+      "text": "📊 综合评价",
+      "content": "📊 综合评价"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "评价维度",
+        "评分"
+      ],
+      "rows": [
+        [
+          "业绩",
+          "4.5/5"
+        ],
+        [
+          "风险",
+          "3.8/5"
+        ],
+        [
+          "稳定性",
+          "4.2/5"
+        ],
+        [
+          "经理能力",
+          "4.7/5"
+        ]
+      ],
+      "content": "| 评价维度 | 评分 |\n| ------ | ------ |\n| 业绩 | 4.5/5 |\n| 风险 | 3.8/5 |\n| 稳定性 | 4.2/5 |\n| 经理能力 | 4.7/5 |"
+    },
+    {
+      "id": "paragraph_40",
+      "type": "paragraph",
+      "text": "📌 **总评**：该基金在业绩和经理能力方面表现优异，但风险控制仍有提升空间。",
+      "content": "📌 **总评**：该基金在业绩和经理能力方面表现优异，但风险控制仍有提升空间。"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h2_9",
+      "type": "h2",
+      "text": "08",
+      "content": "08"
+    },
+    {
+      "id": "h3_8",
+      "type": "h3",
+      "text": "适合场景",
+      "content": "适合场景"
+    },
+    {
+      "id": "paragraph_41",
+      "type": "paragraph",
+      "text": "提示该基金更适合“长期定投”、“激进配置”或“稳健补充”",
+      "content": "提示该基金更适合“长期定投”、“激进配置”或“稳健补充”"
+    },
+    {
+      "id": "focus_paragraph_13",
+      "type": "focus_paragraph",
+      "text": "**适合场景**",
+      "content": "**适合场景**"
+    },
+    {
+      "id": "paragraph_42",
+      "type": "paragraph",
+      "text": "华夏成长混合基金适合“长期定投”。该基金具备良好的业绩表现和稳定的管理团队，适合长期持有并逐步积累财富。",
+      "content": "华夏成长混合基金适合“长期定投”。该基金具备良好的业绩表现和稳定的管理团队，适合长期持有并逐步积累财富。"
+    },
+    {
+      "id": "paragraph_43",
+      "type": "paragraph",
+      "text": "长期定投",
+      "content": "长期定投"
+    },
+    {
+      "id": "link_6",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/suitable-scenario",
+      "content": "label:查看详情, href:https://example.com/suitable-scenario"
+    },
+    {
+      "id": "hr_9",
+      "type": "hr"
+    },
+    {
+      "id": "h2_10",
+      "type": "h2",
+      "text": "09",
+      "content": "09"
+    },
+    {
+      "id": "h3_9",
+      "type": "h3",
+      "text": "行动建议",
+      "content": "行动建议"
+    },
+    {
+      "id": "paragraph_44",
+      "type": "paragraph",
+      "text": "基于当前市场位置和基金特性，给出增持/持有/减持的倾向性建议",
+      "content": "基于当前市场位置和基金特性，给出增持/持有/减持的倾向性建议"
+    },
+    {
+      "id": "paragraph_45",
+      "type": "paragraph",
+      "text": "🚀 行动建议",
+      "content": "🚀 行动建议"
+    },
+    {
+      "id": "paragraph_46",
+      "type": "paragraph",
+      "text": "基于当前市场位置和基金特性，建议投资者继续持有华夏成长混合基金。尽管短期内市场波动较大，但该基金长期表现稳定，具备较好的投资价值。",
+      "content": "基于当前市场位置和基金特性，建议投资者继续持有华夏成长混合基金。尽管短期内市场波动较大，但该基金长期表现稳定，具备较好的投资价值。"
+    },
+    {
+      "id": "link_7",
+      "type": "link",
+      "label": "继续持有",
+      "href": "https://example.com/hold",
+      "content": "label:继续持有, href:https://example.com/hold"
+    },
+    {
+      "id": "link_8",
+      "type": "link",
+      "label": "订阅更新",
+      "href": "https://example.com/subscribe",
+      "content": "label:订阅更新, href:https://example.com/subscribe"
+    }
+  ]
+}

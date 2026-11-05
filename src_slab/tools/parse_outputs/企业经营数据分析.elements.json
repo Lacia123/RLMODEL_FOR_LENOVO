@@ -1,0 +1,726 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\企业经营数据分析.md",
+  "element_count": 68,
+  "type_counts": {
+    "h3": 6,
+    "image": 13,
+    "paragraph": 25,
+    "hr": 6,
+    "chart": 3,
+    "table": 3,
+    "focus_paragraph": 5,
+    "icon": 6,
+    "long_p": 1
+  },
+  "elements": [
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "📊 **Q2指标概览**",
+      "content": "📊 **Q2指标概览**"
+    },
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "",
+      "src": "https://upms-cdn.dingcloud.com/back/aigui/2.png",
+      "content": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/2.png"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "Target(K $) 673,600.00",
+      "content": "Target(K $) 673,600.00"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "Q2指标",
+      "content": "Q2指标"
+    },
+    {
+      "id": "image_2",
+      "type": "image",
+      "alt": "",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/mg7yr1wx3y6vl1bthnavybx7m84xn89820251210173816933.png",
+      "content": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/mg7yr1wx3y6vl1bthnavybx7m84xn89820251210173816933.png"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "FCST(K $) 691,856.00",
+      "content": "FCST(K $) 691,856.00"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "Q2指标",
+      "content": "Q2指标"
+    },
+    {
+      "id": "image_3",
+      "type": "image",
+      "alt": "",
+      "src": "https://upms-cdn.dingcloud.com/back/aigui/1.png",
+      "content": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/1.png"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "完成率:103%",
+      "content": "完成率:103%"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "Q2指标",
+      "content": "Q2指标"
+    },
+    {
+      "id": "image_4",
+      "type": "image",
+      "alt": "",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/eilrbkiru3886h9b01qj8l40715i324d20251210173417353.png",
+      "content": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/eilrbkiru3886h9b01qj8l40715i324d20251210173417353.png"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "YoY +27%",
+      "content": "YoY +27%"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "Q2指标",
+      "content": "Q2指标"
+    },
+    {
+      "id": "image_5",
+      "type": "image",
+      "alt": "",
+      "src": "https://upms-cdn.dingcloud.com/back/aigui/4.png",
+      "content": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/4.png"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "GP 8%",
+      "content": "GP 8%"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "Q2指标",
+      "content": "Q2指标"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "📌 **核心指标**",
+      "content": "📌 **核心指标**"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "Q2经营数据看板",
+      "content": "Q2经营数据看板"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "bar",
+      "title": "产线经营数据Q2-FCST(K$)",
+      "headers": [
+        "产线",
+        "FCST"
+      ],
+      "rows": [
+        [
+          "臻算服务",
+          "212,396.00"
+        ],
+        [
+          "xCloud智能云",
+          "180,912.00"
+        ],
+        [
+          "全周期AI服务",
+          "156,832.00"
+        ],
+        [
+          "智能体矩阵",
+          "96,492.00"
+        ],
+        [
+          "可持续发展解决方案ESG",
+          "45,224.00"
+        ]
+      ],
+      "content": "| 产线 | FCST |\n|------|--------|\n|臻算服务 | 212,396.00  |\n|xCloud智能云 | 180,912.00 |\n|全周期AI服务|  156,832.00 |\n|智能体矩阵 | 96,492.00   |\n|可持续发展解决方案ESG | 45,224.00 |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "barh",
+      "title": "区域经营数据Q2-FCST(K$)",
+      "headers": [
+        "区域",
+        "FCST"
+      ],
+      "rows": [
+        [
+          "华北",
+          "153,666.00"
+        ],
+        [
+          "华东",
+          "148,968.00"
+        ],
+        [
+          "华南",
+          "113,785.00"
+        ],
+        [
+          "东南",
+          "102,635.00"
+        ],
+        [
+          "中东",
+          "56,323.00"
+        ],
+        [
+          "西南",
+          "50,600.00"
+        ],
+        [
+          "西北",
+          "28,356.00"
+        ],
+        [
+          "东北",
+          "21,102.00"
+        ]
+      ],
+      "content": "| 区域| FCST |\n|------|--------|\n|华北 | 153,666.00  |\n|华东| 148,968.00 |\n|华南  | 113,785.00 |\n|东南| 102,635.00 |\n|中东 | 56,323.00 |\n| 西南 | 50,600.00 |\n| 西北 | 28,356.00 |\n| 东北 | 21,102.00 |"
+    },
+    {
+      "id": "chart_3",
+      "type": "chart",
+      "chart_type": "donut_chart",
+      "title": "行业经营数据Q2-FCST(K$)",
+      "headers": [
+        "行业",
+        "FCST"
+      ],
+      "rows": [
+        [
+          "制造",
+          "125,546.20"
+        ],
+        [
+          "教育",
+          "112,655.50"
+        ],
+        [
+          "运营商",
+          "92,413.90"
+        ],
+        [
+          "政府",
+          "76,636.80"
+        ],
+        [
+          "互联网",
+          "51,811.90"
+        ],
+        [
+          "公交能",
+          "50,600.00"
+        ],
+        [
+          "金融",
+          "43,136.10"
+        ],
+        [
+          "其他",
+          "111,349.50"
+        ]
+      ],
+      "content": "| 行业 | FCST |\n|------|--------|\n| 制造 | 125,546.20 |\n| 教育 | 112,655.50 |\n| 运营商|  92,413.90 |\n|政府 |  76,636.80  |\n| 互联网 | 51,811.90 |\n| 公交能 | 50,600.00 |\n| 金融 |  43,136.10 |\n| 其他|  111,349.50 |"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "Q2 经营数据明细",
+      "content": "Q2 经营数据明细"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "📊 产线经营数据",
+      "content": "📊 产线经营数据"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "Q2经营数据",
+      "content": "Q2经营数据"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "产线",
+        "Target(K$)",
+        "FCST(K$)",
+        "完成率",
+        "时间",
+        "YoY"
+      ],
+      "rows": [
+        [
+          "智能体矩阵",
+          "88,000.00",
+          "96,492.00",
+          "110%",
+          "Q2",
+          "+106%"
+        ],
+        [
+          "xCloud智能云",
+          "168,000.00",
+          "180,912.00",
+          "108%",
+          "Q2",
+          "+123%"
+        ],
+        [
+          "可持续发展解决方案ESG",
+          "43,200.00",
+          "45,224.00",
+          "105%",
+          "Q2",
+          "+160%"
+        ],
+        [
+          "臻算服务",
+          "224,000.00",
+          "212,396.00",
+          "95%",
+          "Q2",
+          "+105%"
+        ],
+        [
+          "全周期AI服务",
+          "150,400.00",
+          "156,832.00",
+          "104%",
+          "Q2",
+          "+108%"
+        ]
+      ],
+      "content": "| 产线 | Target(K$) |FCST(K$) |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- |  \n|智能体矩阵 | 88,000.00 |96,492.00  |  110% |  Q2 | +106% |\n| xCloud智能云 | 168,000.00 |180,912.00 |  108%|  Q2 |+123% |\n| 可持续发展解决方案ESG | 43,200.00 |45,224.00 |  105% |  Q2 |+160% |\n| 臻算服务 | 224,000.00 | 212,396.00  |  95% |  Q2 |+105% |\n| 全周期AI服务 | 150,400.00 | 156,832.00  |  104% |  Q2 |+108% |"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "📊 区域经营数据",
+      "content": "📊 区域经营数据"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "Q2经营数据",
+      "content": "Q2经营数据"
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "headers": [
+        "区域",
+        "Target(K$)",
+        "FCST(K$)）",
+        "完成率",
+        "时间",
+        "YoY"
+      ],
+      "rows": [
+        [
+          "华北",
+          "149,980.00",
+          "153,666.00",
+          "103%",
+          "Q2",
+          "+25%"
+        ],
+        [
+          "西北",
+          "30,680.00",
+          "28,356.00",
+          "92%",
+          "Q2",
+          "+22%"
+        ],
+        [
+          "东北",
+          "23,060.00",
+          "21,102.00",
+          "92%",
+          "Q2",
+          "+20%"
+        ],
+        [
+          "中东",
+          "49,690.00",
+          "56,323.00",
+          "113%",
+          "Q2",
+          "+32%"
+        ],
+        [
+          "华东",
+          "146,000.00",
+          "148,968.00",
+          "102%",
+          "Q2",
+          "+28%"
+        ],
+        [
+          "华南",
+          "117,140.00",
+          "113,785.00",
+          "97%",
+          "Q2",
+          "+26%"
+        ],
+        [
+          "西南",
+          "58,000.00",
+          "50,600.00",
+          "87%",
+          "Q2",
+          "+18%"
+        ],
+        [
+          "东南",
+          "99,050.00",
+          "102,635.00",
+          "104%",
+          "Q2",
+          "+26%"
+        ]
+      ],
+      "content": "| 区域 | Target(K$) |FCST(K$)） |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- |  \n|华北 | 149,980.00 |153,666.00  |  103% |  Q2 | +25% |\n| 西北 | 30,680.00 |28,356.00 |  92%|  Q2 |+22% |\n| 东北 | 23,060.00 |21,102.00 |  92% |  Q2 |+20% |\n| 中东 | 49,690.00 | 56,323.00  |  113% |  Q2 |+32% |\n| 华东 | 146,000.00 | 148,968.00  |  102% |  Q2 |+28% |\n| 华南 | 117,140.00 |113,785.00  |  97% |  Q2 |+26% |\n|西南 | 58,000.00 |50,600.00 |  87% |  Q2 |+18% |\n| 东南 | 99,050.00 | 102,635.00  |  104% |  Q2 |+26% |"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "📊 行业经营数据",
+      "content": "📊 行业经营数据"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "Q2经营数据",
+      "content": "Q2经营数据"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "headers": [
+        "行业",
+        "Target(K$)",
+        "FCST(K$)）",
+        "完成率",
+        "时间",
+        "YoY"
+      ],
+      "rows": [
+        [
+          "政府",
+          "149,980.00",
+          "153,666.00",
+          "103%",
+          "Q2",
+          "+25%"
+        ],
+        [
+          "制造",
+          "30,680.00",
+          "28,356.00",
+          "92%",
+          "Q2",
+          "+22%"
+        ],
+        [
+          "金融",
+          "23,060.00",
+          "21,102.00",
+          "92%",
+          "Q2",
+          "+20%"
+        ],
+        [
+          "教育",
+          "49,690.00",
+          "56,323.00",
+          "113%",
+          "Q2",
+          "+32%"
+        ],
+        [
+          "运营商",
+          "146,000.00",
+          "148,968.00",
+          "102%",
+          "Q2",
+          "+28%"
+        ],
+        [
+          "互联网",
+          "117,140.00",
+          "113,785.00",
+          "97%",
+          "Q2",
+          "+26%"
+        ],
+        [
+          "西南",
+          "58,000.00",
+          "50,600.00",
+          "87%",
+          "Q2",
+          "+18%"
+        ],
+        [
+          "东南",
+          "99,050.00",
+          "102,635.00",
+          "104%",
+          "Q2",
+          "+26%"
+        ]
+      ],
+      "content": "| 行业 | Target(K$) |FCST(K$)） |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- |  \n|政府  | 149,980.00 |153,666.00  |  103% |  Q2 | +25% |\n| 制造 | 30,680.00 |28,356.00 |  92%|  Q2 |+22% |\n| 金融 | 23,060.00 |21,102.00 |  92% |  Q2 |+20% |\n|  教育 | 49,690.00 | 56,323.00  |  113% |  Q2 |+32% |\n| 运营商 | 146,000.00 | 148,968.00  |  102% |  Q2 |+28% |\n| 互联网 | 117,140.00 |113,785.00  |  97% |  Q2 |+26% |\n|西南 | 58,000.00 |50,600.00 |  87% |  Q2 |+18% |\n| 东南 | 99,050.00 | 102,635.00  |  104% |  Q2 |+26% |"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "🔎 **机会洞查**",
+      "content": "🔎 **机会洞查**"
+    },
+    {
+      "id": "image_6",
+      "type": "image",
+      "alt": "",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/420251210174021349.jpg",
+      "content": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/420251210174021349.jpg"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**高增长业务领域**",
+      "content": "**高增长业务领域**"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "ESG解决方案（YoY 160%）与xCloud智能云（YoY 123%）表现亮眼，反映绿色科技与云服务市场需求爆发式增长，建议优先配置资源抢占市场。",
+      "content": "ESG解决方案（YoY 160%）与xCloud智能云（YoY 123%）表现亮眼，反映绿色科技与云服务市场需求爆发式增长，建议优先配置资源抢占市场。"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "政府（YoY 25%）与教育行业（YoY 32%）受政策驱动显著，可联合推出定制化解决方案，强化政企合作渠道。",
+      "content": "政府（YoY 25%）与教育行业（YoY 32%）受政策驱动显著，可联合推出定制化解决方案，强化政企合作渠道。"
+    },
+    {
+      "id": "image_7",
+      "type": "image",
+      "alt": "",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/520251210174144865.jpg",
+      "content": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/520251210174144865.jpg"
+    },
+    {
+      "id": "focus_paragraph_2",
+      "type": "focus_paragraph",
+      "text": "**区域发展潜力**",
+      "content": "**区域发展潜力**"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "近中东（113%完成率）与华北（103%）超预期增长，建议设立区域中心，复制成功经验至其他地区。",
+      "content": "近中东（113%完成率）与华北（103%）超预期增长，建议设立区域中心，复制成功经验至其他地区。"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "西北/东北完成率低于95%，需警惕经济下行对本地化业务的冲击，探索轻资产运营模式",
+      "content": "西北/东北完成率低于95%，需警惕经济下行对本地化业务的冲击，探索轻资产运营模式"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "⚠ **异常波动分析**",
+      "content": "⚠ **异常波动分析**"
+    },
+    {
+      "id": "focus_paragraph_3",
+      "type": "focus_paragraph",
+      "text": "**臻算服务目标偏差**",
+      "content": "**臻算服务目标偏差**"
+    },
+    {
+      "id": "image_8",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png"
+    },
+    {
+      "id": "icon_1",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "问题：完成率95%（目标224Kvs实际212K），YoY 105%显示需求增长但目标设定过高。",
+      "content": "问题：完成率95%（目标224Kvs实际212K），YoY 105%显示需求增长但目标设定过高。"
+    },
+    {
+      "id": "image_9",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png"
+    },
+    {
+      "id": "icon_2",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "建议：①重新校准目标，参考历史数据与市场容量调整KPI；②分析未达标客户案例，优化报价策略与交付周期。",
+      "content": "建议：①重新校准目标，参考历史数据与市场容量调整KPI；②分析未达标客户案例，优化报价策略与交付周期。"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "focus_paragraph_4",
+      "type": "focus_paragraph",
+      "text": "**制造/金融行业增长停滞**",
+      "content": "**制造/金融行业增长停滞**"
+    },
+    {
+      "id": "image_10",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png"
+    },
+    {
+      "id": "icon_3",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "问题：制造行业完成率92%（YoY 22%），金融行业完成率92%（YoY 20%），均低于行业均值（105%），且同比增速显著落后于高增长领域（如ESG、教育）",
+      "content": "问题：制造行业完成率92%（YoY 22%），金融行业完成率92%（YoY 20%），均低于行业均值（105%），且同比增速显著落后于高增长领域（如ESG、教育）"
+    },
+    {
+      "id": "image_11",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png"
+    },
+    {
+      "id": "icon_4",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "建议：①核查原始数据录入准确性，明确目标定义口径；②分若数据无误，需拆分服务模块，区分高/低价值客户贡献度。",
+      "content": "建议：①核查原始数据录入准确性，明确目标定义口径；②分若数据无误，需拆分服务模块，区分高/低价值客户贡献度。"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "focus_paragraph_5",
+      "type": "focus_paragraph",
+      "text": "**西南区域增长乏力**",
+      "content": "**西南区域增长乏力**"
+    },
+    {
+      "id": "image_12",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png"
+    },
+    {
+      "id": "icon_5",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "问题：完成率87%（YoY 18%），显著低于区域均值。",
+      "content": "问题：完成率87%（YoY 18%），显著低于区域均值。"
+    },
+    {
+      "id": "image_13",
+      "type": "image",
+      "alt": "",
+      "src": "https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png",
+      "content": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png"
+    },
+    {
+      "id": "icon_6",
+      "type": "icon",
+      "text": "📌",
+      "content": "📌"
+    },
+    {
+      "id": "long_p_1",
+      "type": "long_p",
+      "text": "建议：①行业深度分析：调研客户痛点，针对性开发轻量化、低成本的解决方案（如SaaS化工具）；②生态合作：联合行业ISV（独立软件开发商）或咨询公司，提供“技术+业务”捆绑服务；③政策借力：针对金融业，结合监管科技（RegTech）需求设计合规性产品。",
+      "content": "建议：①行业深度分析：调研客户痛点，针对性开发轻量化、低成本的解决方案（如SaaS化工具）；②生态合作：联合行业ISV（独立软件开发商）或咨询公司，提供“技术+业务”捆绑服务；③政策借力：针对金融业，结合监管科技（RegTech）需求设计合规性产品。"
+    }
+  ]
+}

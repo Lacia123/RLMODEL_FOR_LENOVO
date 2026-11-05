@@ -1,0 +1,19 @@
+{
+  "model_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\Model\\20260726_191452\\model2_epoch_60.pth",
+  "model_tag": "20260726_191452_epoch_60",
+  "data_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all",
+  "output_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\model_test2\\20260726_191452_epoch_60",
+  "device": "cpu",
+  "deterministic": true,
+  "tested_files": 18,
+  "grand_steps": 348,
+  "grand_total_reward": 1059.9,
+  "grand_avg_reward": 3.045689655172414,
+  "grand_illegal_repeat_rate": 0.0,
+  "grand_type_mismatch_rate": 0.020114942528735632,
+  "skipped_blocks": 0,
+  "per_file_json_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\model_test2\\20260726_191452_epoch_60\\per_file_json",
+  "per_file_psuip_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\model_test2\\20260726_191452_epoch_60\\psuip",
+  "per_file_labeled_md_dir": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\model_test2\\20260726_191452_epoch_60\\labeled_md",
+  "skip_illegal_elements_in_psuip": false
+}

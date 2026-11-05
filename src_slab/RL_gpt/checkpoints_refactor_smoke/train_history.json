@@ -1,0 +1,27 @@
+[
+  {
+    "epoch": 1,
+    "train_policy_loss": -1.5894572769070692e-08,
+    "train_value_loss": 37.5440788269043,
+    "train_entropy": 1.4050564765930176,
+    "eval_mean_reward": -12.950000000000003,
+    "eval_mean_accuracy": 0.032520325203252036,
+    "episodes": [
+      {
+        "page_id": "image",
+        "reward": -15.100000000000001,
+        "accuracy": 0.0
+      },
+      {
+        "page_id": "image_copy",
+        "reward": -14.400000000000002,
+        "accuracy": 0.0975609756097561
+      },
+      {
+        "page_id": "image_copy_2",
+        "reward": -9.350000000000001,
+        "accuracy": 0.0
+      }
+    ]
+  }
+]

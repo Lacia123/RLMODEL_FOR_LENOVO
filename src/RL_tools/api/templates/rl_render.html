@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    {% set root_path = (request.scope.get("root_path") or "") %}
+    <link rel="stylesheet" href="{{ root_path }}/static/styles.css">
+</head>
+<body>
+    <script>
+        window.__RL_TOOLS_PATH_PREFIX__ = {{ root_path | tojson }};
+        window.__RL_TOOLS_ENDPOINTS__ = {
+            rl_models: {{ (root_path + "/api/rl-models") | tojson }},
+            render_blocks: {{ (root_path + "/api/render-blocks") | tojson }}
+        };
+    </script>
+    <main class="page">
+        <nav class="page-nav">
+            <a class="nav-link" href="{{ url_for('rl_visual_index') }}">tools2 Pipeline</a>
+            <a class="nav-link active" href="{{ url_for('rl_visual_rl_render') }}">RL 已分块渲染</a>
+            <a class="nav-link" href="{{ url_for('rl_visual_llm_markdown') }}">Qwen Markdown 生成</a>
+        </nav>
+
+        <section class="panel hero">
+            <h1>{{ title }}</h1>
+            <p class="muted">
+                将已经分好块的 Markdown 直接送入 `new_card_utils2/test_model.py` 的推理链路，输出最终 labeled markdown。
+            </p>
+            <p class="muted">
+                输入格式应为带 `<heroCard>...</heroCard>`、`<feedListCard>...</feedListCard>` 等卡片块的 Markdown；不支持的标签会原样透传。
+            </p>
+        </section>
+
+        <section class="grid">
+            <section class="panel">
+                <div class="section-title">
+                    <h2>已分块输入</h2>
+                    <button id="submitButton" class="primary">运行 RL 渲染</button>
+                </div>
+
+                <label class="field">
+                    <span>文件名</span>
+                    <input id="filename" type="text" value="grouped_input.md" placeholder="grouped_input.md">
+                </label>
+
+                <label class="field">
+                    <span>已分块 Markdown</span>
+                    <textarea id="markdownInput" rows="18" spellcheck="false" placeholder="<heroCard>&#10;# 标题&#10;副标题&#10;![cover](https://example.com/a.png)&#10;[查看详情](https://example.com)&#10;</heroCard>"></textarea>
+                </label>
+
+                <div class="row">
+                    <label class="field">
+                        <span>device</span>
+                        <select id="device">
+                            <option value="auto">auto</option>
+                            <option value="cpu">cpu</option>
+                            <option value="cuda">cuda</option>
+                            <option value="cuda:0">cuda:0</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span>seed</span>
+                        <input id="seed" type="number" value="0" min="0">
+                    </label>
+                </div>
+
+                <label class="checkbox">
+                    <input id="deterministic" type="checkbox" checked>
+                    <span>确定性推理（argmax）</span>
+                </label>
+
+                <label class="checkbox">
+                    <input id="skipIllegal" type="checkbox" checked>
+                    <span>最终 markdown 跳过非法 / 类型错配元素</span>
+                </label>
+
+                <label class="checkbox">
+                    <input id="applyFallback" type="checkbox" checked>
+                    <span>启用 image / text-in-button 兜底修正</span>
+                </label>
+
+                <label class="checkbox option-struck" title="前端已停用：不会向 workspace 落盘调试产物">
+                    <input id="saveArtifacts" type="checkbox" disabled aria-disabled="true" tabindex="-1">
+                    <span>保存流程产物到 workspace（调试用）</span>
+                </label>
+
+                <details class="advanced">
+                    <summary>高级参数</summary>
+                    <div class="advanced-grid">
+                        <label class="field full-width">
+                            <span>model_path</span>
+                            <input id="modelPath" type="hidden" value="">
+                            <div class="model-picker">
+                                <div id="selectedModelLabel" class="model-picker-display">正在加载模型列表...</div>
+                                <div id="modelGroupList" class="model-group-list"></div>
+                            </div>
+                            <div class="inline-row">
+                                <button id="reloadModelListButton" type="button" class="secondary compact-button">刷新列表</button>
+                                <button id="useDefaultModelButton" type="button" class="secondary compact-button">使用默认模型</button>
+                            </div>
+                        </label>
+                        <div class="field full-width">
+                            <span>模型说明</span>
+                            <div id="modelListHint" class="inline-note">将从 `new_card_utils2/Model`（由 config.MODEL_SAVE_PATH 决定）自动读取当前 checkpoint 列表。</div>
+                        </div>
+                    </div>
+                </details>
+            </section>
+
+            <section class="panel">
+                <div class="section-title">
+                    <h2>结果</h2>
+                    <button id="copyButton" class="secondary" disabled>复制当前结果</button>
+                </div>
+
+                <div id="statusBar" class="status">等待运行</div>
+                <div id="metaBar" class="meta"></div>
+                <div id="messageBar" class="messages"></div>
+
+                <div id="tabs" class="tabs"></div>
+                <pre id="resultViewer" class="viewer">运行后将在这里展示最终 labeled markdown 与调试信息。</pre>
+            </section>
+        </section>
+    </main>
+
+    <script>
+        window.RL_RENDER_DEFAULTS = {{ defaults | tojson }};
+    </script>
+    <script src="{{ root_path }}/static/textarea_helpers.js"></script>
+    <script src="{{ root_path }}/static/rl_render.js"></script>
+</body>
+</html>

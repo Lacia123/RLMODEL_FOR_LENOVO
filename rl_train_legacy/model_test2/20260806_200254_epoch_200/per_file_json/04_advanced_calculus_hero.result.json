@@ -1,0 +1,759 @@
+{
+  "file": "04_advanced_calculus_hero.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\04_advanced_calculus_hero.md",
+  "block_count": 7,
+  "step_count": 31,
+  "total_reward": 74.9,
+  "avg_reward": 2.416129032258065,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.06451612903225806,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 1.7000000000000002,
+      "avg_reward": 0.42500000000000004,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "Advanced Calculus",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 0.9999995231628418,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "QUICK REFERENCE CARD",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": -1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:Holographic calculus structure, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+          "element_src": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+          "element_alt": "Holographic calculus structure",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "<button>⬇ Export Full Wiki (PDF)</button>",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "commit",
+          "confidence": 1.0,
+          "reward": -1.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 7.8,
+      "md_cut_reason": "compact_visual_summary"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 2,
+      "total_reward": 11.0,
+      "avg_reward": 5.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Subject",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Mathematical Analysis",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 0.9599513411521912,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 6.9,
+      "md_cut_reason": "heading_with_fact_line"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 2,
+      "total_reward": 11.0,
+      "avg_reward": 5.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Core Unit",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Functions & Limits",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 0.9609848856925964,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 6.9,
+      "md_cut_reason": "heading_with_fact_line"
+    },
+    {
+      "card_type": "targetStatCard",
+      "step_count": 4,
+      "total_reward": 10.5,
+      "avg_reward": 2.625,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "MASTER",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text",
+          "confidence": 0.9999642372131348,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Calculus in 14 Days.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "caption",
+          "confidence": 0.9999996423721313,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "240",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "subtitle",
+          "confidence": 0.9999849796295166,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "PROBLEMS",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 3,
+      "md_cut_score": 9.4,
+      "md_cut_reason": "single_target_metric"
+    },
+    {
+      "card_type": "targetStatCard",
+      "step_count": 5,
+      "total_reward": 7.7,
+      "avg_reward": 1.54,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "WEEKLY",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text",
+          "confidence": 0.9999752044677734,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Ship 5 review sets.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "caption",
+          "confidence": 0.9999994039535522,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "128",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "subtitle",
+          "confidence": 0.9999247789382935,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "USERS",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "paragraph",
+          "element_text": "<button>查看报告</button>",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "button",
+          "confidence": 0.9999986886978149,
+          "reward": 0.20000000000000018,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 4,
+      "md_cut_score": 9.4,
+      "md_cut_reason": "single_target_metric"
+    },
+    {
+      "card_type": "targetStatCard",
+      "step_count": 4,
+      "total_reward": 10.5,
+      "avg_reward": 2.625,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "DAILY",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text",
+          "confidence": 0.9999629259109497,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Tasks completed.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "caption",
+          "confidence": 0.9999898672103882,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "89",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "subtitle",
+          "confidence": 0.9999845027923584,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "ITEMS",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 5,
+      "md_cut_score": 9.4,
+      "md_cut_reason": "single_target_metric"
+    },
+    {
+      "card_type": "mistakesCard",
+      "step_count": 10,
+      "total_reward": 22.5,
+      "avg_reward": 2.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Weak Spots",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "h3",
+          "element_text": "Multivariable Calculus",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 0.9999998807907104,
+          "reward": 2.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "38% Mastery",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "12 Mistakes",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "h3",
+          "element_text": "Linear Algebra (Matrix)",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 0.9999998807907104,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "warning · 52% Mastery",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "paragraph",
+          "element_text": "8 Mistakes",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "h3",
+          "element_text": "Vector Spaces",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "61% Mastery",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 9,
+          "element_type": "paragraph",
+          "element_text": "5 Mistakes",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "mistakesCardItem_normal_text",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 6,
+      "md_cut_score": 9.3,
+      "md_cut_reason": "weak_spots_or_mistakes"
+    }
+  ],
+  "labeled_md": "<summaryCard>\n  <text>Advanced Calculus</text>\n  <title>QUICK REFERENCE CARD</title>\n  <backgroundImage src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\"></backgroundImage>\n  <commit>&lt;button&gt;⬇ Export Full Wiki (PDF)&lt;/button&gt;</commit>\n</summaryCard>\n\n<layout:row>\n<textCard>\n  <text_title>Subject</text_title>\n  <text_text>Mathematical Analysis</text_text>\n</textCard>\n\n<textCard>\n  <text_title>Core Unit</text_title>\n  <text_text>Functions &amp; Limits</text_text>\n</textCard>\n</layout:row>\n\n\n<layout:row>\n<targetStatCard>\n  <text>MASTER</text>\n  <caption>Calculus in 14 Days.</caption>\n  <subtitle>240</subtitle>\n  <title>PROBLEMS</title>\n</targetStatCard>\n\n<targetStatCard>\n  <text>WEEKLY</text>\n  <caption>Ship 5 review sets.</caption>\n  <subtitle>128</subtitle>\n  <title>USERS</title>\n  <button>&lt;button&gt;查看报告&lt;/button&gt;</button>\n</targetStatCard>\n</layout:row>\n\n\n<targetStatCard>\n  <text>DAILY</text>\n  <caption>Tasks completed.</caption>\n  <subtitle>89</subtitle>\n  <title>ITEMS</title>\n</targetStatCard>\n\n<mistakesCard>\n  <mistakesCardItem type=\"normal\">\n    <text>Weak Spots</text>\n  </mistakesCardItem>\n  <title>Multivariable Calculus</title>\n  <mistakesCardItem type=\"normal\">\n    <text>38% Mastery</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>12 Mistakes</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>Linear Algebra (Matrix)</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>warning · 52% Mastery</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>8 Mistakes</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>Vector Spaces</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>61% Mastery</text>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"normal\">\n    <text>5 Mistakes</text>\n  </mistakesCardItem>\n</mistakesCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <summaryCard>\n      <text>Advanced Calculus</text>\n      <title>QUICK REFERENCE CARD</title>\n      <backgroundImage src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\"></backgroundImage>\n      <commit>&lt;button&gt;⬇ Export Full Wiki (PDF)&lt;/button&gt;</commit>\n    </summaryCard>\n\n    <layout:row>\n    <textCard>\n      <text_title>Subject</text_title>\n      <text_text>Mathematical Analysis</text_text>\n    </textCard>\n\n    <textCard>\n      <text_title>Core Unit</text_title>\n      <text_text>Functions &amp; Limits</text_text>\n    </textCard>\n    </layout:row>\n\n    <layout:row>\n    <targetStatCard>\n      <text>MASTER</text>\n      <caption>Calculus in 14 Days.</caption>\n      <subtitle>240</subtitle>\n      <title>PROBLEMS</title>\n    </targetStatCard>\n\n    <targetStatCard>\n      <text>WEEKLY</text>\n      <caption>Ship 5 review sets.</caption>\n      <subtitle>128</subtitle>\n      <title>USERS</title>\n      <button>&lt;button&gt;查看报告&lt;/button&gt;</button>\n    </targetStatCard>\n    </layout:row>\n\n    <targetStatCard>\n      <text>DAILY</text>\n      <caption>Tasks completed.</caption>\n      <subtitle>89</subtitle>\n      <title>ITEMS</title>\n    </targetStatCard>\n\n    <mistakesCard>\n      <mistakesCardItem type=\"normal\">\n        <text>Weak Spots</text>\n      </mistakesCardItem>\n      <title>Multivariable Calculus</title>\n      <mistakesCardItem type=\"normal\">\n        <text>38% Mastery</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>12 Mistakes</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>Linear Algebra (Matrix)</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>warning · 52% Mastery</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>8 Mistakes</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>Vector Spaces</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>61% Mastery</text>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"normal\">\n        <text>5 Mistakes</text>\n      </mistakesCardItem>\n    </mistakesCard>\n\n  </layout:column>\n</layout:root>\n"
+}

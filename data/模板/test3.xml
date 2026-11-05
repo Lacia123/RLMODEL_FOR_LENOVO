@@ -1,0 +1,28 @@
+<textCard>
+  <text_title>限时</text_title>
+  <text_text> 联想、苹果和荣耀作为 AI-PC 市场的头部品牌，各自凭借独特的产品功能和市场策略在竞争中占据一席之地。以下是联想、苹果和荣耀的销售份额占比。</text_text>
+</textCard>
+<layout:row>
+<confirmableCard>
+  <visual src="https://sop-cdn.dingcloud.com/filez/icon/8mm6fa2u7foi4j38r6r67navgpttixwi20240708114129822.png"  />
+  <title>鼎道智联</title>
+  <body>正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字</body>
+</confirmableCard>
+<contentDisplayCard>
+  <image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&h=900"></image>
+  <title>东京塔夜景体验</title>
+  <subtitle>专属夜间登塔通道，包含城市观景与调酒课程</subtitle>
+  <tags>人气</tags>
+  <tags>必去</tags>
+  <rating>⭐ 4.7 · 2.1k 评价</rating>
+  <location>东京 · 港区</location>
+  <price>￥980 起</price>
+  <cta href="https://example.com/tokyo-night">查看详情</cta>
+</contentDisplayCard>
+
+</layout:row>
+<summaryCard>
+  <backgroundImage src="https://sop-cdn.dingcloud.com/aigui/file/rzrcm49z88yo6gnja2ehg7r87s9m72tt20260210101743900.png?w=400&h=400"></backgroundImage>
+  <title >a</title>
+  <text key="summary"></text>
+</summaryCard>

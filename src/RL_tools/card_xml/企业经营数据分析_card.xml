@@ -1,0 +1,174 @@
+<eventCard>
+### 📊 **Q2指标概览**
+
+![](https://upms-cdn.dingcloud.com/back/aigui/2.png)  
+Target(K $) 673,600.00  
+Q2指标
+</eventCard>
+
+<eventCard>
+![](https://sop-cdn.dingcloud.com/aigui/file/mg7yr1wx3y6vl1bthnavybx7m84xn89820251210173816933.png)  
+FCST(K $) 691,856.00  
+Q2指标
+</eventCard>
+
+<eventCard>
+![](https://upms-cdn.dingcloud.com/back/aigui/1.png)  
+完成率:103%  
+Q2指标
+</eventCard>
+
+<eventCard>
+![](https://sop-cdn.dingcloud.com/aigui/file/eilrbkiru3886h9b01qj8l40715i324d20251210173417353.png)  
+YoY +27%  
+Q2指标
+</eventCard>
+
+<eventCard>
+![](https://upms-cdn.dingcloud.com/back/aigui/4.png)  
+GP 8%  
+Q2指标
+</eventCard>
+
+<card:headerCard>
+### 📌 **核心指标**
+
+### Q2经营数据看板
+
+
+
+[chart:bar|产线经营数据Q2-FCST(K$)][event:chart_changed(bar,barh,pie)]
+| 产线 | FCST |
+|------|--------|
+|臻算服务 | 212,396.00  |
+|xCloud智能云 | 180,912.00 |
+|全周期AI服务|  156,832.00 |
+|智能体矩阵 | 96,492.00   |
+|可持续发展解决方案ESG | 45,224.00 |
+
+[chart:barh|区域经营数据Q2-FCST(K$)][event:chart_changed(barh,bar,pie)]
+| 区域| FCST |
+|------|--------|
+|华北 | 153,666.00  |
+|华东| 148,968.00 |
+|华南  | 113,785.00 |
+|东南| 102,635.00 |
+|中东 | 56,323.00 |
+| 西南 | 50,600.00 |
+| 西北 | 28,356.00 |
+| 东北 | 21,102.00 |
+
+[chart:donut_chart|行业经营数据Q2-FCST(K$)][event:chart_changed(donut_chart,barh,bar)]
+| 行业 | FCST |
+|------|--------|
+| 制造 | 125,546.20 |
+| 教育 | 112,655.50 |
+| 运营商|  92,413.90 |
+|政府 |  76,636.80  |
+| 互联网 | 51,811.90 |
+| 公交能 | 50,600.00 |
+| 金融 |  43,136.10 |
+| 其他|  111,349.50 |
+</card:headerCard>
+
+
+### Q2 经营数据明细
+<tableCard>
+📊 产线经营数据  
+Q2经营数据  
+
+| 产线 | Target(K$) |FCST(K$) |完成率|时间|YoY|
+| --- | --- | --- | --- | --- |  --- |  
+|智能体矩阵 | 88,000.00 |96,492.00  |  110% |  Q2 | +106% |
+| xCloud智能云 | 168,000.00 |180,912.00 |  108%|  Q2 |+123% |
+| 可持续发展解决方案ESG | 43,200.00 |45,224.00 |  105% |  Q2 |+160% |
+| 臻算服务 | 224,000.00 | 212,396.00  |  95% |  Q2 |+105% |
+| 全周期AI服务 | 150,400.00 | 156,832.00  |  104% |  Q2 |+108% |
+</tableCard>
+
+<tableCard>
+📊 区域经营数据  
+Q2经营数据  
+
+| 区域 | Target(K$) |FCST(K$)） |完成率|时间|YoY|
+| --- | --- | --- | --- | --- |  --- |  
+|华北 | 149,980.00 |153,666.00  |  103% |  Q2 | +25% |
+| 西北 | 30,680.00 |28,356.00 |  92%|  Q2 |+22% |
+| 东北 | 23,060.00 |21,102.00 |  92% |  Q2 |+20% |
+| 中东 | 49,690.00 | 56,323.00  |  113% |  Q2 |+32% |
+| 华东 | 146,000.00 | 148,968.00  |  102% |  Q2 |+28% |
+| 华南 | 117,140.00 |113,785.00  |  97% |  Q2 |+26% |
+|西南 | 58,000.00 |50,600.00 |  87% |  Q2 |+18% |
+| 东南 | 99,050.00 | 102,635.00  |  104% |  Q2 |+26% |
+</tableCard>
+
+<tableCard>
+📊 行业经营数据  
+Q2经营数据  
+
+| 行业 | Target(K$) |FCST(K$)） |完成率|时间|YoY|
+| --- | --- | --- | --- | --- |  --- |  
+|政府  | 149,980.00 |153,666.00  |  103% |  Q2 | +25% |
+| 制造 | 30,680.00 |28,356.00 |  92%|  Q2 |+22% |
+| 金融 | 23,060.00 |21,102.00 |  92% |  Q2 |+20% |
+|  教育 | 49,690.00 | 56,323.00  |  113% |  Q2 |+32% |
+| 运营商 | 146,000.00 | 148,968.00  |  102% |  Q2 |+28% |
+| 互联网 | 117,140.00 |113,785.00  |  97% |  Q2 |+26% |
+|西南 | 58,000.00 |50,600.00 |  87% |  Q2 |+18% |
+| 东南 | 99,050.00 | 102,635.00  |  104% |  Q2 |+26% |
+</tableCard>
+
+
+### 🔎 **机会洞查**
+<heroCard>
+![](https://sop-cdn.dingcloud.com/aigui/file/420251210174021349.jpg)  
+**高增长业务领域**  
+ESG解决方案（YoY 160%）与xCloud智能云（YoY 123%）表现亮眼，反映绿色科技与云服务市场需求爆发式增长，建议优先配置资源抢占市场。  
+政府（YoY 25%）与教育行业（YoY 32%）受政策驱动显著，可联合推出定制化解决方案，强化政企合作渠道。
+</heroCard>
+
+<heroCard>
+![](https://sop-cdn.dingcloud.com/aigui/file/520251210174144865.jpg)  
+**区域发展潜力**  
+近中东（113%完成率）与华北（103%）超预期增长，建议设立区域中心，复制成功经验至其他地区。  
+西北/东北完成率低于95%，需警惕经济下行对本地化业务的冲击，探索轻资产运营模式
+</heroCard>
+
+
+### ⚠ **异常波动分析**
+
+<feedListCard>
+**臻算服务目标偏差**
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png)  
+📌  
+问题：完成率95%（目标224Kvs实际212K），YoY 105%显示需求增长但目标设定过高。  
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png)  
+📌  
+建议：①重新校准目标，参考历史数据与市场容量调整KPI；②分析未达标客户案例，优化报价策略与交付周期。
+</feedListCard>
+
+<feedListCard>
+**制造/金融行业增长停滞**
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png)  
+📌  
+问题：制造行业完成率92%（YoY 22%），金融行业完成率92%（YoY 20%），均低于行业均值（105%），且同比增速显著落后于高增长领域（如ESG、教育）  
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png)  
+📌  
+建议：①核查原始数据录入准确性，明确目标定义口径；②分若数据无误，需拆分服务模块，区分高/低价值客户贡献度。
+</feedListCard>
+
+<feedListCard>
+**西南区域增长乏力**
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b73676013aa04f99061583e67305/image.png)  
+📌  
+问题：完成率87%（YoY 18%），显著低于区域均值。  
+
+![](https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16bd547850a61c377f346a0a85/image.png)  
+📌  
+建议：①行业深度分析：调研客户痛点，针对性开发轻量化、低成本的解决方案（如SaaS化工具）；②生态合作：联合行业ISV（独立软件开发商）或咨询公司，提供“技术+业务”捆绑服务；③政策借力：针对金融业，结合监管科技（RegTech）需求设计合规性产品。
+</feedListCard>

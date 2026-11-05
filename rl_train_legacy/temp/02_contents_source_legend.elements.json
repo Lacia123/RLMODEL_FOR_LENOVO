@@ -1,0 +1,142 @@
+{
+  "file": "02_contents_source_legend.md",
+  "source_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\02_contents_source_legend.md",
+  "blocks_count": 2,
+  "blocks": [
+    {
+      "block_index": 0,
+      "card_type": "showcaseCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "CONTENTS",
+          "content": "CONTENTS"
+        },
+        {
+          "id": "film_1",
+          "type": "film",
+          "label": "Definition of Functions",
+          "href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&title=Definition%20of%20Functions",
+          "content": "label:Definition of Functions, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&title=Definition%20of%20Functions",
+          "list_type": "ol",
+          "from_list": true
+        },
+        {
+          "id": "li_1",
+          "type": "li",
+          "text": "Fundamental Properties",
+          "content": "Fundamental Properties",
+          "list_type": "ol",
+          "from_list": true
+        },
+        {
+          "id": "li_2",
+          "type": "li",
+          "text": "Practical Applications",
+          "content": "Practical Applications",
+          "list_type": "ol",
+          "from_list": true
+        },
+        {
+          "id": "li_3",
+          "type": "li",
+          "text": "Visual Data Analysis",
+          "content": "Visual Data Analysis",
+          "list_type": "ol",
+          "from_list": true
+        }
+      ]
+    },
+    {
+      "block_index": 1,
+      "card_type": "textCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "SOURCE LEGEND",
+          "content": "SOURCE LEGEND"
+        },
+        {
+          "id": "icon_1",
+          "type": "icon",
+          "text": "🔵",
+          "content": "🔵"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Lecture Audio",
+          "content": "Lecture Audio"
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "Live classroom recording",
+          "content": "Live classroom recording"
+        },
+        {
+          "id": "icon_2",
+          "type": "icon",
+          "text": "🟣",
+          "content": "🟣"
+        },
+        {
+          "id": "paragraph_3",
+          "type": "paragraph",
+          "text": "Blackboard Photo",
+          "content": "Blackboard Photo"
+        },
+        {
+          "id": "paragraph_4",
+          "type": "paragraph",
+          "text": "Board capture from lecture",
+          "content": "Board capture from lecture"
+        },
+        {
+          "id": "icon_3",
+          "type": "icon",
+          "text": "🟠",
+          "content": "🟠"
+        },
+        {
+          "id": "paragraph_5",
+          "type": "paragraph",
+          "text": "Handwritten Note",
+          "content": "Handwritten Note"
+        },
+        {
+          "id": "paragraph_6",
+          "type": "paragraph",
+          "text": "Tablet ink export",
+          "content": "Tablet ink export"
+        },
+        {
+          "id": "icon_4",
+          "type": "icon",
+          "text": "🟢",
+          "content": "🟢"
+        },
+        {
+          "id": "paragraph_7",
+          "type": "paragraph",
+          "text": "Slide Card",
+          "content": "Slide Card"
+        },
+        {
+          "id": "paragraph_8",
+          "type": "paragraph",
+          "text": "Deck knowledge snippet",
+          "content": "Deck knowledge snippet"
+        },
+        {
+          "id": "paragraph_9",
+          "type": "paragraph",
+          "text": "4 source types",
+          "content": "4 source types"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "file": "05_exam_week.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\schedule\\05_exam_week.md",
+  "block_count": 3,
+  "step_count": 14,
+  "total_reward": 46.0,
+  "avg_reward": 3.2857142857142856,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "blocks": [
+    {
+      "card_type": "textCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "线性代数 · 考前串讲",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:13:00 - 14:30, href:https://example.com/schedule/1300-1430",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "13:00 - 14:30",
+          "element_href": "https://example.com/schedule/1300-1430",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 0.9999994039535522,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "105 教室",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "Patel 博士",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 7.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "自习时段 · 考试周备考",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:15:00 - 17:00, href:https://example.com/schedule/1500-1700",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "15:00 - 17:00",
+          "element_href": "https://example.com/schedule/1500-1700",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 0.9999994039535522,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "图书馆静音区 B",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "预约座位 #12",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 7.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    },
+    {
+      "card_type": "pairedImageTextCard",
+      "step_count": 6,
+      "total_reward": 6.0,
+      "avg_reward": 1.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "primary_body",
+          "confidence": 0.9995649456977844,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "1 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "secondary_title",
+          "confidence": 0.9963935017585754,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:特征值速查表, src:https://example.com/assets/la-cheatsheet.png, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "element_src": "https://example.com/assets/la-cheatsheet.png",
+          "element_alt": "特征值速查表",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "action": 6,
+          "pred_label": "secondary_image",
+          "confidence": 0.9998736381530762,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**适合打印 · 共 2 页**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "content",
+          "confidence": 0.999420166015625,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:特征值速查表, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "特征值速查表",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "action": 3,
+          "pred_label": "primary_image",
+          "confidence": 0.9910646677017212,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "540KB · Patel 博士 今早发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "secondary_body",
+          "confidence": 0.9995835423469543,
+          "reward": -2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -6.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ]
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null
+}

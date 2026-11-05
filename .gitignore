@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Local / IDE
+.idea/
+.vscode/
+*.log
+.DS_Store
+
+# Project caches
+**/__pycache__/
+src/rl_core/temp/
+src/some_data/data/md/temp/
+
+# Archives / dumps / local test outputs
+*.zip
+temp_test/html_dumps/
+temp_test/fill_random_result.txt
+**/tb_logs/
+**/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+rl_train_legacy/uiClip/model/
+.env
+.env.*
+credentials.json
+**/__pycache__/

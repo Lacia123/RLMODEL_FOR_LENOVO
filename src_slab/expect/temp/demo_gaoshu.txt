@@ -1,0 +1,95 @@
+<block 1 card=textCard score=9.300 reason=header_info_block>
+--- block_text ---
+| # Math Class
+| 
+| Haidian · Make-up Lesson
+| 
+| 17:54
+--- elements ---
+  [1] h1: Math Class
+  [2] paragraph: Haidian · Make-up Lesson
+  [3] paragraph: 17:54
+</block>
+
+<block 2 card=textCard score=8.800 reason=file_section_with_doc_link>
+--- block_text ---
+| ## Related Files
+| 
+| 8 related files
+| 
+| [数学课课件提纲-函数图像初步.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课课件提纲-函数图像初步.txt&title=数学课课件提纲-函数图像初步.txt)
+--- elements ---
+  [1] h2: Related Files
+  [2] paragraph: 8 related files
+  [3] film: label:数学课课件提纲-函数图像初步.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课课件提纲-函数图像初步.txt&title=数学课课件提纲-函数图像初步.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课课件提纲-函数图像初步.txt&title=数学课课件提纲-函数图像初步.txt)
+</block>
+
+<block 3 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [数学公式汇总.md](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学公式汇总.md&title=数学公式汇总.md)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:数学公式汇总.md, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学公式汇总.md&title=数学公式汇总.md (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学公式汇总.md&title=数学公式汇总.md)
+</block>
+
+<block 4 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [数学课堂练习题.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课堂练习题.txt&title=数学课堂练习题.txt)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:数学课堂练习题.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课堂练习题.txt&title=数学课堂练习题.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学课堂练习题.txt&title=数学课堂练习题.txt)
+</block>
+
+<block 5 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [数学考试复习提纲.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学考试复习提纲.txt&title=数学考试复习提纲.txt)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:数学考试复习提纲.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学考试复习提纲.txt&title=数学考试复习提纲.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学考试复习提纲.txt&title=数学考试复习提纲.txt)
+</block>
+
+<block 6 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [数学作业-第12周练习题.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学作业-第12周练习题.txt&title=数学作业-第12周练习题.txt)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:数学作业-第12周练习题.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学作业-第12周练习题.txt&title=数学作业-第12周练习题.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/数学作业-第12周练习题.txt&title=数学作业-第12周练习题.txt)
+</block>
+
+<block 7 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [初等数学知识点梳理.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/初等数学知识点梳理.txt&title=初等数学知识点梳理.txt)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:初等数学知识点梳理.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/初等数学知识点梳理.txt&title=初等数学知识点梳理.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/初等数学知识点梳理.txt&title=初等数学知识点梳理.txt)
+</block>
+
+<block 8 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [高等数学复习笔记.txt](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/高等数学复习笔记.txt&title=高等数学复习笔记.txt)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:高等数学复习笔记.txt, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/高等数学复习笔记.txt&title=高等数学复习笔记.txt (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/高等数学复习笔记.txt&title=高等数学复习笔记.txt)
+</block>
+
+<block 9 card=commonStyleServiceListDesc score=9.100 reason=compact_file_link_row>
+--- block_text ---
+| 📄
+| 
+| [线性代数数学讲义.md](ding://navigate-internal?action=open_document&url=file:///sdcard/Download/线性代数数学讲义.md&title=线性代数数学讲义.md)
+--- elements ---
+  [1] icon: 📄
+  [2] film: label:线性代数数学讲义.md, href:ding://navigate-internal?action=open_document&url=file:///sdcard/Download/线性代数数学讲义.md&title=线性代数数学讲义.md (href=ding://navigate-internal?action=open_document&url=file:///sdcard/Download/线性代数数学讲义.md&title=线性代数数学讲义.md)
+</block>

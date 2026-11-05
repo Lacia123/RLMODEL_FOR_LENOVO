@@ -1,0 +1,11 @@
+{
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "matched_mode_count": 3,
+  "matched_example_count": 2,
+  "block_count": 7,
+  "chart_count": 1,
+  "has_table": true,
+  "validation_passed": true,
+  "validation_errors": [],
+  "validation_warnings": []
+}

@@ -1,0 +1,25 @@
+<group 1 card=textCenterCard>
+  h1: 高等数学
+  paragraph: 401 教室 · 张老师
+  paragraph: 10:30 - 12:00
+</group>
+
+<group 2 card=summaryCard>
+  h2: 相关文件
+  paragraph: 4 个相关文件
+  image: alt:课件方案封面图, src:https://example.com/assets/courseware-cover.png, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6
+  focus_paragraph: **高效规划课堂课件与授课节奏**
+  film: label:高等数学课件, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6
+</group>
+
+<group 3 card=confirmableCard>
+  icon: 📄
+  film: label:高等数学课件, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FMathematics_Courseware.pptx&title=%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E8%AF%BE%E4%BB%B6
+  paragraph: 14MB 张老师发送
+</group>
+
+<group 4 card=commonStyleServiceList>
+  icon: 📄
+  film: label:专利资料汇总, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2FPatent_collection.docx&title=%E4%B8%93%E5%88%A9%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB
+  paragraph: Rebecca 一小时前发送
+</group>

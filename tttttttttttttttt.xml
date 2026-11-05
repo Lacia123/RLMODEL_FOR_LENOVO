@@ -1,0 +1,39 @@
+
+
+
+<layout:row>
+<layout:column>
+<textCard>
+  <text_title>限时</text_title>
+  <text_text> 联想、苹果和荣耀作为 AI-PC 市场的头部品牌，各自凭借独特的产品功能和市场策略在竞争中占据一席之地。以下是联想、苹果和荣耀的销售份额占比。</text_text>
+</textCard>
+<summaryCard>
+  <backgroundImage src="https://sop-cdn.dingcloud.com/aigui/file/rzrcm49z88yo6gnja2ehg7r87s9m72tt20260210101743900.png?w=400&h=400"></backgroundImage>
+  <title  >123333333</title>
+  <text >123132123</text>
+
+<commonStyleServiceListDesc>
+<icon key="icon">!!</icon>
+<layout:column>
+<title >123123</title>
+<desc >123123</desc>
+</layout:column>
+</commonStyleServiceListDesc>
+<commonStyleServiceListDesc>
+<icon key="icon">!!</icon>
+<layout:column>
+<title >123123</title>
+<desc >123123</desc>
+</layout:column>
+</commonStyleServiceListDesc>
+<commonStyleServiceListDesc>
+<icon key="icon">!!</icon>
+<layout:column>
+<title >123123</title>
+<desc >123123</desc>
+</layout:column>
+</commonStyleServiceListDesc>
+
+
+
+</layout:column>

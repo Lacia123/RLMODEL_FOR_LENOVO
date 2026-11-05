@@ -1,0 +1,977 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\世界杯球队分析推荐.md",
+  "element_count": 124,
+  "type_counts": {
+    "image": 19,
+    "hr": 14,
+    "h2": 11,
+    "h3": 9,
+    "h1": 1,
+    "quote": 3,
+    "paragraph": 21,
+    "focus_paragraph": 18,
+    "ul": 15,
+    "link": 9,
+    "chart": 2,
+    "table": 2
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "2026年世界杯球队分析界面",
+      "content": "2026年世界杯球队分析界面"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "⚽️ 球队档案",
+      "content": "⚽️ 球队档案"
+    },
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "详细球队档案与能力分析",
+      "content": "详细球队档案与能力分析"
+    },
+    {
+      "id": "quote_1",
+      "type": "quote",
+      "text": "涵盖每个球队的队徽、国旗、主教练、队长、世界排名、夺冠赔率等信息，以及六维或八维能力评估和攻防数据对比。实时更新新闻与动态。",
+      "content": "涵盖每个球队的队徽、国旗、主教练、队长、世界排名、夺冠赔率等信息，以及六维或八维能力评估和攻防数据对比。实时更新新闻与动态。"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "🏟 球队档案",
+      "content": "🏟 球队档案"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "更精准的去分析每个国家球队信息。",
+      "content": "更精准的去分析每个国家球队信息。"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "巴西国家队",
+      "content": "巴西国家队"
+    },
+    {
+      "id": "image_2",
+      "type": "image",
+      "alt": "巴西国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500",
+      "content": "alt:巴西国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_3",
+      "type": "image",
+      "alt": "",
+      "src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png",
+      "content": "alt:, src:https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png"
+    },
+    {
+      "id": "focus_paragraph_2",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_4",
+      "type": "image",
+      "alt": "",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png",
+      "content": "alt:, src:https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png"
+    },
+    {
+      "id": "ul_1",
+      "type": "ul",
+      "items": [
+        "主教练：蒂特",
+        "队长：内马尔",
+        "世界排名：1",
+        "夺冠赔率：1.5"
+      ],
+      "list_type": "ul",
+      "content": "主教练：蒂特\n队长：内马尔\n世界排名：1\n夺冠赔率：1.5"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_3",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_2",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.5/10",
+        "🛡 **防守**：8.8/10",
+        "🎯 **中场控制**：9.2/10",
+        "🔄 **板凳深度**：8.5/10",
+        "📐 **战术纪律**：8.9/10",
+        "🏆 **大赛经验**：9.0/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8.9/10\n🏆 **大赛经验**：9.0/10"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_1",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "阿根廷国家队",
+      "content": "阿根廷国家队"
+    },
+    {
+      "id": "image_5",
+      "type": "image",
+      "alt": "阿根廷国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900",
+      "content": "alt:阿根廷国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900"
+    },
+    {
+      "id": "focus_paragraph_4",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_6",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/argentina/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/argentina/flag-400.png"
+    },
+    {
+      "id": "focus_paragraph_5",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_7",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/argentina/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/argentina/flag-400.png"
+    },
+    {
+      "id": "ul_3",
+      "type": "ul",
+      "items": [
+        "主教练：斯卡洛尼",
+        "队长：梅西",
+        "世界排名：2",
+        "夺冠赔率：2.0"
+      ],
+      "list_type": "ul",
+      "content": "主教练：斯卡洛尼\n队长：梅西\n世界排名：2\n夺冠赔率：2.0"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_6",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_4",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.4/10",
+        "🛡 **防守**：8.7/10",
+        "🎯 **中场控制**：9.1/10",
+        "🔄 **板凳深度**：8.4/10",
+        "📐 **战术纪律**：8.8/10",
+        "🏆 **大赛经验**：9.1/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8.8/10\n🏆 **大赛经验**：9.1/10"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_2",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "西班牙国家队",
+      "content": "西班牙国家队"
+    },
+    {
+      "id": "image_8",
+      "type": "image",
+      "alt": "西班牙国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500",
+      "content": "alt:西班牙国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500"
+    },
+    {
+      "id": "focus_paragraph_7",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_9",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/spain/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/spain/flag-400.png"
+    },
+    {
+      "id": "focus_paragraph_8",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_10",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/spain/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/spain/flag-400.png"
+    },
+    {
+      "id": "ul_5",
+      "type": "ul",
+      "items": [
+        "主教练：恩里克",
+        "队长：布斯克茨",
+        "世界排名：7",
+        "夺冠赔率：1.5"
+      ],
+      "list_type": "ul",
+      "content": "主教练：恩里克\n队长：布斯克茨\n世界排名：7\n夺冠赔率：1.5"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_9",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_6",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.5/10",
+        "🛡 **防守**：8.8/10",
+        "🎯 **中场控制**：9.2/10",
+        "🔄 **板凳深度**：8.5/10",
+        "📐 **战术纪律**：8.9/10",
+        "🏆 **大赛经验**：9.0/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8.9/10\n🏆 **大赛经验**：9.0/10"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_3",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "德国国家队",
+      "content": "德国国家队"
+    },
+    {
+      "id": "image_11",
+      "type": "image",
+      "alt": "德国国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900",
+      "content": "alt:德国国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900"
+    },
+    {
+      "id": "focus_paragraph_10",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_12",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/germany/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/germany/flag-400.png"
+    },
+    {
+      "id": "focus_paragraph_11",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_13",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/germany/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/germany/flag-400.png"
+    },
+    {
+      "id": "ul_7",
+      "type": "ul",
+      "items": [
+        "主教练：弗里克",
+        "队长：基米希",
+        "世界排名：11",
+        "夺冠赔率：2.0"
+      ],
+      "list_type": "ul",
+      "content": "主教练：弗里克\n队长：基米希\n世界排名：11\n夺冠赔率：2.0"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_12",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_8",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.4/10",
+        "🛡 **防守**：8.7/10",
+        "🎯 **中场控制**：9.1/10",
+        "🔄 **板凳深度**：8.4/10",
+        "📐 **战术纪律**：8.8/10",
+        "🏆 **大赛经验**：9.1/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8.8/10\n🏆 **大赛经验**：9.1/10"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_4",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h2_7",
+      "type": "h2",
+      "text": "葡萄牙国家队",
+      "content": "葡萄牙国家队"
+    },
+    {
+      "id": "image_14",
+      "type": "image",
+      "alt": "葡萄牙国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500",
+      "content": "alt:葡萄牙国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png?w=1200&h=500"
+    },
+    {
+      "id": "focus_paragraph_13",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_15",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/portugal/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/portugal/flag-400.png"
+    },
+    {
+      "id": "focus_paragraph_14",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_16",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/portugal/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/portugal/flag-400.png"
+    },
+    {
+      "id": "ul_9",
+      "type": "ul",
+      "items": [
+        "主教练：桑托斯",
+        "队长：C罗",
+        "世界排名：9",
+        "夺冠赔率：1.5"
+      ],
+      "list_type": "ul",
+      "content": "主教练：桑托斯\n队长：C罗\n世界排名：9\n夺冠赔率：1.5"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_15",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_10",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.5/10",
+        "🛡 **防守**：8.8/10",
+        "🎯 **中场控制**：9.2/10",
+        "🔄 **板凳深度**：8.5/10",
+        "📐 **战术纪律**：8.9/10",
+        "🏆 **大赛经验**：9.0/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8.9/10\n🏆 **大赛经验**：9.0/10"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_5",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_9",
+      "type": "hr"
+    },
+    {
+      "id": "h2_8",
+      "type": "h2",
+      "text": "法国国家队",
+      "content": "法国国家队"
+    },
+    {
+      "id": "image_17",
+      "type": "image",
+      "alt": "法国国旗",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900",
+      "content": "alt:法国国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png?w=1200&h=900"
+    },
+    {
+      "id": "focus_paragraph_16",
+      "type": "focus_paragraph",
+      "text": "**队徽：**",
+      "content": "**队徽：**"
+    },
+    {
+      "id": "image_18",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/france/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/france/flag-400.png"
+    },
+    {
+      "id": "focus_paragraph_17",
+      "type": "focus_paragraph",
+      "text": "**国旗：**",
+      "content": "**国旗：**"
+    },
+    {
+      "id": "image_19",
+      "type": "image",
+      "alt": "",
+      "src": "https://cdn.countryflags.com/thumbs/france/flag-400.png",
+      "content": "alt:, src:https://cdn.countryflags.com/thumbs/france/flag-400.png"
+    },
+    {
+      "id": "ul_11",
+      "type": "ul",
+      "items": [
+        "主教练：德尚",
+        "队长：姆巴佩",
+        "世界排名：3",
+        "夺冠赔率：2.0"
+      ],
+      "list_type": "ul",
+      "content": "主教练：德尚\n队长：姆巴佩\n世界排名：3\n夺冠赔率：2.0"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "**标签：** 进攻｜防守｜中场控制",
+      "content": "**标签：** 进攻｜防守｜中场控制"
+    },
+    {
+      "id": "focus_paragraph_18",
+      "type": "focus_paragraph",
+      "text": "**能力评分：**",
+      "content": "**能力评分：**"
+    },
+    {
+      "id": "ul_12",
+      "type": "ul",
+      "items": [
+        "⚔ **进攻**：9.4/10",
+        "🛡 **防守**：8.7/10",
+        "🎯 **中场控制**：9.1/10",
+        "🔄 **板凳深度**：8.4/10",
+        "📐 **战术纪律**：8.8/10",
+        "🏆 **大赛经验**：9.1/10"
+      ],
+      "list_type": "ul",
+      "content": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8.8/10\n🏆 **大赛经验**：9.1/10"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "✅ 推荐优点",
+      "content": "✅ 推荐优点"
+    },
+    {
+      "id": "link_6",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/play",
+      "content": "label:查看详情, href:https://example.com/play"
+    },
+    {
+      "id": "hr_10",
+      "type": "hr"
+    },
+    {
+      "id": "h2_9",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "📊 能力模型雷达图",
+      "content": "📊 能力模型雷达图"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "更精准的去分析每个国家球队信息。",
+      "content": "更精准的去分析每个国家球队信息。"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "巴西国家队能力模型",
+      "headers": [
+        "维度",
+        "评分"
+      ],
+      "rows": [
+        [
+          "进攻",
+          "9.5"
+        ],
+        [
+          "防守",
+          "8.8"
+        ],
+        [
+          "中场控制",
+          "9.2"
+        ],
+        [
+          "板凳深度",
+          "8.5"
+        ],
+        [
+          "战术纪律",
+          "8.9"
+        ],
+        [
+          "大赛经验",
+          "9.0"
+        ]
+      ],
+      "content": "| 维度 | 评分 |\n|------|------|\n| 进攻 | 9.5 |\n| 防守 | 8.8 |\n| 中场控制 | 9.2 |\n| 板凳深度 | 8.5 |\n| 战术纪律 | 8.9 |\n| 大赛经验 | 9.0 |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "阿根廷国家队能力模型",
+      "headers": [
+        "维度",
+        "评分"
+      ],
+      "rows": [
+        [
+          "进攻",
+          "9.4"
+        ],
+        [
+          "防守",
+          "8.7"
+        ],
+        [
+          "中场控制",
+          "9.1"
+        ],
+        [
+          "板凳深度",
+          "8.4"
+        ],
+        [
+          "战术纪律",
+          "8.8"
+        ],
+        [
+          "大赛经验",
+          "9.1"
+        ]
+      ],
+      "content": "| 维度 | 评分 |\n|------|------|\n| 进攻 | 9.4 |\n| 防守 | 8.7 |\n| 中场控制 | 9.1 |\n| 板凳深度 | 8.4 |\n| 战术纪律 | 8.8 |\n| 大赛经验 | 9.1 |"
+    },
+    {
+      "id": "hr_11",
+      "type": "hr"
+    },
+    {
+      "id": "h2_10",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "📊 攻防数据对比条形图",
+      "content": "📊 攻防数据对比条形图"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "更精准的去分析每个国家球队信息。",
+      "content": "更精准的去分析每个国家球队信息。"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "巴西国家队攻防数据",
+      "content": "巴西国家队攻防数据"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "数据项",
+        "数值"
+      ],
+      "rows": [
+        [
+          "预期进球（xG）",
+          "2.5"
+        ],
+        [
+          "场均射门",
+          "15.0"
+        ],
+        [
+          "场均射正",
+          "6.0"
+        ],
+        [
+          "控球率",
+          "60%"
+        ],
+        [
+          "抢断数",
+          "20.0"
+        ],
+        [
+          "犯规数",
+          "12.0"
+        ]
+      ],
+      "content": "| 数据项 | 数值 |\n|--------|------|\n| 预期进球（xG） | 2.5 |\n| 场均射门 | 15.0 |\n| 场均射正 | 6.0 |\n| 控球率 | 60% |\n| 抢断数 | 20.0 |\n| 犯规数 | 12.0 |"
+    },
+    {
+      "id": "quote_2",
+      "type": "quote",
+      "text": "📌 **数据简介**：巴西国家队在进攻端表现出色，场均射门和射正次数较高，控球率也占据优势。防守端抢断数较多，但犯规数也相对较高。",
+      "content": "📌 **数据简介**：巴西国家队在进攻端表现出色，场均射门和射正次数较高，控球率也占据优势。防守端抢断数较多，但犯规数也相对较高。"
+    },
+    {
+      "id": "hr_12",
+      "type": "hr"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "阿根廷国家队攻防数据",
+      "content": "阿根廷国家队攻防数据"
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "headers": [
+        "数据项",
+        "数值"
+      ],
+      "rows": [
+        [
+          "预期进球（xG）",
+          "2.4"
+        ],
+        [
+          "场均射门",
+          "14.5"
+        ],
+        [
+          "场均射正",
+          "5.8"
+        ],
+        [
+          "控球率",
+          "58%"
+        ],
+        [
+          "抢断数",
+          "19.0"
+        ],
+        [
+          "犯规数",
+          "11.0"
+        ]
+      ],
+      "content": "| 数据项 | 数值 |\n|--------|------|\n| 预期进球（xG） | 2.4 |\n| 场均射门 | 14.5 |\n| 场均射正 | 5.8 |\n| 控球率 | 58% |\n| 抢断数 | 19.0 |\n| 犯规数 | 11.0 |"
+    },
+    {
+      "id": "quote_3",
+      "type": "quote",
+      "text": "📌 **数据简介**：阿根廷国家队在进攻端表现同样出色，场均射门和射正次数较高，控球率略低于巴西。防守端抢断数和犯规数都相对较低。",
+      "content": "📌 **数据简介**：阿根廷国家队在进攻端表现同样出色，场均射门和射正次数较高，控球率略低于巴西。防守端抢断数和犯规数都相对较低。"
+    },
+    {
+      "id": "hr_13",
+      "type": "hr"
+    },
+    {
+      "id": "h2_11",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_7",
+      "type": "h3",
+      "text": "📰 新闻与动态Feed流",
+      "content": "📰 新闻与动态Feed流"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "更精准的去分析每个国家球队信息。",
+      "content": "更精准的去分析每个国家球队信息。"
+    },
+    {
+      "id": "h3_8",
+      "type": "h3",
+      "text": "巴西国家队新闻与动态",
+      "content": "巴西国家队新闻与动态"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "实时更新伤病、阵容、场外新闻",
+      "content": "实时更新伤病、阵容、场外新闻"
+    },
+    {
+      "id": "ul_13",
+      "type": "ul",
+      "items": [
+        "📰 内马尔因伤缺席下一场热身赛。"
+      ],
+      "list_type": "ul",
+      "content": "📰 内马尔因伤缺席下一场热身赛。"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "⏱ 1 小时前",
+      "content": "⏱ 1 小时前"
+    },
+    {
+      "id": "link_7",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/news",
+      "content": "label:查看详情, href:https://example.com/news"
+    },
+    {
+      "id": "ul_14",
+      "type": "ul",
+      "items": [
+        "📰 巴西国家队公布最新一期大名单。"
+      ],
+      "list_type": "ul",
+      "content": "📰 巴西国家队公布最新一期大名单。"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "⏱ 2 小时前",
+      "content": "⏱ 2 小时前"
+    },
+    {
+      "id": "link_8",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/news",
+      "content": "label:查看详情, href:https://example.com/news"
+    },
+    {
+      "id": "ul_15",
+      "type": "ul",
+      "items": [
+        "📰 巴西国家队主帅蒂特接受媒体采访，谈备战计划。"
+      ],
+      "list_type": "ul",
+      "content": "📰 巴西国家队主帅蒂特接受媒体采访，谈备战计划。"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "⏱ 昨天",
+      "content": "⏱ 昨天"
+    },
+    {
+      "id": "link_9",
+      "type": "link",
+      "label": "查看详情",
+      "href": "https://example.com/news",
+      "content": "label:查看详情, href:https://example.com/news"
+    },
+    {
+      "id": "hr_14",
+      "type": "hr"
+    },
+    {
+      "id": "h3_9",
+      "type": "h3",
+      "text": "阿根廷国家队新闻与动态",
+      "content": "阿根廷国家队新闻与动态"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "实时更新伤病、阵容、场外新闻",
+      "content": "实时更新伤病、阵容、场外新闻"
+    }
+  ]
+}

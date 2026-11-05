@@ -1,0 +1,31 @@
+[project]
+name = "lenovo-rlmodel"
+version = "0.1.0"
+description = "Lenovo RL / Markdown card tooling (rl_core, RL_tools, GUI builder)"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+rl = [
+    "torch",
+    "tensorboard",
+]
+api = [
+    "fastapi",
+    "uvicorn",
+    "jinja2",
+    "openai",
+    "langgraph",
+    "langchain-core",
+    "langchain-openai",
+]
+split = [
+    "scikit-learn>=1.3.0",
+    "joblib>=1.3.0",
+    "sentence-transformers>=3.0.0",
+]
+
+[tool.uv]
+package = false

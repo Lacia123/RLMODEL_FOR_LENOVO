@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    {% set root_path = (request.scope.get("root_path") or "") %}
+    <link rel="stylesheet" href="{{ root_path }}/static/styles.css">
+</head>
+<body>
+    <script>
+        window.__RL_TOOLS_PATH_PREFIX__ = {{ root_path | tojson }};
+        window.__RL_TOOLS_ENDPOINTS__ = {
+            process: {{ (root_path + "/api/process") | tojson }}
+        };
+    </script>
+    <main class="page">
+        <nav class="page-nav">
+            <a class="nav-link active" href="{{ url_for('rl_visual_index') }}">tools2 Pipeline</a>
+            <a class="nav-link" href="{{ url_for('rl_visual_rl_render') }}">RL 已分块渲染</a>
+            <a class="nav-link" href="{{ url_for('rl_visual_llm_markdown') }}">Qwen Markdown 生成</a>
+        </nav>
+
+        <section class="panel hero">
+            <h1>{{ title }}</h1>
+            <p class="muted">
+                输入 Markdown，选择规则版、模型版或全部阶段输出，直接查看 step1、step2、step2.5、Step3 和 blocks JSON。
+            </p>
+        </section>
+
+        <section class="grid">
+            <section class="panel">
+                <div class="section-title">
+                    <h2>输入与配置</h2>
+                    <button id="submitButton" class="primary">运行 pipeline</button>
+                </div>
+
+                <label class="field">
+                    <span>文件名</span>
+                    <input id="filename" type="text" value="input.md" placeholder="input.md">
+                </label>
+
+                <label class="field">
+                    <span>Markdown 输入</span>
+                    <textarea id="markdownInput" rows="18" spellcheck="false" placeholder="# 示例标题&#10;&#10;- 列表项 A&#10;- 列表项 B"></textarea>
+                </label>
+
+                <div class="row">
+                    <label class="field">
+                        <span>运行方式</span>
+                        <select id="runTarget">
+                            <option value="all">全部阶段</option>
+                            <option value="rule">规则版 Step3</option>
+                            <option value="model">模型版 Step3</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        <span>规则模式</span>
+                        <select id="ruleMode">
+                            <option value="weighted">weighted</option>
+                            <option value="text">text</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label class="checkbox">
+                    <input id="enableStep25" type="checkbox" checked>
+                    <span>启用 Step2.5 组内重复检测</span>
+                </label>
+
+                <label class="checkbox option-struck" title="前端已停用：不会向 workspace 落盘调试产物">
+                    <input id="saveArtifacts" type="checkbox" disabled aria-disabled="true" tabindex="-1">
+                    <span>保存流程产物到 workspace（调试用）</span>
+                </label>
+
+                <details class="advanced">
+                    <summary>高级参数</summary>
+                    <div class="advanced-grid">
+                        <label class="field">
+                            <span>len_tol</span>
+                            <input id="lenTol" type="number" value="100" min="1">
+                        </label>
+                        <label class="field">
+                            <span>repeat_min_len</span>
+                            <input id="repeatMinLen" type="number" value="3" min="1">
+                        </label>
+                        <label class="field">
+                            <span>repeat_max_len</span>
+                            <input id="repeatMaxLen" type="number" value="15" min="1">
+                        </label>
+                        <label class="field">
+                            <span>step2_repeat_len_tol</span>
+                            <input id="step2RepeatLenTol" type="number" value="100" min="1">
+                        </label>
+                        <label class="field">
+                            <span>step2_repeat_min_len</span>
+                            <input id="step2RepeatMinLen" type="number" value="3" min="1">
+                        </label>
+                        <label class="field">
+                            <span>step2_repeat_max_len</span>
+                            <input id="step2RepeatMaxLen" type="number" value="15" min="1">
+                        </label>
+                        <label class="field">
+                            <span>text_window</span>
+                            <input id="textWindow" type="number" value="13" min="1">
+                        </label>
+                        <label class="field">
+                            <span>text_threshold</span>
+                            <input id="textThreshold" type="number" value="0.001" min="0" step="0.0001">
+                        </label>
+                        <label class="field">
+                            <span>weighted_threshold</span>
+                            <input id="weightedThreshold" type="number" value="0.001" min="0" step="0.0001">
+                        </label>
+                        <label class="field full-width">
+                            <span>xml_dir（可选覆盖）</span>
+                            <input id="xmlDir" type="text" placeholder="默认：RL_tools/card_xml（可填本机目录覆盖）">
+                        </label>
+                        <label class="field full-width">
+                            <span>model_path（可选覆盖）</span>
+                            <input id="modelPath" type="text" placeholder="默认使用 tools2 现有模型路径">
+                        </label>
+                    </div>
+                </details>
+            </section>
+
+            <section class="panel">
+                <div class="section-title">
+                    <h2>结果</h2>
+                    <button id="copyButton" class="secondary" disabled>复制当前结果</button>
+                </div>
+
+                <div id="statusBar" class="status">等待运行</div>
+                <div id="metaBar" class="meta"></div>
+                <div id="messageBar" class="messages"></div>
+
+                <div id="tabs" class="tabs"></div>
+                <pre id="resultViewer" class="viewer">运行后将在这里展示结果。</pre>
+            </section>
+        </section>
+    </main>
+
+    <script>
+        window.DEFAULT_FORM = {{ defaults | tojson }};
+    </script>
+    <script src="{{ root_path }}/static/textarea_helpers.js"></script>
+    <script src="{{ root_path }}/static/app.js"></script>
+</body>
+</html>

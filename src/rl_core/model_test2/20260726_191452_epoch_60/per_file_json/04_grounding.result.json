@@ -1,0 +1,425 @@
+{
+  "file": "04_grounding.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\knowledge_card\\04_grounding.md",
+  "block_count": 4,
+  "step_count": 15,
+  "total_reward": 59.0,
+  "avg_reward": 3.933333333333333,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "multiActionCard",
+      "step_count": 5,
+      "total_reward": 23.5,
+      "avg_reward": 4.7,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "事实锚定（Grounding）",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "label",
+          "confidence": 0.999998927116394,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "把 grounding 想成迫使助手「出示小票」：回答应能指回已挂载的笔记/制度，而不是凭空编造缺失事实。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "description",
+          "confidence": 0.9999984502792358,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:高亮, href:https://example.com/action/highlight",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "高亮",
+          "element_href": "https://example.com/action/highlight",
+          "action": 4,
+          "pred_label": "primaryAction",
+          "confidence": 0.9999996423721313,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:重新生成, href:https://example.com/action/regenerate",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "重新生成",
+          "element_href": "https://example.com/action/regenerate",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.9993727803230286,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "button",
+          "element_text": "label:删除, href:https://example.com/action/delete",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "删除",
+          "element_href": "https://example.com/action/delete",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.815010666847229,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 8.4,
+      "md_cut_reason": "multiple_actions_detected"
+    },
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 20.5,
+      "avg_reward": 5.125,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "核心定义",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 0.9957690238952637,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "一种生成策略：模型输出受到检索到的源文档约束，或需要与之核对。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 0.9521095752716064,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:检索, href:https://example.com/glossary/retrieval",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "检索",
+          "element_href": "https://example.com/glossary/retrieval",
+          "action": 3,
+          "pred_label": "cornerIconAction",
+          "confidence": 0.993920087814331,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "与「带引用作答」密切相关。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "contentDisplayCard",
+      "step_count": 4,
+      "total_reward": 7.5,
+      "avg_reward": 1.875,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "直观理解：锚定 vs 瞎猜",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 6,
+          "pred_label": "price",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:带引用的锚定回答, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/learn/grounding",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "带引用的锚定回答",
+          "element_label": "",
+          "element_href": "https://example.com/learn/grounding",
+          "action": 0,
+          "pred_label": "image",
+          "confidence": 0.9999710321426392,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "url",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 2.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "focus_paragraph",
+          "element_text": "**允许的行为：**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "location",
+          "confidence": 0.656293511390686,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "只引用或转述笔记本/制度文件支持的内容。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.9999974966049194,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "image_with_entity_metadata"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 2,
+      "total_reward": 7.5,
+      "avg_reward": 3.75,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "为何重要",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "没有锚定时，流畅回答仍可能是错的。在入职流程里，未锚定步骤会造出虚假按钮、虚假路径和不可执行的手册。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999978542327881,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 3,
+      "md_cut_score": 6.9,
+      "md_cut_reason": "heading_with_fact_line"
+    }
+  ],
+  "labeled_md": "<multiActionCard>\n  <label>事实锚定（Grounding）</label>\n  <description>把 grounding 想成迫使助手「出示小票」：回答应能指回已挂载的笔记/制度，而不是凭空编造缺失事实。</description>\n  <primaryAction href=\"https://example.com/action/highlight\">高亮</primaryAction>\n  <secondaryAction href=\"https://example.com/action/regenerate\">重新生成</secondaryAction>\n  <secondaryAction href=\"https://example.com/action/delete\">删除</secondaryAction>\n</multiActionCard>\n\n<confirmableCard>\n  <title>核心定义</title>\n  <body>一种生成策略：模型输出受到检索到的源文档约束，或需要与之核对。</body>\n  <cornerIconAction href=\"https://example.com/glossary/retrieval\">检索</cornerIconAction>\n  <tag>与「带引用作答」密切相关。</tag>\n</confirmableCard>\n\n<contentDisplayCard>\n  <price>直观理解：锚定 vs 瞎猜</price>\n  <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/grounding\"></image>\n  <location>**允许的行为：**</location>\n  <title>只引用或转述笔记本/制度文件支持的内容。</title>\n</contentDisplayCard>\n\n<textCard>\n  <text_title>为何重要</text_title>\n  <text_subtitle>没有锚定时，流畅回答仍可能是错的。在入职流程里，未锚定步骤会造出虚假按钮、虚假路径和不可执行的手册。</text_subtitle>\n</textCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <multiActionCard>\n      <label>事实锚定（Grounding）</label>\n      <description>把 grounding 想成迫使助手「出示小票」：回答应能指回已挂载的笔记/制度，而不是凭空编造缺失事实。</description>\n      <primaryAction href=\"https://example.com/action/highlight\">高亮</primaryAction>\n      <secondaryAction href=\"https://example.com/action/regenerate\">重新生成</secondaryAction>\n      <secondaryAction href=\"https://example.com/action/delete\">删除</secondaryAction>\n    </multiActionCard>\n\n    <confirmableCard>\n      <title>核心定义</title>\n      <body>一种生成策略：模型输出受到检索到的源文档约束，或需要与之核对。</body>\n      <cornerIconAction href=\"https://example.com/glossary/retrieval\">检索</cornerIconAction>\n      <tag>与「带引用作答」密切相关。</tag>\n    </confirmableCard>\n\n    <contentDisplayCard>\n      <price>直观理解：锚定 vs 瞎猜</price>\n      <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/grounding\"></image>\n      <location>**允许的行为：**</location>\n      <title>只引用或转述笔记本/制度文件支持的内容。</title>\n    </contentDisplayCard>\n\n    <textCard>\n      <text_title>为何重要</text_title>\n      <text_subtitle>没有锚定时，流畅回答仍可能是错的。在入职流程里，未锚定步骤会造出虚假按钮、虚假路径和不可执行的手册。</text_subtitle>\n    </textCard>\n\n  </layout:column>\n</layout:root>\n"
+}

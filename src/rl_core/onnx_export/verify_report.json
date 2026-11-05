@@ -1,0 +1,200 @@
+{
+  "model_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\Model\\20260727_160304\\model2_epoch_200.pth",
+  "onnx_dir": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\onnx_export",
+  "cases_per_card": 8,
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "all_ok": true,
+  "cards": [
+    {
+      "card": "bannerImagePanel",
+      "action_dim": 2,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 8.52346420288086e-06,
+      "max_abs_value": 1.9073486328125e-06,
+      "ok": true
+    },
+    {
+      "card": "commonStyleList",
+      "action_dim": 4,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 6.9141387939453125e-06,
+      "max_abs_value": 2.86102294921875e-06,
+      "ok": true
+    },
+    {
+      "card": "commonStyleListItemRow",
+      "action_dim": 3,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 7.3909759521484375e-06,
+      "max_abs_value": 3.0994415283203125e-06,
+      "ok": true
+    },
+    {
+      "card": "commonStyleServiceList",
+      "action_dim": 4,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 7.867813110351562e-06,
+      "max_abs_value": 1.430511474609375e-06,
+      "ok": true
+    },
+    {
+      "card": "commonStyleServiceListCompact",
+      "action_dim": 4,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 7.3909759521484375e-06,
+      "max_abs_value": 3.814697265625e-06,
+      "ok": true
+    },
+    {
+      "card": "commonStyleServiceListDesc",
+      "action_dim": 3,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 5.7220458984375e-06,
+      "max_abs_value": 2.1457672119140625e-06,
+      "ok": true
+    },
+    {
+      "card": "confirmableCard",
+      "action_dim": 7,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 6.198883056640625e-06,
+      "max_abs_value": 2.86102294921875e-06,
+      "ok": true
+    },
+    {
+      "card": "contentDisplayCard",
+      "action_dim": 9,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 8.58306884765625e-06,
+      "max_abs_value": 3.337860107421875e-06,
+      "ok": true
+    },
+    {
+      "card": "heroCard",
+      "action_dim": 8,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 7.62939453125e-06,
+      "max_abs_value": 2.384185791015625e-06,
+      "ok": true
+    },
+    {
+      "card": "label",
+      "action_dim": 1,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 5.245208740234375e-06,
+      "max_abs_value": 3.0994415283203125e-06,
+      "ok": true
+    },
+    {
+      "card": "labelLink",
+      "action_dim": 1,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 6.4373016357421875e-06,
+      "max_abs_value": 2.5033950805664062e-06,
+      "ok": true
+    },
+    {
+      "card": "layeredActionCard",
+      "action_dim": 7,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 6.198883056640625e-06,
+      "max_abs_value": 2.1457672119140625e-06,
+      "ok": true
+    },
+    {
+      "card": "multiActionCard",
+      "action_dim": 6,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 8.344650268554688e-06,
+      "max_abs_value": 2.6226043701171875e-06,
+      "ok": true
+    },
+    {
+      "card": "pairedImageTextCard",
+      "action_dim": 9,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 9.5367431640625e-06,
+      "max_abs_value": 2.86102294921875e-06,
+      "ok": true
+    },
+    {
+      "card": "summaryCard",
+      "action_dim": 9,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 1.049041748046875e-05,
+      "max_abs_value": 3.0994415283203125e-06,
+      "ok": true
+    },
+    {
+      "card": "table_commonStyle",
+      "action_dim": 2,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 4.291534423828125e-06,
+      "max_abs_value": 3.337860107421875e-06,
+      "ok": true
+    },
+    {
+      "card": "textCard",
+      "action_dim": 4,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 5.7220458984375e-06,
+      "max_abs_value": 1.6689300537109375e-06,
+      "ok": true
+    },
+    {
+      "card": "textCenterCard",
+      "action_dim": 3,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 6.198883056640625e-06,
+      "max_abs_value": 5.7220458984375e-06,
+      "ok": true
+    },
+    {
+      "card": "titleCenterCard",
+      "action_dim": 2,
+      "cases": 8,
+      "cases_allclose": 8,
+      "argmax_mismatch": 0,
+      "max_abs_policy": 5.7220458984375e-06,
+      "max_abs_value": 1.6689300537109375e-06,
+      "ok": true
+    }
+  ]
+}

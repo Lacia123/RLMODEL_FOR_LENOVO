@@ -1,0 +1,415 @@
+{
+  "file": "05_exam_week.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\schedule\\05_exam_week.md",
+  "block_count": 3,
+  "step_count": 14,
+  "total_reward": 51.0,
+  "avg_reward": 3.642857142857143,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 18.0,
+      "avg_reward": 4.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "线性代数 · 考前串讲",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 0.7622281908988953,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:13:00 - 14:30, href:https://example.com/schedule/1300-1430",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "13:00 - 14:30",
+          "element_href": "https://example.com/schedule/1300-1430",
+          "action": 3,
+          "pred_label": "cornerIconAction",
+          "confidence": 0.936413049697876,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "105 教室",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 0.9190266728401184,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "Patel 博士",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 18.0,
+      "avg_reward": 4.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "自习时段 · 考试周备考",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 0.7641317844390869,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:15:00 - 17:00, href:https://example.com/schedule/1500-1700",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "15:00 - 17:00",
+          "element_href": "https://example.com/schedule/1500-1700",
+          "action": 3,
+          "pred_label": "cornerIconAction",
+          "confidence": 0.936413049697876,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "图书馆静音区 B",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 0.67759770154953,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "预约座位 #12",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "contentDisplayCard",
+      "step_count": 6,
+      "total_reward": 15.0,
+      "avg_reward": 2.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 6,
+          "pred_label": "price",
+          "confidence": 0.9999990463256836,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "1 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "location",
+          "confidence": 0.9475027918815613,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:特征值速查表, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "特征值速查表",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "action": 0,
+          "pred_label": "image",
+          "confidence": 0.999995231628418,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "url",
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**适合打印 · 共 2 页**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.9999984502792358,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:特征值速查表, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "特征值速查表",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8",
+          "action": 7,
+          "pred_label": "cta",
+          "confidence": 0.6370420455932617,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "540KB · Patel 博士 今早发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.5045391917228699,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "image_with_entity_metadata"
+    }
+  ],
+  "labeled_md": "<layout:row>\n<confirmableCard>\n  <title>线性代数 · 考前串讲</title>\n  <cornerIconAction href=\"https://example.com/schedule/1300-1430\">13:00 - 14:30</cornerIconAction>\n  <tag>105 教室</tag>\n  <body>Patel 博士</body>\n</confirmableCard>\n\n<confirmableCard>\n  <title>自习时段 · 考试周备考</title>\n  <cornerIconAction href=\"https://example.com/schedule/1500-1700\">15:00 - 17:00</cornerIconAction>\n  <body>图书馆静音区 B</body>\n  <tag>预约座位 #12</tag>\n</confirmableCard>\n</layout:row>\n\n\n<contentDisplayCard>\n  <price>相关文件</price>\n  <location>1 个相关文件</location>\n  <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&amp;title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8\"></image>\n  <title>**适合打印 · 共 2 页**</title>\n  <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&amp;title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8\">特征值速查表</cta>\n  <tags>540KB · Patel 博士 今早发送</tags>\n</contentDisplayCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <layout:row>\n    <confirmableCard>\n      <title>线性代数 · 考前串讲</title>\n      <cornerIconAction href=\"https://example.com/schedule/1300-1430\">13:00 - 14:30</cornerIconAction>\n      <tag>105 教室</tag>\n      <body>Patel 博士</body>\n    </confirmableCard>\n\n    <confirmableCard>\n      <title>自习时段 · 考试周备考</title>\n      <cornerIconAction href=\"https://example.com/schedule/1500-1700\">15:00 - 17:00</cornerIconAction>\n      <body>图书馆静音区 B</body>\n      <tag>预约座位 #12</tag>\n    </confirmableCard>\n    </layout:row>\n\n    <contentDisplayCard>\n      <price>相关文件</price>\n      <location>1 个相关文件</location>\n      <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&amp;title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8\"></image>\n      <title>**适合打印 · 共 2 页**</title>\n      <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F特征值速查表.pdf&amp;title=%E7%89%B9%E5%BE%81%E5%80%BC%E9%80%9F%E6%9F%A5%E8%A1%A8\">特征值速查表</cta>\n      <tags>540KB · Patel 博士 今早发送</tags>\n    </contentDisplayCard>\n\n  </layout:column>\n</layout:root>\n"
+}

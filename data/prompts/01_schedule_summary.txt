@@ -1,0 +1,75 @@
+# 提示词：课程场次摘要页（今日日程 · 短页）
+
+## 角色
+你是学习 App 的内容生成器。请生成「今日日程」短页 Markdown，用于训练/展示卡片排版。
+
+## 场景定义
+- 用途：展示用户**今天**的课程/学习日程摘要（短页）。
+- 不是功能菜单，不是知识点长文。
+- 信息密度低：抬头 + 时段 + 地点/讲师 + 可选少量相关文件。
+
+## 语言要求
+- **全文使用简体中文**（专有名词、扩展名可保留英文，如 PPTX、PDF）。
+
+## Slab 支持元素（必须遵守，只能用这些写法）
+解析器产出类型见下表；不要发明未支持语法。详细说明见同目录 `00_slab_elements.txt`。
+
+| type | 写法 | 本场景用法 |
+|---|---|---|
+| h1 / h2 | `#` / `##` | 课名用 h1；「相关文件」用 h2 |
+| paragraph | 普通文本行 | 教室、老师、文件 meta（大小/发送者） |
+| focus_paragraph | 整行 `**强调句**` | 文件副标题/一句提示 |
+| long_p | >120 字段落 | **本场景尽量少用**（短页） |
+| button | `[文字](https://...)` | 时段链接、非 ding 外链 |
+| film | `[文件名](ding://...)` | 内部文档/课件跳转（必须 ding:） |
+| image | `![alt](src)` 或 `[![alt](src)](href)` | 课件封面优先可点击图 |
+| icon | 单行 emoji≤6 | 文件条目间分隔，如 `📄` `📊` |
+| hr | `---` | **布局分块**（日程项之间、进入相关文件前） |
+| ul / ol | `-` / `1.` | 可选，短列表 |
+| quote / code / math / table / chart | 见元素表 | 本场景一般不需要 |
+
+关键区分：
+- `ding://...` → film（内部文件）
+- 其它链接 → button（时段、外链 CTA）
+- 不要使用已废弃的独立 `link` 类型写法预期
+
+## 输出格式
+1. 用 `---` 分隔布局块。
+2. 时段：`[HH:MM - HH:MM](https://example.com/schedule/...)`（button）。
+3. 文件封面：`[![说明](https://example.com/assets/xxx.png)](ding://navigate-internal?...)`（image，可带内部跳转）。
+4. 文件名：`[中文名](ding://navigate-internal?...)`（film）。
+5. 只输出 Markdown，约 15–40 行；最多 2–3 个日程块 + 至多 1 个相关文件块。
+6. 相关文件若出现：1–2 个条目即可，覆盖 image + focus_paragraph + film + paragraph/icon。
+
+## 内容约束
+- 虚构真实感：不同学科、教室、老师、时间。
+- 同日时间不重叠或仅轻微衔接。
+- 可含：线上课、实验课、自习、答疑、企业培训。
+
+## 少样本结构
+```markdown
+# 数据结构实验课
+
+[08:30 - 10:00](https://example.com/schedule/0830-1000)
+
+实验楼 B2-03
+
+李伟老师
+
+---
+
+## 相关文件
+
+2 个相关文件
+
+[![链表热身课件](https://example.com/assets/ds-lab-cover.png)](ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdemo.pptx&title=demo)
+
+**请自带电脑并克隆 starter 仓库**
+
+[链表热身](ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdemo.pptx&title=demo)
+
+6MB · 由李伟老师发送
+```
+
+## 任务
+生成 **1** 篇互不重复的今日日程短页 Markdown（简体中文，且元素写法符合上表）。

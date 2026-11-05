@@ -1,0 +1,382 @@
+{
+  "file": "01_amortized_cost.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\knowledge_card\\01_amortized_cost.md",
+  "block_count": 4,
+  "step_count": 15,
+  "total_reward": 54.2,
+  "avg_reward": 3.6133333333333337,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.06666666666666667,
+  "blocks": [
+    {
+      "card_type": "multiActionCard",
+      "step_count": 5,
+      "total_reward": 15.0,
+      "avg_reward": 3.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "摊销代价（Amortized Cost）",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "label",
+          "confidence": 0.9999998807907104,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "可以把它想成「月结账单」：大多数日子只买便宜咖啡，偶尔一顿大餐，把贵操作摊到很多次便宜操作上，看长期平均。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "description",
+          "confidence": 0.8244102001190186,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:高亮, href:https://example.com/action/highlight",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "高亮",
+          "element_href": "https://example.com/action/highlight",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.999972939491272,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:重新生成, href:https://example.com/action/regenerate",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "重新生成",
+          "element_href": "https://example.com/action/regenerate",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.999025821685791,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "button",
+          "element_text": "label:删除, href:https://example.com/action/delete",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "删除",
+          "element_href": "https://example.com/action/delete",
+          "action": 5,
+          "pred_label": "secondaryAction",
+          "confidence": 0.9972991347312927,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "核心定义",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "在最坏情况下的一长串操作中，**单次操作的平均耗时**，而不是某一次调用的耗时。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 0.9981046915054321,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:操作序列, href:https://example.com/glossary/operation-sequence",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "操作序列",
+          "element_href": "https://example.com/glossary/operation-sequence",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 0.9999068975448608,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "也称为「长期平均代价」。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 10.7,
+      "avg_reward": 2.675,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "直观理解：动态数组扩容",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:动态数组扩容代价曲线, src:https://example.com/assets/amortized-resize.png, href:https://example.com/learn/amortized-resize",
+          "element_src": "https://example.com/assets/amortized-resize.png",
+          "element_alt": "动态数组扩容代价曲线",
+          "element_label": "",
+          "element_href": "https://example.com/learn/amortized-resize",
+          "action": 7,
+          "pred_label": "topImage",
+          "confidence": 0.9999998807907104,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          },
+          "pred_label_before_fallback": "backgroundImage",
+          "image_label_fallback_applied": true
+        },
+        {
+          "element_index": 2,
+          "element_type": "focus_paragraph",
+          "element_text": "**要点：**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "绝大多数 `append` 是 O(1)；偶尔扩容看起来很贵，但平均仍是 O(1)。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.999998927116394,
+          "reward": -1.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 1,
+      "text_in_button_fallback_corrections": 0
+    },
+    {
+      "card_type": "titleCenterCard",
+      "step_count": 2,
+      "total_reward": 8.5,
+      "avg_reward": 4.25,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "易错提醒",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "摊销 O(1) 不等于「每一次都是 O(1)」。单次扩容仍可能是 O(n)。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "image_label_fallback_corrections": 0,
+      "text_in_button_fallback_corrections": 0
+    }
+  ],
+  "rendered_page_png": null,
+  "render_page_error": null,
+  "image_label_fallback_enabled": true,
+  "image_label_fallback_corrections": 1
+}

@@ -1,0 +1,34 @@
+{
+  "[table:commonStyle]": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "commonStyleServiceListDesc": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "mistakesCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "pairedImageTextCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "showcaseCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "summaryCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "targetStatCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  },
+  "textCard": {
+    "label_freq": {},
+    "feature_to_labels": {}
+  }
+}

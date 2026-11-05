@@ -1,0 +1,648 @@
+{
+  "file": "03_functions_applications_notes.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\03_functions_applications_notes.md",
+  "block_count": 5,
+  "step_count": 27,
+  "total_reward": 64.2,
+  "avg_reward": 2.3777777777777778,
+  "illegal_repeat_rate": 0.1111111111111111,
+  "type_mismatch_rate": 0.037037037037037035,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "textCard",
+      "step_count": 2,
+      "total_reward": 7.5,
+      "avg_reward": 3.75,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "Functions & Applications",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999980926513672,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "From Class note for Xiao Liu · Last updated July 23, 2026",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999771118164062,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 6.9,
+      "md_cut_reason": "heading_with_fact_line"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 5,
+      "total_reward": 2.0,
+      "avg_reward": 0.4,
+      "illegal_repeat_steps": 2,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Definition of Functions",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999617338180542,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "AUDIO TRANSCRIPTION",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "long_p",
+          "element_text": "In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "quote",
+          "element_text": "HANDWRITTEN INSIGHT",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999978542327881,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "quote",
+          "element_text": "Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9986228942871094,
+          "reward": -3.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.3,
+      "md_cut_reason": "header_info_block"
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 2.7,
+      "avg_reward": 0.675,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 1,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Fundamental Properties",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": -1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:Fig 1. Professor's derivation of the Domain and Range constraints., src:https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+          "element_src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+          "element_alt": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "preview",
+          "confidence": 0.9999985694885254,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "command",
+          "confidence": 0.9999986886978149,
+          "reward": -0.7999999999999998,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": true,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "mismatch_etype": "paragraph",
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 7.8,
+      "md_cut_reason": "compact_visual_summary"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 5,
+      "total_reward": 12.0,
+      "avg_reward": 2.4,
+      "illegal_repeat_steps": 1,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "Key Concept: Monotonicity",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999619722366333,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "SLIDE KNOWLEDGE CARD",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 < x_2$ implies $f(x_1) < f(x_2)$.",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "$$x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$$",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9994297623634338,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:Open slide deck, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&title=Monotonicity",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "Open slide deck",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&title=Monotonicity",
+          "action": 3,
+          "pred_label": "cta",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 3,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "showcaseCard",
+      "step_count": 11,
+      "total_reward": 40.0,
+      "avg_reward": 3.6363636363636362,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "subtitle",
+          "confidence": 0.9999221563339233,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:Domain sketch cover, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+          "element_src": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+          "element_alt": "Domain sketch cover",
+          "element_label": "",
+          "element_href": "",
+          "action": 13,
+          "pred_label": "doubleImageItem-image",
+          "confidence": 0.999964714050293,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "film",
+          "element_text": "label:Functions workbook, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&title=Functions%20workbook",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "Functions workbook",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&title=Functions%20workbook",
+          "action": 11,
+          "pred_label": "commonListItem-title",
+          "confidence": 0.9993510842323303,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "14MB Sent by Professor Zhang",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 9,
+          "pred_label": "imageTextItem-text",
+          "confidence": 0.9999326467514038,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "icon",
+          "element_text": "📘",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 10,
+          "pred_label": "commonListItem-icon",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "film",
+          "element_text": "label:Composite functions drill, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&title=Composite%20functions%20drill",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "Composite functions drill",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&title=Composite%20functions%20drill",
+          "action": 11,
+          "pred_label": "commonListItem-title",
+          "confidence": 0.9929458498954773,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "paragraph",
+          "element_text": "Sent by Rebecca an hour ago",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 9,
+          "pred_label": "imageTextItem-text",
+          "confidence": 0.99628746509552,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "icon",
+          "element_text": "📗",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 10,
+          "pred_label": "commonListItem-icon",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "film",
+          "element_text": "label:Inverse functions checklist, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&title=Inverse%20functions%20checklist",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "Inverse functions checklist",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&title=Inverse%20functions%20checklist",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 0.9999411106109619,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 9,
+          "element_type": "paragraph",
+          "element_text": "Maggie created on July 18",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 1.0,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 10,
+          "element_type": "paragraph",
+          "element_text": "3 Related Files",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 4,
+      "md_cut_score": 9.2,
+      "md_cut_reason": "showcase_files_or_gallery"
+    }
+  ],
+  "labeled_md": "<textCard>\n  <text_title>Functions &amp; Applications</text_title>\n  <text_subtitle>From Class note for Xiao Liu · Last updated July 23, 2026</text_subtitle>\n</textCard>\n\n<textCard>\n  <text_title>Definition of Functions</text_title>\n  <text_subtitle>AUDIO TRANSCRIPTION</text_subtitle>\n  <text_text>In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.</text_text>\n  <text_subtitle>HANDWRITTEN INSIGHT</text_subtitle>\n  <text_subtitle>Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).</text_subtitle>\n</textCard>\n\n<summaryCard>\n  <text>Fundamental Properties</text>\n  <title>Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.</title>\n  <preview src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\"></preview>\n  <command>Fig 1. Professor's derivation of the Domain and Range constraints.</command>\n</summaryCard>\n\n<textCard>\n  <text_title>Key Concept: Monotonicity</text_title>\n  <text_subtitle>SLIDE KNOWLEDGE CARD</text_subtitle>\n  <text_text>A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 &lt; x_2$ implies $f(x_1) &lt; f(x_2)$.</text_text>\n  <text_subtitle>$$x_1 &lt; x_2 \\Rightarrow f(x_1) &lt; f(x_2)$$</text_subtitle>\n  <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&amp;title=Monotonicity\">Open slide deck</cta>\n</textCard>\n\n<showcaseCard>\n  <subtitle>相关文件</subtitle>\n  <doubleImageItem>\n    <image src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\" alt=\"Domain sketch cover\"></image>\n  </doubleImageItem>\n  <commonListItem>\n    <layout:column>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&amp;title=Functions%20workbook\">Functions workbook</title>\n    </layout:column>\n  </commonListItem>\n  <imageTextItem>\n    <text>14MB Sent by Professor Zhang</text>\n  </imageTextItem>\n  <commonListItem>\n    <icon>📘</icon>\n    <layout:column>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&amp;title=Composite%20functions%20drill\">Composite functions drill</title>\n    </layout:column>\n  </commonListItem>\n  <imageTextItem>\n    <text>Sent by Rebecca an hour ago</text>\n  </imageTextItem>\n  <commonListItem>\n    <icon>📗</icon>\n  </commonListItem>\n  <imageTextItem>\n    <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&amp;title=Inverse%20functions%20checklist\">Inverse functions checklist</title>\n  </imageTextItem>\n  <imageTextItem>\n    <title>Maggie created on July 18</title>\n  </imageTextItem>\n  <imageTextItem>\n    <title>3 Related Files</title>\n  </imageTextItem>\n</showcaseCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <textCard>\n      <text_title>Functions &amp; Applications</text_title>\n      <text_subtitle>From Class note for Xiao Liu · Last updated July 23, 2026</text_subtitle>\n    </textCard>\n\n    <textCard>\n      <text_title>Definition of Functions</text_title>\n      <text_subtitle>AUDIO TRANSCRIPTION</text_subtitle>\n      <text_text>In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.</text_text>\n      <text_subtitle>HANDWRITTEN INSIGHT</text_subtitle>\n      <text_subtitle>Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).</text_subtitle>\n    </textCard>\n\n    <summaryCard>\n      <text>Fundamental Properties</text>\n      <title>Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.</title>\n      <preview src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\"></preview>\n      <command>Fig 1. Professor's derivation of the Domain and Range constraints.</command>\n    </summaryCard>\n\n    <textCard>\n      <text_title>Key Concept: Monotonicity</text_title>\n      <text_subtitle>SLIDE KNOWLEDGE CARD</text_subtitle>\n      <text_text>A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 &lt; x_2$ implies $f(x_1) &lt; f(x_2)$.</text_text>\n      <text_subtitle>$$x_1 &lt; x_2 \\Rightarrow f(x_1) &lt; f(x_2)$$</text_subtitle>\n      <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&amp;title=Monotonicity\">Open slide deck</cta>\n    </textCard>\n\n    <showcaseCard>\n      <subtitle>相关文件</subtitle>\n      <doubleImageItem>\n        <image src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\" alt=\"Domain sketch cover\"></image>\n      </doubleImageItem>\n      <commonListItem>\n        <layout:column>\n          <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&amp;title=Functions%20workbook\">Functions workbook</title>\n        </layout:column>\n      </commonListItem>\n      <imageTextItem>\n        <text>14MB Sent by Professor Zhang</text>\n      </imageTextItem>\n      <commonListItem>\n        <icon>📘</icon>\n        <layout:column>\n          <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&amp;title=Composite%20functions%20drill\">Composite functions drill</title>\n        </layout:column>\n      </commonListItem>\n      <imageTextItem>\n        <text>Sent by Rebecca an hour ago</text>\n      </imageTextItem>\n      <commonListItem>\n        <icon>📗</icon>\n      </commonListItem>\n      <imageTextItem>\n        <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&amp;title=Inverse%20functions%20checklist\">Inverse functions checklist</title>\n      </imageTextItem>\n      <imageTextItem>\n        <title>Maggie created on July 18</title>\n      </imageTextItem>\n      <imageTextItem>\n        <title>3 Related Files</title>\n      </imageTextItem>\n    </showcaseCard>\n\n  </layout:column>\n</layout:root>\n"
+}

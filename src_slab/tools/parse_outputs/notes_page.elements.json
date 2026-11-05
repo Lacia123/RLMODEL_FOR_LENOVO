@@ -1,0 +1,278 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\data\\md\\notes_page.md",
+  "element_count": 43,
+  "type_counts": {
+    "h1": 2,
+    "quote": 5,
+    "paragraph": 13,
+    "ul": 1,
+    "hr": 6,
+    "h2": 6,
+    "math": 7,
+    "h3": 2,
+    "table": 1
+  },
+  "elements": [
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "把复杂的方程化为逻辑的律动",
+      "content": "把复杂的方程化为逻辑的律动"
+    },
+    {
+      "id": "quote_1",
+      "type": "quote",
+      "text": "既然生活像微分方程一样多变，",
+      "content": "既然生活像微分方程一样多变，"
+    },
+    {
+      "id": "quote_2",
+      "type": "quote",
+      "text": "那就用“叠加原理”去拆解它。",
+      "content": "那就用“叠加原理”去拆解它。"
+    },
+    {
+      "id": "quote_3",
+      "type": "quote",
+      "text": "万喜为你提炼线性常系数方程的通解密码。",
+      "content": "万喜为你提炼线性常系数方程的通解密码。"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "标签：",
+      "content": "标签："
+    },
+    {
+      "id": "ul_1",
+      "type": "ul",
+      "items": [
+        "#二阶齐次",
+        "#特征方程",
+        "#叠加原理"
+      ],
+      "list_type": "ul",
+      "content": "#二阶齐次\n#特征方程\n#叠加原理"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "线性解的叠加",
+      "content": "线性解的叠加"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "若：",
+      "content": "若："
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "y₁(x) 与 y₂(x) 分别是方程的特解，",
+      "content": "y₁(x) 与 y₂(x) 分别是方程的特解，"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "则它们的和也是对应方程的特解。",
+      "content": "则它们的和也是对应方程的特解。"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "公式：",
+      "content": "公式："
+    },
+    {
+      "id": "math_1",
+      "type": "math",
+      "content": "y'' + P(x)y' + Q(x)y = f_1(x)+f_2(x)"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "💡 万喜解题 Tips",
+      "content": "💡 万喜解题 Tips"
+    },
+    {
+      "id": "quote_4",
+      "type": "quote",
+      "text": "遇到非齐次，先求齐次通解，再加特解。",
+      "content": "遇到非齐次，先求齐次通解，再加特解。"
+    },
+    {
+      "id": "quote_5",
+      "type": "quote",
+      "text": "就像做设计，先定框架，再填细节。",
+      "content": "就像做设计，先定框架，再填细节。"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "二阶常系数齐次方程通解表",
+      "content": "二阶常系数齐次方程通解表"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "特征方程：",
+      "content": "特征方程："
+    },
+    {
+      "id": "math_2",
+      "type": "math",
+      "content": "r^2+pr+q=0"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "特征根类型",
+        "微分方程通解 y"
+      ],
+      "rows": [
+        [
+          "两个不相等的实根 r₁、r₂",
+          "y=C₁e^(r₁x)+C₂e^(r₂x)"
+        ],
+        [
+          "两个相等的实根 r₁=r₂",
+          "y=(C₁+C₂x)e^(r₁x)"
+        ],
+        [
+          "一对共轭复根 r₁,₂=α±iβ",
+          "y=e^(αx)(C₁cosβx+C₂sinβx)"
+        ]
+      ],
+      "content": "| 特征根类型 | 微分方程通解 y |\n| --- | --- |\n| 两个不相等的实根 r₁、r₂ | y=C₁e^(r₁x)+C₂e^(r₂x) |\n| 两个相等的实根 r₁=r₂ | y=(C₁+C₂x)e^(r₁x) |\n| 一对共轭复根 r₁,₂=α±iβ | y=e^(αx)(C₁cosβx+C₂sinβx) |"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "寻找特征方程的「基因密码」",
+      "content": "寻找特征方程的「基因密码」"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "标准形式",
+      "content": "标准形式"
+    },
+    {
+      "id": "math_3",
+      "type": "math",
+      "content": "ay''+by'+cy=0"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "对应特征方程：",
+      "content": "对应特征方程："
+    },
+    {
+      "id": "math_4",
+      "type": "math",
+      "content": "ar^2+br+c=0"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h1_2",
+      "type": "h1",
+      "text": "根的判别规则",
+      "content": "根的判别规则"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "Δ > 0",
+      "content": "Δ > 0"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "两个不相等实根",
+      "content": "两个不相等实根"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "通解：",
+      "content": "通解："
+    },
+    {
+      "id": "math_5",
+      "type": "math",
+      "content": "y=C_1e^{r_1x}+C_2e^{r_2x}"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "Δ = 0",
+      "content": "Δ = 0"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "两个相等实根",
+      "content": "两个相等实根"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "通解：",
+      "content": "通解："
+    },
+    {
+      "id": "math_6",
+      "type": "math",
+      "content": "y=(C_1+C_2x)e^{rx}"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "Δ < 0",
+      "content": "Δ < 0"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "一对共轭复根",
+      "content": "一对共轭复根"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "通解：",
+      "content": "通解："
+    },
+    {
+      "id": "math_7",
+      "type": "math",
+      "content": "y=e^{\\alpha x}(C_1cos\\beta x+C_2sin\\beta x)"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\data\\md\\schedule_page.md",
+  "element_count": 22,
+  "type_counts": {
+    "h2": 3,
+    "quote": 5,
+    "h3": 3,
+    "focus_paragraph": 3,
+    "paragraph": 6,
+    "hr": 2
+  },
+  "elements": [
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "📚 即将开始",
+      "content": "📚 即将开始"
+    },
+    {
+      "id": "quote_1",
+      "type": "quote",
+      "text": "状态：进行中",
+      "content": "状态：进行中"
+    },
+    {
+      "id": "quote_2",
+      "type": "quote",
+      "text": "倒计时：00:02:44",
+      "content": "倒计时：00:02:44"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "高等数学课程提醒",
+      "content": "高等数学课程提醒"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**10:30 学术冲刺**",
+      "content": "**10:30 学术冲刺**"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "万喜，记得戴上眼镜（700度可不能马虎）。",
+      "content": "万喜，记得戴上眼镜（700度可不能马虎）。"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "听点活泼的歌进入状态，高数公式其实和设计组件一样有逻辑。",
+      "content": "听点活泼的歌进入状态，高数公式其实和设计组件一样有逻辑。"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "[立即复习]   [稍后提醒]",
+      "content": "[立即复习]   [稍后提醒]"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "📖 毕业论文进度",
+      "content": "📖 毕业论文进度"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "第二章：文献综述",
+      "content": "第二章：文献综述"
+    },
+    {
+      "id": "focus_paragraph_2",
+      "type": "focus_paragraph",
+      "text": "**完成进度：45%**",
+      "content": "**完成进度：45%**"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "今日目标：",
+      "content": "今日目标："
+    },
+    {
+      "id": "quote_3",
+      "type": "quote",
+      "text": "完成第二章文献综述",
+      "content": "完成第二章文献综述"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "激励：",
+      "content": "激励："
+    },
+    {
+      "id": "quote_4",
+      "type": "quote",
+      "text": "“想到就要去干” —— 就像 Elon Musk 那样！",
+      "content": "“想到就要去干” —— 就像 Elon Musk 那样！"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "🌙 晚间放松",
+      "content": "🌙 晚间放松"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "舞蹈社团活动",
+      "content": "舞蹈社团活动"
+    },
+    {
+      "id": "focus_paragraph_3",
+      "type": "focus_paragraph",
+      "text": "**活动时间：19:30**",
+      "content": "**活动时间：19:30**"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "提醒：",
+      "content": "提醒："
+    },
+    {
+      "id": "quote_5",
+      "type": "quote",
+      "text": "记得带上水杯，补充能量哦！",
+      "content": "记得带上水杯，补充能量哦！"
+    }
+  ]
+}

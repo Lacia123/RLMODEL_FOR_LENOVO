@@ -1,0 +1,3362 @@
+[
+  {
+    "file": "01_math_final_dashboard.md",
+    "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\01_math_final_dashboard.md",
+    "block_count": 7,
+    "step_count": 50,
+    "total_reward": 97.6,
+    "avg_reward": 1.952,
+    "illegal_repeat_rate": 0.0,
+    "type_mismatch_rate": 0.16,
+    "skipped_blocks": 0,
+    "blocks": [
+      {
+        "card_type": "textCard",
+        "step_count": 3,
+        "total_reward": 13.0,
+        "avg_reward": 4.333333333333333,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h1",
+            "element_text": "Prepare for Math Final Exams",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999997615814209,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Today's Review Focus: Operations of Higher-order Functions",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.9999711513519287,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "<button>✦ View Full Schedule</button>",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text_subtitle",
+            "confidence": 1.0,
+            "reward": 3.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 0,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "header_info_block"
+      },
+      {
+        "card_type": "showcaseCard",
+        "step_count": 14,
+        "total_reward": 23.0,
+        "avg_reward": 1.6428571428571428,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "相关文件",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999990463256836,
+            "reward": 1.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "icon",
+            "element_text": "🎤",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999542236328125,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "film",
+            "element_text": "label:Lecture transcription, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Flecture_transcription.md&title=Lecture%20transcription",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Lecture transcription",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Flecture_transcription.md&title=Lecture%20transcription",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999960660934448,
+            "reward": 6.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Classroom audio · today",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999744892120361,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "icon",
+            "element_text": "📷",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999996423721313,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "film",
+            "element_text": "label:Smart camera roll, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcamera_roll&title=Smart%20camera%20roll",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Smart camera roll",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcamera_roll&title=Smart%20camera%20roll",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999949932098389,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "4 captures this week",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "icon",
+            "element_text": "✏️",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "film",
+            "element_text": "label:Handwriting space, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fhandwriting&title=Handwriting%20space",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Handwriting space",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fhandwriting&title=Handwriting%20space",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "Notes from July 18",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 10,
+            "element_type": "icon",
+            "element_text": "📁",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 11,
+            "element_type": "film",
+            "element_text": "label:Course files, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcourse_files&title=Course%20files",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Course files",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcourse_files&title=Course%20files",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 12,
+            "element_type": "paragraph",
+            "element_text": "12MB Shared folder",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 13,
+            "element_type": "paragraph",
+            "element_text": "4 Related Files",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": -1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 1,
+        "md_cut_score": 9.2,
+        "md_cut_reason": "showcase_files_or_gallery"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 4,
+        "total_reward": 20.5,
+        "avg_reward": 5.125,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Past Exam Papers",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.9999974966049194,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "PAPERS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999997615814209,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "3",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999890327453613,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Past papers",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 2,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 4,
+        "total_reward": 20.5,
+        "avg_reward": 5.125,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Error Collection",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.9999979734420776,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "PRACTICE",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999997615814209,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "23",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999889135360718,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Practice Questions",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 3,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 4,
+        "total_reward": 20.5,
+        "avg_reward": 5.125,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Mock Self-test",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.999995231628418,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "QUESTIONS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999997615814209,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "23",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999887943267822,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Questions",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 4,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 11,
+        "total_reward": -10.899999999999999,
+        "avg_reward": -0.9909090909090907,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 8,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Today's Review Note",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text_subtitle",
+            "confidence": 0.9995414018630981,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "h3",
+            "element_text": "Introduction to LCCDEs",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999998807907104,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "A linear constant coefficient differential equation (LCCDE) has the form:",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "$$a_n y^{(n)} + a_{n-1} y^{(n-1)} + \\cdots + a_1 y' + a_0 y = f(x)$$",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "paragraph",
+            "element_text": "where each $a_i$ is constant and $f(x)$ is a known forcing function.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "h3",
+            "element_text": "Homogeneous Equations",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "h3",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "When $f(x) = 0$, the equation is homogeneous. The general solution $y_h(x)$ comes from the characteristic equation:",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "paragraph",
+            "element_text": "$$a_n r^n + a_{n-1} r^{n-1} + \\cdots + a_1 r + a_0 = 0$$",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "paragraph",
+            "element_text": "**Distinct Real Roots:** $y_h(x) = C_1 e^{r_1 x} + \\cdots + C_n e^{r_n x}$",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "**Repeated Real Roots:** If $r$ has multiplicity $k$, include $e^{rx}$, $xe^{rx}$, up to $x^{k-1}e^{rx}$.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 0.9999992847442627,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 10,
+            "element_type": "paragraph",
+            "element_text": "**Complex Conjugate Roots:** Include $e^{\\alpha x}\\cos(\\beta x)$ and $e^{\\alpha x}\\sin(\\beta x)$.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 0.9999943971633911,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 6,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "header_info_block"
+      },
+      {
+        "card_type": "mistakesCard",
+        "step_count": 10,
+        "total_reward": 11.0,
+        "avg_reward": 1.1,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Weak Spots",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "h3",
+            "element_text": "Multivariable Calculus",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "38% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "12 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "h3",
+            "element_text": "Linear Algebra (Matrix)",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "paragraph",
+            "element_text": "52% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "8 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "h3",
+            "element_text": "Vector Spaces",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "paragraph",
+            "element_text": "61% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "5 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 3.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 7,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "weak_spots_or_mistakes"
+      }
+    ],
+    "labeled_md": "<textCard>\n  <text_title>Prepare for Math Final Exams</text_title>\n  <text_text>Today's Review Focus: Operations of Higher-order Functions</text_text>\n  <text_subtitle>&lt;button&gt;✦ View Full Schedule&lt;/button&gt;</text_subtitle>\n</textCard>\n\n<showcaseCard>\n  <commonListItem>\n    <layout:column>\n      <title>相关文件</title>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <title>🎤</title>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Flecture_transcription.md&amp;title=Lecture%20transcription\">Lecture transcription</title>\n      <text>Classroom audio · today</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>📷</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcamera_roll&amp;title=Smart%20camera%20roll\">Smart camera roll</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>4 captures this week</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>✏️</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fhandwriting&amp;title=Handwriting%20space\">Handwriting space</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>Notes from July 18</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>📁</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcourse_files&amp;title=Course%20files\">Course files</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>12MB Shared folder</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>4 Related Files</text>\n    </layout:column>\n  </commonListItem>\n</showcaseCard>\n\n<layout:row>\n<targetStatCard>\n  <title>Past Exam Papers</title>\n  <caption>PAPERS</caption>\n  <text>3</text>\n  <subtitle>Past papers</subtitle>\n</targetStatCard>\n\n<targetStatCard>\n  <title>Error Collection</title>\n  <caption>PRACTICE</caption>\n  <text>23</text>\n  <subtitle>Practice Questions</subtitle>\n</targetStatCard>\n</layout:row>\n\n\n<targetStatCard>\n  <title>Mock Self-test</title>\n  <caption>QUESTIONS</caption>\n  <text>23</text>\n  <subtitle>Questions</subtitle>\n</targetStatCard>\n\n[Topology|title=Knowledge Graph]\n@@@\n{\n  \"nodes\": [\n    {\"id\": \"ux\", \"label\": \"User experience design\"},\n    {\"id\": \"agent\", \"label\": \"Agent AI\"},\n    {\"id\": \"pkb\", \"label\": \"PKB\"},\n    {\"id\": \"tool\", \"label\": \"AI Tool\"},\n    {\"id\": \"nexus\", \"label\": \"Nexus\"},\n    {\"id\": \"entry\", \"label\": \"Unified Entry\"}\n  ],\n  \"edges\": [\n    {\"from\": \"ux\", \"to\": \"agent\"},\n    {\"from\": \"ux\", \"to\": \"pkb\"},\n    {\"from\": \"ux\", \"to\": \"tool\"},\n    {\"from\": \"ux\", \"to\": \"nexus\"},\n    {\"from\": \"ux\", \"to\": \"entry\"}\n  ]\n}\n@@@\n\n<textCard>\n  <text_subtitle>Today's Review Note</text_subtitle>\n  <text_title>Introduction to LCCDEs</text_title>\n  <text_text>A linear constant coefficient differential equation (LCCDE) has the form:</text_text>\n  <cta>$$a_n y^{(n)} + a_{n-1} y^{(n-1)} + \\cdots + a_1 y' + a_0 y = f(x)$$</cta>\n  <cta>where each $a_i$ is constant and $f(x)$ is a known forcing function.</cta>\n  <cta>Homogeneous Equations</cta>\n  <cta>When $f(x) = 0$, the equation is homogeneous. The general solution $y_h(x)$ comes from the characteristic equation:</cta>\n  <cta>$$a_n r^n + a_{n-1} r^{n-1} + \\cdots + a_1 r + a_0 = 0$$</cta>\n  <cta>**Distinct Real Roots:** $y_h(x) = C_1 e^{r_1 x} + \\cdots + C_n e^{r_n x}$</cta>\n  <cta>**Repeated Real Roots:** If $r$ has multiplicity $k$, include $e^{rx}$, $xe^{rx}$, up to $x^{k-1}e^{rx}$.</cta>\n  <cta>**Complex Conjugate Roots:** Include $e^{\\alpha x}\\cos(\\beta x)$ and $e^{\\alpha x}\\sin(\\beta x)$.</cta>\n</textCard>\n\n<mistakesCard>\n  <mistakesCardItem type=\"warning\">\n    <caption>Weak Spots</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Multivariable Calculus</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>38% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>12 Mistakes</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Linear Algebra (Matrix)</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>52% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>8 Mistakes</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Vector Spaces</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>61% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>5 Mistakes</caption>\n  </mistakesCardItem>\n</mistakesCard>\n",
+    "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <textCard>\n      <text_title>Prepare for Math Final Exams</text_title>\n      <text_text>Today's Review Focus: Operations of Higher-order Functions</text_text>\n      <text_subtitle>&lt;button&gt;✦ View Full Schedule&lt;/button&gt;</text_subtitle>\n    </textCard>\n\n    <showcaseCard>\n      <commonListItem>\n        <layout:column>\n          <title>相关文件</title>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <title>🎤</title>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Flecture_transcription.md&amp;title=Lecture%20transcription\">Lecture transcription</title>\n          <text>Classroom audio · today</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>📷</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcamera_roll&amp;title=Smart%20camera%20roll\">Smart camera roll</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>4 captures this week</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>✏️</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fhandwriting&amp;title=Handwriting%20space\">Handwriting space</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>Notes from July 18</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>📁</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcourse_files&amp;title=Course%20files\">Course files</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>12MB Shared folder</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>4 Related Files</text>\n        </layout:column>\n      </commonListItem>\n    </showcaseCard>\n\n    <layout:row>\n    <targetStatCard>\n      <title>Past Exam Papers</title>\n      <caption>PAPERS</caption>\n      <text>3</text>\n      <subtitle>Past papers</subtitle>\n    </targetStatCard>\n\n    <targetStatCard>\n      <title>Error Collection</title>\n      <caption>PRACTICE</caption>\n      <text>23</text>\n      <subtitle>Practice Questions</subtitle>\n    </targetStatCard>\n    </layout:row>\n\n    <targetStatCard>\n      <title>Mock Self-test</title>\n      <caption>QUESTIONS</caption>\n      <text>23</text>\n      <subtitle>Questions</subtitle>\n    </targetStatCard>\n\n    [Topology|title=Knowledge Graph]\n    @@@\n    {\n      \"nodes\": [\n        {\"id\": \"ux\", \"label\": \"User experience design\"},\n        {\"id\": \"agent\", \"label\": \"Agent AI\"},\n        {\"id\": \"pkb\", \"label\": \"PKB\"},\n        {\"id\": \"tool\", \"label\": \"AI Tool\"},\n        {\"id\": \"nexus\", \"label\": \"Nexus\"},\n        {\"id\": \"entry\", \"label\": \"Unified Entry\"}\n      ],\n      \"edges\": [\n        {\"from\": \"ux\", \"to\": \"agent\"},\n        {\"from\": \"ux\", \"to\": \"pkb\"},\n        {\"from\": \"ux\", \"to\": \"tool\"},\n        {\"from\": \"ux\", \"to\": \"nexus\"},\n        {\"from\": \"ux\", \"to\": \"entry\"}\n      ]\n    }\n    @@@\n\n    <textCard>\n      <text_subtitle>Today's Review Note</text_subtitle>\n      <text_title>Introduction to LCCDEs</text_title>\n      <text_text>A linear constant coefficient differential equation (LCCDE) has the form:</text_text>\n      <cta>$$a_n y^{(n)} + a_{n-1} y^{(n-1)} + \\cdots + a_1 y' + a_0 y = f(x)$$</cta>\n      <cta>where each $a_i$ is constant and $f(x)$ is a known forcing function.</cta>\n      <cta>Homogeneous Equations</cta>\n      <cta>When $f(x) = 0$, the equation is homogeneous. The general solution $y_h(x)$ comes from the characteristic equation:</cta>\n      <cta>$$a_n r^n + a_{n-1} r^{n-1} + \\cdots + a_1 r + a_0 = 0$$</cta>\n      <cta>**Distinct Real Roots:** $y_h(x) = C_1 e^{r_1 x} + \\cdots + C_n e^{r_n x}$</cta>\n      <cta>**Repeated Real Roots:** If $r$ has multiplicity $k$, include $e^{rx}$, $xe^{rx}$, up to $x^{k-1}e^{rx}$.</cta>\n      <cta>**Complex Conjugate Roots:** Include $e^{\\alpha x}\\cos(\\beta x)$ and $e^{\\alpha x}\\sin(\\beta x)$.</cta>\n    </textCard>\n\n    <mistakesCard>\n      <mistakesCardItem type=\"warning\">\n        <caption>Weak Spots</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Multivariable Calculus</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>38% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>12 Mistakes</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Linear Algebra (Matrix)</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>52% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>8 Mistakes</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Vector Spaces</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>61% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>5 Mistakes</caption>\n      </mistakesCardItem>\n    </mistakesCard>\n\n  </layout:column>\n</layout:root>\n",
+    "per_file_json_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\per_file_json\\01_math_final_dashboard.result.json",
+    "psuip_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\psuip\\01_math_final_dashboard.psuip.md",
+    "labeled_md_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\labeled_md\\01_math_final_dashboard.labeled.md"
+  },
+  {
+    "file": "02_contents_source_legend.md",
+    "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\02_contents_source_legend.md",
+    "block_count": 2,
+    "step_count": 16,
+    "total_reward": -23.800000000000004,
+    "avg_reward": -1.4875000000000003,
+    "illegal_repeat_rate": 0.0,
+    "type_mismatch_rate": 0.6875,
+    "skipped_blocks": 0,
+    "blocks": [
+      {
+        "card_type": "showcaseCard",
+        "step_count": 2,
+        "total_reward": 1.5,
+        "avg_reward": 0.75,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "CONTENTS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9927901029586792,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "ol",
+            "element_text": "[Definition of Functions](ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&title=Definition%20of%20Functions)\nFundamental Properties\nPractical Applications\nVisual Data Analysis",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": -2.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 0,
+        "md_cut_score": 9.2,
+        "md_cut_reason": "showcase_files_or_gallery"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 14,
+        "total_reward": -25.300000000000004,
+        "avg_reward": -1.8071428571428574,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 11,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "SOURCE LEGEND",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text_subtitle",
+            "confidence": 0.999850869178772,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "icon",
+            "element_text": "🔵",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999998807907104,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "Lecture Audio",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Live classroom recording",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "icon",
+            "element_text": "🟣",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "icon",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "paragraph",
+            "element_text": "Blackboard Photo",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "Board capture from lecture",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "icon",
+            "element_text": "🟠",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "icon",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "paragraph",
+            "element_text": "Handwritten Note",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "Tablet ink export",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 10,
+            "element_type": "icon",
+            "element_text": "🟢",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "icon",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 11,
+            "element_type": "paragraph",
+            "element_text": "Slide Card",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 0.9999998807907104,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 12,
+            "element_type": "paragraph",
+            "element_text": "Deck knowledge snippet",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 0.9999974966049194,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 13,
+            "element_type": "paragraph",
+            "element_text": "4 source types",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 0.9999756813049316,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 1,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "header_info_block"
+      }
+    ],
+    "labeled_md": "<showcaseCard>\n  <commonListItem>\n    <layout:column>\n      <text>CONTENTS</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>\n[Definition of Functions](ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&amp;title=Definition%20of%20Functions)\nFundamental Properties\nPractical Applications\nVisual Data Analysis\n      </text>\n    </layout:column>\n  </commonListItem>\n</showcaseCard>\n\n<textCard>\n  <text_subtitle>SOURCE LEGEND</text_subtitle>\n  <text_title>🔵</text_title>\n  <text_text>Lecture Audio</text_text>\n  <cta>Live classroom recording</cta>\n  <cta>🟣</cta>\n  <cta>Blackboard Photo</cta>\n  <cta>Board capture from lecture</cta>\n  <cta>🟠</cta>\n  <cta>Handwritten Note</cta>\n  <cta>Tablet ink export</cta>\n  <cta>🟢</cta>\n  <cta>Slide Card</cta>\n  <cta>Deck knowledge snippet</cta>\n  <cta>4 source types</cta>\n</textCard>\n",
+    "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <showcaseCard>\n      <commonListItem>\n        <layout:column>\n          <text>CONTENTS</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>\n    [Definition of Functions](ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&amp;title=Definition%20of%20Functions)\n    Fundamental Properties\n    Practical Applications\n    Visual Data Analysis\n          </text>\n        </layout:column>\n      </commonListItem>\n    </showcaseCard>\n\n    <textCard>\n      <text_subtitle>SOURCE LEGEND</text_subtitle>\n      <text_title>🔵</text_title>\n      <text_text>Lecture Audio</text_text>\n      <cta>Live classroom recording</cta>\n      <cta>🟣</cta>\n      <cta>Blackboard Photo</cta>\n      <cta>Board capture from lecture</cta>\n      <cta>🟠</cta>\n      <cta>Handwritten Note</cta>\n      <cta>Tablet ink export</cta>\n      <cta>🟢</cta>\n      <cta>Slide Card</cta>\n      <cta>Deck knowledge snippet</cta>\n      <cta>4 source types</cta>\n    </textCard>\n\n  </layout:column>\n</layout:root>\n",
+    "per_file_json_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\per_file_json\\02_contents_source_legend.result.json",
+    "psuip_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\psuip\\02_contents_source_legend.psuip.md",
+    "labeled_md_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\labeled_md\\02_contents_source_legend.labeled.md"
+  },
+  {
+    "file": "03_functions_applications_notes.md",
+    "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\03_functions_applications_notes.md",
+    "block_count": 5,
+    "step_count": 27,
+    "total_reward": 66.8,
+    "avg_reward": 2.474074074074074,
+    "illegal_repeat_rate": 0.0,
+    "type_mismatch_rate": 0.14814814814814814,
+    "skipped_blocks": 0,
+    "blocks": [
+      {
+        "card_type": "textCard",
+        "step_count": 2,
+        "total_reward": 11.0,
+        "avg_reward": 5.5,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h1",
+            "element_text": "Functions & Applications",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 1.0,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "From Class note for Xiao Liu · Last updated July 23, 2026",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.999768078327179,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 0,
+        "md_cut_score": 6.9,
+        "md_cut_reason": "heading_with_fact_line"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 5,
+        "total_reward": 7.3999999999999995,
+        "avg_reward": 1.48,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 2,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Definition of Functions",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.999806821346283,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "AUDIO TRANSCRIPTION",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.999893307685852,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "long_p",
+            "element_text": "In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text_subtitle",
+            "confidence": 1.0,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "quote",
+            "element_text": "HANDWRITTEN INSIGHT",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "quote",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "quote",
+            "element_text": "Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "quote",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 1,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "header_info_block"
+      },
+      {
+        "card_type": "summaryCard",
+        "step_count": 4,
+        "total_reward": 14.2,
+        "avg_reward": 3.55,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 1,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Fundamental Properties",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "title",
+            "confidence": 0.9999949932098389,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "image",
+            "element_text": "alt:Fig 1. Professor's derivation of the Domain and Range constraints., src:https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+            "element_src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+            "element_alt": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 1.0,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 0.9999996423721313,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 2,
+        "md_cut_score": 7.8,
+        "md_cut_reason": "compact_visual_summary"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 5,
+        "total_reward": 14.7,
+        "avg_reward": 2.94,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 1,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Key Concept: Monotonicity",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9998173117637634,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "SLIDE KNOWLEDGE CARD",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.9998961687088013,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 < x_2$ implies $f(x_1) < f(x_2)$.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text_subtitle",
+            "confidence": 1.0,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "$$x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$$",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": -2.8,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "film",
+            "element_text": "label:Open slide deck, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&title=Monotonicity",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Open slide deck",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&title=Monotonicity",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": 6.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 3,
+        "md_cut_score": 9.0,
+        "md_cut_reason": "heading_body_cta_panel"
+      },
+      {
+        "card_type": "showcaseCard",
+        "step_count": 11,
+        "total_reward": 19.5,
+        "avg_reward": 1.7727272727272727,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "相关文件",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999932050704956,
+            "reward": 1.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "image",
+            "element_text": "alt:Domain sketch cover, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+            "element_src": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+            "element_alt": "Domain sketch cover",
+            "element_label": "",
+            "element_href": "",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999710321426392,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "film",
+            "element_text": "label:Functions workbook, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&title=Functions%20workbook",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Functions workbook",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&title=Functions%20workbook",
+            "action": 11,
+            "pred_label": "commonListItem-title",
+            "confidence": 0.9999957084655762,
+            "reward": 6.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "14MB Sent by Professor Zhang",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999996423721313,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "icon",
+            "element_text": "📘",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "film",
+            "element_text": "label:Composite functions drill, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&title=Composite%20functions%20drill",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Composite functions drill",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&title=Composite%20functions%20drill",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "Sent by Rebecca an hour ago",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "icon",
+            "element_text": "📗",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "film",
+            "element_text": "label:Inverse functions checklist, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&title=Inverse%20functions%20checklist",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "Inverse functions checklist",
+            "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&title=Inverse%20functions%20checklist",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "Maggie created on July 18",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 10,
+            "element_type": "paragraph",
+            "element_text": "3 Related Files",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 1.0,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": -1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 4,
+        "md_cut_score": 9.2,
+        "md_cut_reason": "showcase_files_or_gallery"
+      }
+    ],
+    "labeled_md": "<textCard>\n  <text_title>Functions &amp; Applications</text_title>\n  <text_text>From Class note for Xiao Liu · Last updated July 23, 2026</text_text>\n</textCard>\n\n<textCard>\n  <text_title>Definition of Functions</text_title>\n  <text_text>AUDIO TRANSCRIPTION</text_text>\n  <text_subtitle>In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.</text_subtitle>\n  <cta>HANDWRITTEN INSIGHT</cta>\n  <cta>Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).</cta>\n</textCard>\n\n<summaryCard>\n  <title>Fundamental Properties</title>\n  <text>Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.</text>\n  <preview src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\"></preview>\n  <preview>Fig 1. Professor's derivation of the Domain and Range constraints.</preview>\n</summaryCard>\n\n<textCard>\n  <text_title>Key Concept: Monotonicity</text_title>\n  <text_text>SLIDE KNOWLEDGE CARD</text_text>\n  <text_subtitle>A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 &lt; x_2$ implies $f(x_1) &lt; f(x_2)$.</text_subtitle>\n  <cta>$$x_1 &lt; x_2 \\Rightarrow f(x_1) &lt; f(x_2)$$</cta>\n  <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&amp;title=Monotonicity\">Open slide deck</cta>\n</textCard>\n\n<showcaseCard>\n  <commonListItem>\n    <layout:column>\n      <title>相关文件</title>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <title>alt:Domain sketch cover, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900</title>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&amp;title=Functions%20workbook\">Functions workbook</title>\n      <text>14MB Sent by Professor Zhang</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>📘</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&amp;title=Composite%20functions%20drill\">Composite functions drill</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>Sent by Rebecca an hour ago</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>📗</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&amp;title=Inverse%20functions%20checklist\">Inverse functions checklist</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>Maggie created on July 18</text>\n    </layout:column>\n  </commonListItem>\n  <commonListItem>\n    <layout:column>\n      <text>3 Related Files</text>\n    </layout:column>\n  </commonListItem>\n</showcaseCard>\n",
+    "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <textCard>\n      <text_title>Functions &amp; Applications</text_title>\n      <text_text>From Class note for Xiao Liu · Last updated July 23, 2026</text_text>\n    </textCard>\n\n    <textCard>\n      <text_title>Definition of Functions</text_title>\n      <text_text>AUDIO TRANSCRIPTION</text_text>\n      <text_subtitle>In mathematics, a **function** is a binary relation between two sets that associates every element of the first set to exactly one element of the second set. Typical examples are functions from integers to integers, or from the real numbers to real numbers.</text_subtitle>\n      <cta>HANDWRITTEN INSIGHT</cta>\n      <cta>Think of a function as a machine: you put an \"x\" in, and exactly one \"y\" comes out. If you get two different results for the same input, the machine is broken (not a function!).</cta>\n    </textCard>\n\n    <summaryCard>\n      <title>Fundamental Properties</title>\n      <text>Functions exhibit various properties such as **monotonicity**, **parity** (even/odd), and **periodicity**.</text>\n      <preview src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\"></preview>\n      <preview>Fig 1. Professor's derivation of the Domain and Range constraints.</preview>\n    </summaryCard>\n\n    <textCard>\n      <text_title>Key Concept: Monotonicity</text_title>\n      <text_text>SLIDE KNOWLEDGE CARD</text_text>\n      <text_subtitle>A function $f$ is **increasing** on an interval $I$ if for any two numbers $x_1$, $x_2$ in $I$, $x_1 &lt; x_2$ implies $f(x_1) &lt; f(x_2)$.</text_subtitle>\n      <cta>$$x_1 &lt; x_2 \\Rightarrow f(x_1) &lt; f(x_2)$$</cta>\n      <cta href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fmonotonicity_slide.pptx&amp;title=Monotonicity\">Open slide deck</cta>\n    </textCard>\n\n    <showcaseCard>\n      <commonListItem>\n        <layout:column>\n          <title>相关文件</title>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <title>alt:Domain sketch cover, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900</title>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Ffunctions_workbook.docx&amp;title=Functions%20workbook\">Functions workbook</title>\n          <text>14MB Sent by Professor Zhang</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>📘</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fcomposite_drill.docx&amp;title=Composite%20functions%20drill\">Composite functions drill</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>Sent by Rebecca an hour ago</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>📗</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Finverse_checklist.md&amp;title=Inverse%20functions%20checklist\">Inverse functions checklist</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>Maggie created on July 18</text>\n        </layout:column>\n      </commonListItem>\n      <commonListItem>\n        <layout:column>\n          <text>3 Related Files</text>\n        </layout:column>\n      </commonListItem>\n    </showcaseCard>\n\n  </layout:column>\n</layout:root>\n",
+    "per_file_json_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\per_file_json\\03_functions_applications_notes.result.json",
+    "psuip_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\psuip\\03_functions_applications_notes.psuip.md",
+    "labeled_md_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\labeled_md\\03_functions_applications_notes.labeled.md"
+  },
+  {
+    "file": "04_advanced_calculus_hero.md",
+    "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\04_advanced_calculus_hero.md",
+    "block_count": 7,
+    "step_count": 31,
+    "total_reward": 105.9,
+    "avg_reward": 3.416129032258065,
+    "illegal_repeat_rate": 0.0,
+    "type_mismatch_rate": 0.06451612903225806,
+    "skipped_blocks": 0,
+    "blocks": [
+      {
+        "card_type": "summaryCard",
+        "step_count": 4,
+        "total_reward": 14.2,
+        "avg_reward": 3.55,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 1,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h1",
+            "element_text": "Advanced Calculus",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "title",
+            "confidence": 0.9999954700469971,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "QUICK REFERENCE CARD",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "image",
+            "element_text": "alt:Holographic calculus structure, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+            "element_src": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+            "element_alt": "Holographic calculus structure",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 1.0,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "<button>⬇ Export Full Wiki (PDF)</button>",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 0.9999983310699463,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 0,
+        "md_cut_score": 7.8,
+        "md_cut_reason": "compact_visual_summary"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 2,
+        "total_reward": 11.0,
+        "avg_reward": 5.5,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Subject",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999997615814209,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Mathematical Analysis",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.9999872446060181,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 1,
+        "md_cut_score": 6.9,
+        "md_cut_reason": "heading_with_fact_line"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 2,
+        "total_reward": 11.0,
+        "avg_reward": 5.5,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Core Unit",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999998807907104,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Functions & Limits",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.9999879598617554,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 2,
+        "md_cut_score": 6.9,
+        "md_cut_reason": "heading_with_fact_line"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 4,
+        "total_reward": 20.5,
+        "avg_reward": 5.125,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "MASTER",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.9999986886978149,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Calculus in 14 Days.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999996423721313,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "240",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999885559082031,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "PROBLEMS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 3,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 5,
+        "total_reward": 17.7,
+        "avg_reward": 3.54,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 1,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "WEEKLY",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.9999942779541016,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Ship 5 review sets.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999973773956299,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "128",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999217987060547,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "USERS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "paragraph",
+            "element_text": "<button>查看报告</button>",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 4,
+            "pred_label": "button",
+            "confidence": 0.999998927116394,
+            "reward": 0.20000000000000018,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 4,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "targetStatCard",
+        "step_count": 4,
+        "total_reward": 20.5,
+        "avg_reward": 5.125,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "DAILY",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "title",
+            "confidence": 0.9999985694885254,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Tasks completed.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 3,
+            "pred_label": "caption",
+            "confidence": 0.9999997615814209,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "89",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text",
+            "confidence": 0.9999886751174927,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "ITEMS",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "subtitle",
+            "confidence": 1.0,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 3.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 5,
+        "md_cut_score": 9.4,
+        "md_cut_reason": "single_target_metric"
+      },
+      {
+        "card_type": "mistakesCard",
+        "step_count": 10,
+        "total_reward": 11.0,
+        "avg_reward": 1.1,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "Weak Spots",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "h3",
+            "element_text": "Multivariable Calculus",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "38% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "12 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 4,
+            "element_type": "h3",
+            "element_text": "Linear Algebra (Matrix)",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 5,
+            "element_type": "paragraph",
+            "element_text": "warning · 52% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 6,
+            "element_type": "paragraph",
+            "element_text": "8 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 7,
+            "element_type": "h3",
+            "element_text": "Vector Spaces",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 8,
+            "element_type": "paragraph",
+            "element_text": "61% Mastery",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 2.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 9,
+            "element_type": "paragraph",
+            "element_text": "5 Mistakes",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 6,
+            "pred_label": "mistakesCardItem_warning_caption",
+            "confidence": 1.0,
+            "reward": 3.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 6,
+        "md_cut_score": 9.3,
+        "md_cut_reason": "weak_spots_or_mistakes"
+      }
+    ],
+    "labeled_md": "<summaryCard>\n  <title>Advanced Calculus</title>\n  <text>QUICK REFERENCE CARD</text>\n  <preview src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\"></preview>\n  <preview>&lt;button&gt;⬇ Export Full Wiki (PDF)&lt;/button&gt;</preview>\n</summaryCard>\n\n<layout:row>\n<textCard>\n  <text_title>Subject</text_title>\n  <text_text>Mathematical Analysis</text_text>\n</textCard>\n\n<textCard>\n  <text_title>Core Unit</text_title>\n  <text_text>Functions &amp; Limits</text_text>\n</textCard>\n</layout:row>\n\n\n<layout:row>\n<targetStatCard>\n  <title>MASTER</title>\n  <caption>Calculus in 14 Days.</caption>\n  <text>240</text>\n  <subtitle>PROBLEMS</subtitle>\n</targetStatCard>\n\n<targetStatCard>\n  <title>WEEKLY</title>\n  <caption>Ship 5 review sets.</caption>\n  <text>128</text>\n  <subtitle>USERS</subtitle>\n  <button>&lt;button&gt;查看报告&lt;/button&gt;</button>\n</targetStatCard>\n</layout:row>\n\n\n<targetStatCard>\n  <title>DAILY</title>\n  <caption>Tasks completed.</caption>\n  <text>89</text>\n  <subtitle>ITEMS</subtitle>\n</targetStatCard>\n\n<mistakesCard>\n  <mistakesCardItem type=\"warning\">\n    <caption>Weak Spots</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Multivariable Calculus</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>38% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>12 Mistakes</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Linear Algebra (Matrix)</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>warning · 52% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>8 Mistakes</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>Vector Spaces</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>61% Mastery</caption>\n  </mistakesCardItem>\n  <mistakesCardItem type=\"warning\">\n    <caption>5 Mistakes</caption>\n  </mistakesCardItem>\n</mistakesCard>\n",
+    "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <summaryCard>\n      <title>Advanced Calculus</title>\n      <text>QUICK REFERENCE CARD</text>\n      <preview src=\"https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&amp;h=900\"></preview>\n      <preview>&lt;button&gt;⬇ Export Full Wiki (PDF)&lt;/button&gt;</preview>\n    </summaryCard>\n\n    <layout:row>\n    <textCard>\n      <text_title>Subject</text_title>\n      <text_text>Mathematical Analysis</text_text>\n    </textCard>\n\n    <textCard>\n      <text_title>Core Unit</text_title>\n      <text_text>Functions &amp; Limits</text_text>\n    </textCard>\n    </layout:row>\n\n    <layout:row>\n    <targetStatCard>\n      <title>MASTER</title>\n      <caption>Calculus in 14 Days.</caption>\n      <text>240</text>\n      <subtitle>PROBLEMS</subtitle>\n    </targetStatCard>\n\n    <targetStatCard>\n      <title>WEEKLY</title>\n      <caption>Ship 5 review sets.</caption>\n      <text>128</text>\n      <subtitle>USERS</subtitle>\n      <button>&lt;button&gt;查看报告&lt;/button&gt;</button>\n    </targetStatCard>\n    </layout:row>\n\n    <targetStatCard>\n      <title>DAILY</title>\n      <caption>Tasks completed.</caption>\n      <text>89</text>\n      <subtitle>ITEMS</subtitle>\n    </targetStatCard>\n\n    <mistakesCard>\n      <mistakesCardItem type=\"warning\">\n        <caption>Weak Spots</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Multivariable Calculus</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>38% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>12 Mistakes</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Linear Algebra (Matrix)</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>warning · 52% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>8 Mistakes</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>Vector Spaces</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>61% Mastery</caption>\n      </mistakesCardItem>\n      <mistakesCardItem type=\"warning\">\n        <caption>5 Mistakes</caption>\n      </mistakesCardItem>\n    </mistakesCard>\n\n  </layout:column>\n</layout:root>\n",
+    "per_file_json_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\per_file_json\\04_advanced_calculus_hero.result.json",
+    "psuip_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\psuip\\04_advanced_calculus_hero.psuip.md",
+    "labeled_md_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\labeled_md\\04_advanced_calculus_hero.labeled.md"
+  },
+  {
+    "file": "05_showcase_media_blocks.md",
+    "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\05_showcase_media_blocks.md",
+    "block_count": 4,
+    "step_count": 15,
+    "total_reward": 52.2,
+    "avg_reward": 3.48,
+    "illegal_repeat_rate": 0.0,
+    "type_mismatch_rate": 0.06666666666666667,
+    "skipped_blocks": 0,
+    "blocks": [
+      {
+        "card_type": "showcaseCard",
+        "step_count": 4,
+        "total_reward": 10.0,
+        "avg_reward": 2.5,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "🖼 Smart Camera",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999556541442871,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "image",
+            "element_text": "alt:板书文档拍图, src:https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&h=700",
+            "element_src": "https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&h=700",
+            "element_alt": "板书文档拍图",
+            "element_label": "",
+            "element_href": "",
+            "action": 13,
+            "pred_label": "doubleImageItem-image",
+            "confidence": 1.0,
+            "reward": 6.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "image",
+            "element_text": "alt:课堂数据图表, src:https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+            "element_src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700",
+            "element_alt": "课堂数据图表",
+            "element_label": "",
+            "element_href": "",
+            "action": 13,
+            "pred_label": "doubleImageItem-image",
+            "confidence": 0.9999998807907104,
+            "reward": 3.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "4 Images",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999990463256836,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": -1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 0,
+        "md_cut_score": 9.2,
+        "md_cut_reason": "showcase_files_or_gallery"
+      },
+      {
+        "card_type": "showcaseCard",
+        "step_count": 4,
+        "total_reward": 10.0,
+        "avg_reward": 2.5,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "📂 Knowledge card",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999358654022217,
+            "reward": -0.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "image",
+            "element_text": "alt:The Perfect Symmetry of Complex Roots, src:https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&h=700",
+            "element_src": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&h=700",
+            "element_alt": "The Perfect Symmetry of Complex Roots",
+            "element_label": "",
+            "element_href": "",
+            "action": 13,
+            "pred_label": "doubleImageItem-image",
+            "confidence": 1.0,
+            "reward": 6.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "image",
+            "element_text": "alt:Article 1: The Soul of Privacy, src:https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&h=700",
+            "element_src": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&h=700",
+            "element_alt": "Article 1: The Soul of Privacy",
+            "element_label": "",
+            "element_href": "",
+            "action": 13,
+            "pred_label": "doubleImageItem-image",
+            "confidence": 0.9999998807907104,
+            "reward": 3.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "12 cards generated",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 12,
+            "pred_label": "commonListItem-text",
+            "confidence": 0.9999995231628418,
+            "reward": 1.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": -1.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 1,
+        "md_cut_score": 9.2,
+        "md_cut_reason": "showcase_files_or_gallery"
+      },
+      {
+        "card_type": "summaryCard",
+        "step_count": 4,
+        "total_reward": 14.2,
+        "avg_reward": 3.55,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 1,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "✏️ Handwriting space",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "title",
+            "confidence": 0.9999985694885254,
+            "reward": 5.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "image",
+            "element_text": "alt:手写集合运算与德摩根律笔记, src:https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&h=900",
+            "element_src": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&h=900",
+            "element_alt": "手写集合运算与德摩根律笔记",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 0.9999998807907104,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "paragraph",
+            "element_text": "Union · Intersection · De-Morgan's Law",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 1,
+            "pred_label": "text",
+            "confidence": 1.0,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 3,
+            "element_type": "paragraph",
+            "element_text": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 5,
+            "pred_label": "preview",
+            "confidence": 0.9999967813491821,
+            "reward": -0.7999999999999998,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": true,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "mismatch_etype": "paragraph",
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 2,
+        "md_cut_score": 9.0,
+        "md_cut_reason": "image_with_entity_metadata"
+      },
+      {
+        "card_type": "textCard",
+        "step_count": 3,
+        "total_reward": 18.0,
+        "avg_reward": 6.0,
+        "illegal_repeat_steps": 0,
+        "type_mismatch_steps": 0,
+        "steps": [
+          {
+            "element_index": 0,
+            "element_type": "h2",
+            "element_text": "📝 Transcription",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 0,
+            "pred_label": "text_title",
+            "confidence": 0.9999935626983643,
+            "reward": 5.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 1,
+            "element_type": "paragraph",
+            "element_text": "Lenovo AI Now is a cutting-edge personal AI assistant developed by Lenovo, aiming to revolutionize the way users interact with their PCs.",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "",
+            "element_href": "",
+            "action": 2,
+            "pred_label": "text_text",
+            "confidence": 0.9999998807907104,
+            "reward": 4.5,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": false,
+            "episode_reward_addon": 0.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          },
+          {
+            "element_index": 2,
+            "element_type": "button",
+            "element_text": "label:✦ View AI Summary, href:https://example.com/ai/summary",
+            "element_src": "",
+            "element_alt": "",
+            "element_label": "✦ View AI Summary",
+            "element_href": "https://example.com/ai/summary",
+            "action": 3,
+            "pred_label": "cta",
+            "confidence": 1.0,
+            "reward": 8.0,
+            "is_illegal_repeat": false,
+            "is_type_mismatch": false,
+            "done": true,
+            "episode_reward_addon": 2.0,
+            "prior_debug": {
+              "features": [],
+              "top": []
+            }
+          }
+        ],
+        "block_index": 3,
+        "md_cut_score": 0.47950819672131145,
+        "md_cut_reason": "weighted_signals"
+      }
+    ],
+    "labeled_md": "<layout:row>\n<showcaseCard>\n  <commonListItem>\n    <layout:column>\n      <text>🖼 Smart Camera</text>\n    </layout:column>\n  </commonListItem>\n  <doubleImageItem>\n    <image src=\"https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&amp;h=700\" alt=\"板书文档拍图\"></image>\n    <image src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\" alt=\"课堂数据图表\"></image>\n  </doubleImageItem>\n  <commonListItem>\n    <layout:column>\n      <text>4 Images</text>\n    </layout:column>\n  </commonListItem>\n</showcaseCard>\n\n<showcaseCard>\n  <commonListItem>\n    <layout:column>\n      <text>📂 Knowledge card</text>\n    </layout:column>\n  </commonListItem>\n  <doubleImageItem>\n    <image src=\"https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&amp;h=700\" alt=\"The Perfect Symmetry of Complex Roots\"></image>\n    <image src=\"https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&amp;h=700\" alt=\"Article 1: The Soul of Privacy\"></image>\n  </doubleImageItem>\n  <commonListItem>\n    <layout:column>\n      <text>12 cards generated</text>\n    </layout:column>\n  </commonListItem>\n</showcaseCard>\n</layout:row>\n\n\n<summaryCard>\n  <title>✏️ Handwriting space</title>\n  <preview src=\"https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&amp;h=900\"></preview>\n  <text>Union · Intersection · De-Morgan's Law</text>\n  <preview>$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$</preview>\n</summaryCard>\n\n<textCard>\n  <text_title>📝 Transcription</text_title>\n  <text_text>Lenovo AI Now is a cutting-edge personal AI assistant developed by Lenovo, aiming to revolutionize the way users interact with their PCs.</text_text>\n  <cta href=\"https://example.com/ai/summary\">✦ View AI Summary</cta>\n</textCard>\n",
+    "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <layout:row>\n    <showcaseCard>\n      <commonListItem>\n        <layout:column>\n          <text>🖼 Smart Camera</text>\n        </layout:column>\n      </commonListItem>\n      <doubleImageItem>\n        <image src=\"https://images.unsplash.com/photo-1456513080880-7d93aaa2ba29?w=900&amp;h=700\" alt=\"板书文档拍图\"></image>\n        <image src=\"https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&amp;h=700\" alt=\"课堂数据图表\"></image>\n      </doubleImageItem>\n      <commonListItem>\n        <layout:column>\n          <text>4 Images</text>\n        </layout:column>\n      </commonListItem>\n    </showcaseCard>\n\n    <showcaseCard>\n      <commonListItem>\n        <layout:column>\n          <text>📂 Knowledge card</text>\n        </layout:column>\n      </commonListItem>\n      <doubleImageItem>\n        <image src=\"https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&amp;h=700\" alt=\"The Perfect Symmetry of Complex Roots\"></image>\n        <image src=\"https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&amp;h=700\" alt=\"Article 1: The Soul of Privacy\"></image>\n      </doubleImageItem>\n      <commonListItem>\n        <layout:column>\n          <text>12 cards generated</text>\n        </layout:column>\n      </commonListItem>\n    </showcaseCard>\n    </layout:row>\n\n    <summaryCard>\n      <title>✏️ Handwriting space</title>\n      <preview src=\"https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1400&amp;h=900\"></preview>\n      <text>Union · Intersection · De-Morgan's Law</text>\n      <preview>$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$</preview>\n    </summaryCard>\n\n    <textCard>\n      <text_title>📝 Transcription</text_title>\n      <text_text>Lenovo AI Now is a cutting-edge personal AI assistant developed by Lenovo, aiming to revolutionize the way users interact with their PCs.</text_text>\n      <cta href=\"https://example.com/ai/summary\">✦ View AI Summary</cta>\n    </textCard>\n\n  </layout:column>\n</layout:root>\n",
+    "per_file_json_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\per_file_json\\05_showcase_media_blocks.result.json",
+    "psuip_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\psuip\\05_showcase_media_blocks.psuip.md",
+    "labeled_md_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\Model\\20260806_190508\\preview_epoch_150\\labeled_md\\05_showcase_media_blocks.labeled.md"
+  }
+]

@@ -1,0 +1,172 @@
+
+![企业Logo](https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif)
+<card:bannerPanel class="square">
+## 足球世界杯夺冠预测
+</card:bannerPanel>
+
+<heroCard>
+### 实时概率
+# 主流数据机构夺冠概率
+
+展示Opta、538等数据机构的实时夺冠概率，帮助你全面了解各队的夺冠可能性。
+</heroCard>
+
+<card:minimalistChartCard>
+## 01
+### 多模型概率聚合视图
+展示主流数据机构的实时夺冠概率
+</card:minimalistChartCard>
+
+<tableCard>
+### Opta夺冠概率
+**实时概率**
+
+| 球队 | 概率 |
+|------|------|
+| 巴西 | 25% |
+| 德国 | 20% |
+| 法国 | 15% |
+| 阿根廷 | 10% |
+| 英格兰 | 10% |
+| 西班牙 | 8% |
+| 意大利 | 7% |
+| 葡萄牙 | 5% |
+
+基于Opta数据的实时夺冠概率
+</tableCard>
+
+<tableCard>
+### 538夺冠概率
+**实时概率**
+
+| 球队 | 概率 |
+|------|------|
+| 巴西 | 24% |
+| 德国 | 21% |
+| 法国 | 16% |
+| 阿根廷 | 9% |
+| 英格兰 | 10% |
+| 西班牙 | 7% |
+| 意大利 | 6% |
+| 葡萄牙 | 7% |
+
+基于538数据的实时夺冠概率
+</tableCard>
+
+<card:minimalistChartCard>
+## 02
+### 进入关键阶段的概率分布
+分析最新概率
+</card:minimalistChartCard>
+
+<card:minimalistChartCard>
+[chart:grouped_line|各队进入四强/决赛/夺冠模拟占比]
+| 国家队 | 四强 (%) | 决赛 (%) | 夺冠 (%) |
+|--------|---------|----------|-----------|
+| 巴西   | 48.2    | 31.5     | 22.6      |
+| 法国   | 45.1    | 30.8     | 20.1      |
+| 阿根廷 | 39.4    | 25.6     | 16.7      |
+| 英格兰 | 36.7    | 23.4     | 14.2      |
+| 西班牙 | 28.9    | 16.1     | 9.7       |
+| 德国   | 24.3    | 13.2     | 6.3       |
+</card:minimalistChartCard>
+
+<card:minimalistChartCard>
+[chart:pie|点球大战胜率预测（前五）]
+| 国家队 | 点球胜率 |
+|--------|----------|
+| 意大利 | 68%      |
+| 德国   | 65%      |
+| 阿根廷 | 63%      |
+| 葡萄牙 | 61%      |
+| 荷兰   | 59%      |
+</card:minimalistChartCard>
+
+<card:minimalistChartCard>
+## 03
+### 蒙特卡洛模拟可视化
+展示蒙特卡洛模拟结果
+</card:minimalistChartCard>
+
+<contentDisplayCard>
+![晋级路径树图](https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400)
+
+### 晋级路径树图
+**展示某队最可能的晋级路径及概率**
+
+标签：巴西  
+晋级概率：80%
+
+基于蒙特卡洛模拟，巴西队最可能的晋级路径是小组赛第一出线，随后依次战胜德国、法国和阿根廷，最终夺冠。
+
+✅ 查看详情
+</contentDisplayCard>
+
+<contentDisplayCard>
+![概率分布图](https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400)
+
+### 概率分布图
+**条形图显示各队进入四强、决赛、夺冠的模拟次数百分比**
+
+标签：多队  
+四强概率：巴西 70%，德国 60%，法国 50%
+
+基于蒙特卡洛模拟，巴西队进入四强的概率最高，其次是德国和法国。最终夺冠的概率分布也在此图中展示。
+
+✅ 查看详情
+</contentDisplayCard>
+
+<card:minimalistChartCard>
+## 04
+### 情景模拟器
+自定义条件下的概率变化
+</card:minimalistChartCard>
+
+<contentDisplayCard>
+![情景模拟器](https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400)
+
+### 情景模拟器
+**自定义条件下的概率变化**
+
+标签：假设A队核心球员伤愈  
+A队夺冠概率：从20%提升至25%
+
+通过情景模拟器，你可以自定义条件（如“假设A队核心球员伤愈”），系统将动态重新计算并展示概率变化。
+
+✅ 查看详情
+</contentDisplayCard>
+
+<contentDisplayCard>
+![情景模拟器](https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400)
+
+### 情景模拟器
+**自定义条件下的概率变化**
+
+标签：假设B队主力受伤  
+B队夺冠概率：从15%降至10%
+
+通过情景模拟器，你可以自定义条件（如“假设B队主力受伤”），系统将动态重新计算并展示概率变化。
+
+✅ 查看详情
+</contentDisplayCard>
+
+<card:minimalistChartCard>
+## 05
+### 温馨提示
+分析最新夺冠预测与概率
+</card:minimalistChartCard>
+
+<actionCard>
+### 夺冠预测与概率
+
+本页面展示了主流数据机构的实时夺冠概率、蒙特卡洛模拟结果以及情景模拟器，帮助你全面了解各队的夺冠可能性。
+
+</actionCard>
+<actionCard>
+### 订阅我们的足球资讯
+
+获取最新的足球资讯、比赛分析和独家优惠信息。
+
+[提醒我上线](https://example.com/subscribe)  
+[查看往期推荐](https://example.com/unsubscribe)
+</actionCard>

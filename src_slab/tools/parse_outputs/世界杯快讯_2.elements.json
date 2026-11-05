@@ -1,0 +1,687 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\世界杯快讯_2.md",
+  "element_count": 63,
+  "type_counts": {
+    "image": 1,
+    "focus_paragraph": 1,
+    "paragraph": 43,
+    "hr": 2,
+    "h2": 2,
+    "h3": 2,
+    "table": 8,
+    "chart": 4
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8i94lhposo20251210140653617.gif"
+    },
+    {
+      "id": "focus_paragraph_1",
+      "type": "focus_paragraph",
+      "text": "**世界杯总览**",
+      "content": "**世界杯总览**"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "🏆 2026年世界杯宏观总览",
+      "content": "🏆 2026年世界杯宏观总览"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "全面展示本届世界杯的淘汰赛树状图、关键数据KPI卡片以及各种趋势图，助你一目了然掌握赛事动态。",
+      "content": "全面展示本届世界杯的淘汰赛树状图、关键数据KPI卡片以及各种趋势图，助你一目了然掌握赛事动态。"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "参赛球队",
+      "content": "参赛球队"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "32 队",
+      "content": "32 队"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "+5新增",
+      "content": "+5新增"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "比赛场次",
+      "content": "比赛场次"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "48 场",
+      "content": "48 场"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "+8 新增",
+      "content": "+8 新增"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "总进球数",
+      "content": "总进球数"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "117 球",
+      "content": "117 球"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "平均 2/场",
+      "content": "平均 2/场"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "红牌总数",
+      "content": "红牌总数"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "18 红",
+      "content": "18 红"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "较上届 -3%",
+      "content": "较上届 -3%"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "VAR 使用",
+      "content": "VAR 使用"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "63 次",
+      "content": "63 次"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "影响 18 个判罚",
+      "content": "影响 18 个判罚"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "✨ 淘汰赛树状图",
+      "content": "✨ 淘汰赛树状图"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "交互式世界杯完整淘汰赛树状图，可点击任何一场比赛查看详情。",
+      "content": "交互式世界杯完整淘汰赛树状图，可点击任何一场比赛查看详情。"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "⚽️ 参赛球队数",
+      "content": "⚽️ 参赛球队数"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "总数",
+      "content": "总数"
+    },
+    {
+      "id": "table_1",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "参赛球队数",
+          "48"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 参赛球队数 | 48 |"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯共有48支球队参赛。",
+      "content": "📌 **简介**：本届世界杯共有48支球队参赛。"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "📊 比赛总场次",
+      "content": "📊 比赛总场次"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "总数",
+      "content": "总数"
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "比赛总场次",
+          "80"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 比赛总场次 | 80 |"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯共进行80场比赛。",
+      "content": "📌 **简介**：本届世界杯共进行80场比赛。"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "⚽️ 总进球数",
+      "content": "⚽️ 总进球数"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "总数",
+      "content": "总数"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "总进球数",
+          "250"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 总进球数 | 250 |"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯共打进250个进球。",
+      "content": "📌 **简介**：本届世界杯共打进250个进球。"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "📊 平均进球",
+      "content": "📊 平均进球"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "平均每场",
+      "content": "平均每场"
+    },
+    {
+      "id": "table_4",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "平均每场进球",
+          "3.13"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 平均每场进球 | 3.13 |"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "📌 **简介**：平均每场比赛打进3.13个进球。",
+      "content": "📌 **简介**：平均每场比赛打进3.13个进球。"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "🟨 红黄牌总数",
+      "content": "🟨 红黄牌总数"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "总数",
+      "content": "总数"
+    },
+    {
+      "id": "table_5",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "黄牌总数",
+          "300"
+        ],
+        [
+          "红牌总数",
+          "20"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 黄牌总数 | 300 |\n| 红牌总数 | 20 |"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯共产生300张黄牌和20张红牌。",
+      "content": "📌 **简介**：本届世界杯共产生300张黄牌和20张红牌。"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "🎥 VAR介入次数",
+      "content": "🎥 VAR介入次数"
+    },
+    {
+      "id": "paragraph_35",
+      "type": "paragraph",
+      "text": "总数",
+      "content": "总数"
+    },
+    {
+      "id": "table_6",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "VAR介入次数",
+          "150"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| VAR介入次数 | 150 |"
+    },
+    {
+      "id": "paragraph_36",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯VAR共介入150次。",
+      "content": "📌 **简介**：本届世界杯VAR共介入150次。"
+    },
+    {
+      "id": "paragraph_37",
+      "type": "paragraph",
+      "text": "👴 最年长球队平均年龄",
+      "content": "👴 最年长球队平均年龄"
+    },
+    {
+      "id": "paragraph_38",
+      "type": "paragraph",
+      "text": "平均年龄",
+      "content": "平均年龄"
+    },
+    {
+      "id": "table_7",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "最年长球队平均年龄",
+          "28.5岁"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 最年长球队平均年龄 | 28.5岁 |"
+    },
+    {
+      "id": "paragraph_39",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯最年长球队的平均年龄为28.5岁。",
+      "content": "📌 **简介**：本届世界杯最年长球队的平均年龄为28.5岁。"
+    },
+    {
+      "id": "paragraph_40",
+      "type": "paragraph",
+      "text": "🧒 最年轻球队平均年龄",
+      "content": "🧒 最年轻球队平均年龄"
+    },
+    {
+      "id": "paragraph_41",
+      "type": "paragraph",
+      "text": "平均年龄",
+      "content": "平均年龄"
+    },
+    {
+      "id": "table_8",
+      "type": "table",
+      "headers": [
+        "项目",
+        "数值"
+      ],
+      "rows": [
+        [
+          "最年轻球队平均年龄",
+          "24.5岁"
+        ]
+      ],
+      "content": "| 项目 | 数值 |\n|------|------|\n| 最年轻球队平均年龄 | 24.5岁 |"
+    },
+    {
+      "id": "paragraph_42",
+      "type": "paragraph",
+      "text": "📌 **简介**：本届世界杯最年轻球队的平均年龄为24.5岁。",
+      "content": "📌 **简介**：本届世界杯最年轻球队的平均年龄为24.5岁。"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "✨ 趋势图",
+      "content": "✨ 趋势图"
+    },
+    {
+      "id": "paragraph_43",
+      "type": "paragraph",
+      "text": "更精准的去分析每个比赛。",
+      "content": "更精准的去分析每个比赛。"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "展示冠军更迭",
+      "headers": [
+        "年份",
+        "冠军国家"
+      ],
+      "rows": [
+        [
+          "1930",
+          "乌拉圭"
+        ],
+        [
+          "1934",
+          "意大利"
+        ],
+        [
+          "1938",
+          "意大利"
+        ],
+        [
+          "1950",
+          "乌拉圭"
+        ],
+        [
+          "1954",
+          "西德"
+        ],
+        [
+          "1958",
+          "巴西"
+        ],
+        [
+          "1962",
+          "巴西"
+        ],
+        [
+          "1966",
+          "英格兰"
+        ],
+        [
+          "1970",
+          "巴西"
+        ],
+        [
+          "1974",
+          "西德"
+        ],
+        [
+          "1978",
+          "阿根廷"
+        ],
+        [
+          "1982",
+          "意大利"
+        ],
+        [
+          "1986",
+          "阿根廷"
+        ],
+        [
+          "1990",
+          "西德"
+        ],
+        [
+          "1994",
+          "巴西"
+        ],
+        [
+          "1998",
+          "法国"
+        ],
+        [
+          "2002",
+          "巴西"
+        ],
+        [
+          "2006",
+          "意大利"
+        ],
+        [
+          "2010",
+          "西班牙"
+        ],
+        [
+          "2014",
+          "德国"
+        ],
+        [
+          "2018",
+          "法国"
+        ],
+        [
+          "2022",
+          "阿根廷"
+        ]
+      ],
+      "content": "| 年份 | 冠军国家 |\n|------|----------|\n| 1930 | 乌拉圭 |\n| 1934 | 意大利 |\n| 1938 | 意大利 |\n| 1950 | 乌拉圭 |\n| 1954 | 西德 |\n| 1958 | 巴西 |\n| 1962 | 巴西 |\n| 1966 | 英格兰 |\n| 1970 | 巴西 |\n| 1974 | 西德 |\n| 1978 | 阿根廷 |\n| 1982 | 意大利 |\n| 1986 | 阿根廷 |\n| 1990 | 西德 |\n| 1994 | 巴西 |\n| 1998 | 法国 |\n| 2002 | 巴西 |\n| 2006 | 意大利 |\n| 2010 | 西班牙 |\n| 2014 | 德国 |\n| 2018 | 法国 |\n| 2022 | 阿根廷 |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "展示哪个时间段进球最多",
+      "headers": [
+        "时间段",
+        "进球数"
+      ],
+      "rows": [
+        [
+          "0-15分钟",
+          "30"
+        ],
+        [
+          "15-30分钟",
+          "40"
+        ],
+        [
+          "30-45分钟",
+          "50"
+        ],
+        [
+          "45-60分钟",
+          "60"
+        ],
+        [
+          "60-75分钟",
+          "55"
+        ],
+        [
+          "75-90分钟",
+          "45"
+        ],
+        [
+          "90+分钟",
+          "20"
+        ]
+      ],
+      "content": "| 时间段 | 进球数 |\n|--------|--------|\n| 0-15分钟 | 30 |\n| 15-30分钟 | 40 |\n| 30-45分钟 | 50 |\n| 45-60分钟 | 60 |\n| 60-75分钟 | 55 |\n| 75-90分钟 | 45 |\n| 90+分钟 | 20 |"
+    },
+    {
+      "id": "chart_3",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "全球关注度地图",
+      "headers": [
+        "国家/地区",
+        "搜索热度/收视率"
+      ],
+      "rows": [
+        [
+          "中国",
+          "80%"
+        ],
+        [
+          "美国",
+          "75%"
+        ],
+        [
+          "巴西",
+          "90%"
+        ],
+        [
+          "德国",
+          "85%"
+        ],
+        [
+          "英国",
+          "70%"
+        ],
+        [
+          "法国",
+          "80%"
+        ],
+        [
+          "日本",
+          "65%"
+        ],
+        [
+          "韩国",
+          "75%"
+        ],
+        [
+          "西班牙",
+          "85%"
+        ],
+        [
+          "意大利",
+          "70%"
+        ],
+        [
+          "阿根廷",
+          "90%"
+        ],
+        [
+          "墨西哥",
+          "80%"
+        ]
+      ],
+      "content": "| 国家/地区 | 搜索热度/收视率 |\n|----------|-----------------|\n| 中国 | 80% |\n| 美国 | 75% |\n| 巴西 | 90% |\n| 德国 | 85% |\n| 英国 | 70% |\n| 法国 | 80% |\n| 日本 | 65% |\n| 韩国 | 75% |\n| 西班牙 | 85% |\n| 意大利 | 70% |\n| 阿根廷 | 90% |\n| 墨西哥 | 80% |"
+    },
+    {
+      "id": "chart_4",
+      "type": "chart",
+      "chart_type": "radar",
+      "title": "展示哪个时间段进球最多",
+      "headers": [
+        "时间段",
+        "进球数"
+      ],
+      "rows": [
+        [
+          "0-15分钟",
+          "30"
+        ],
+        [
+          "15-30分钟",
+          "40"
+        ],
+        [
+          "30-45分钟",
+          "50"
+        ],
+        [
+          "45-60分钟",
+          "60"
+        ],
+        [
+          "60-75分钟",
+          "55"
+        ],
+        [
+          "75-90分钟",
+          "45"
+        ],
+        [
+          "90+分钟",
+          "20"
+        ]
+      ],
+      "content": "| 时间段 | 进球数 |\n|--------|--------|\n| 0-15分钟 | 30 |\n| 15-30分钟 | 40 |\n| 30-45分钟 | 50 |\n| 45-60分钟 | 60 |\n| 60-75分钟 | 55 |\n| 75-90分钟 | 45 |\n| 90+分钟 | 20 |"
+    }
+  ]
+}

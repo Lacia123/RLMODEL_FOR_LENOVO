@@ -1,0 +1,440 @@
+{
+  "file": "02_contents_source_legend.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\02_contents_source_legend.md",
+  "block_count": 2,
+  "step_count": 19,
+  "total_reward": -40.0,
+  "avg_reward": -2.1052631578947367,
+  "illegal_repeat_rate": 0.5789473684210527,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "showcaseCard",
+      "step_count": 5,
+      "total_reward": 15.0,
+      "avg_reward": 3.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "CONTENTS",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 0.6539707779884338,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "film",
+          "element_text": "label:Definition of Functions, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&title=Definition%20of%20Functions",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "Definition of Functions",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&title=Definition%20of%20Functions",
+          "action": 13,
+          "pred_label": "doubleImageItem-image",
+          "confidence": 0.7195442318916321,
+          "reward": -2.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "li",
+          "element_text": "Fundamental Properties",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 0.9965446591377258,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "li",
+          "element_text": "Practical Applications",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 1.0,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "li",
+          "element_text": "Visual Data Analysis",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 8,
+          "pred_label": "imageTextItem-title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 9.2,
+      "md_cut_reason": "showcase_files_or_gallery"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 14,
+      "total_reward": -55.0,
+      "avg_reward": -3.9285714285714284,
+      "illegal_repeat_steps": 11,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "SOURCE LEGEND",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.999976396560669,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "icon",
+          "element_text": "🔵",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9983355402946472,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "Lecture Audio",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "Live classroom recording",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "icon",
+          "element_text": "🟣",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "Blackboard Photo",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "paragraph",
+          "element_text": "Board capture from lecture",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "icon",
+          "element_text": "🟠",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "Handwritten Note",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 9,
+          "element_type": "paragraph",
+          "element_text": "Tablet ink export",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 10,
+          "element_type": "icon",
+          "element_text": "🟢",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 11,
+          "element_type": "paragraph",
+          "element_text": "Slide Card",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 12,
+          "element_type": "paragraph",
+          "element_text": "Deck knowledge snippet",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999998807907104,
+          "reward": -5.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 13,
+          "element_type": "paragraph",
+          "element_text": "4 source types",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999991655349731,
+          "reward": -3.5,
+          "is_illegal_repeat": true,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.3,
+      "md_cut_reason": "header_info_block"
+    }
+  ],
+  "labeled_md": "<showcaseCard>\n  <title>CONTENTS</title>\n  <doubleImageItem>\n    <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&amp;title=Definition%20of%20Functions\">Definition of Functions</title>\n  </doubleImageItem>\n  <imageTextItem>\n    <title>Fundamental Properties</title>\n  </imageTextItem>\n  <imageTextItem>\n    <title>Practical Applications</title>\n  </imageTextItem>\n  <imageTextItem>\n    <title>Visual Data Analysis</title>\n  </imageTextItem>\n</showcaseCard>\n\n<textCard>\n  <text_subtitle>SOURCE LEGEND</text_subtitle>\n  <text_title>🔵</text_title>\n  <text_text>Lecture Audio</text_text>\n  <text_subtitle>Live classroom recording</text_subtitle>\n  <text_subtitle>🟣</text_subtitle>\n  <text_subtitle>Blackboard Photo</text_subtitle>\n  <text_subtitle>Board capture from lecture</text_subtitle>\n  <text_subtitle>🟠</text_subtitle>\n  <text_subtitle>Handwritten Note</text_subtitle>\n  <text_subtitle>Tablet ink export</text_subtitle>\n  <text_subtitle>🟢</text_subtitle>\n  <text_subtitle>Slide Card</text_subtitle>\n  <text_subtitle>Deck knowledge snippet</text_subtitle>\n  <text_subtitle>4 source types</text_subtitle>\n</textCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <showcaseCard>\n      <title>CONTENTS</title>\n      <doubleImageItem>\n        <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2Fdefinition_of_functions.md&amp;title=Definition%20of%20Functions\">Definition of Functions</title>\n      </doubleImageItem>\n      <imageTextItem>\n        <title>Fundamental Properties</title>\n      </imageTextItem>\n      <imageTextItem>\n        <title>Practical Applications</title>\n      </imageTextItem>\n      <imageTextItem>\n        <title>Visual Data Analysis</title>\n      </imageTextItem>\n    </showcaseCard>\n\n    <textCard>\n      <text_subtitle>SOURCE LEGEND</text_subtitle>\n      <text_title>🔵</text_title>\n      <text_text>Lecture Audio</text_text>\n      <text_subtitle>Live classroom recording</text_subtitle>\n      <text_subtitle>🟣</text_subtitle>\n      <text_subtitle>Blackboard Photo</text_subtitle>\n      <text_subtitle>Board capture from lecture</text_subtitle>\n      <text_subtitle>🟠</text_subtitle>\n      <text_subtitle>Handwritten Note</text_subtitle>\n      <text_subtitle>Tablet ink export</text_subtitle>\n      <text_subtitle>🟢</text_subtitle>\n      <text_subtitle>Slide Card</text_subtitle>\n      <text_subtitle>Deck knowledge snippet</text_subtitle>\n      <text_subtitle>4 source types</text_subtitle>\n    </textCard>\n\n  </layout:column>\n</layout:root>\n"
+}

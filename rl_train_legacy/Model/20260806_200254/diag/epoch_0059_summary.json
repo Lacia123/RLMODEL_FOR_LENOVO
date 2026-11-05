@@ -1,0 +1,255 @@
+{
+  "epoch": 59,
+  "metrics": {
+    "avg_reward": 3.8788732394366203,
+    "steps": 142,
+    "avg_entropy": 0.023496618325148797,
+    "avg_logp": -0.019461149900731906,
+    "illegal_ratio": 0.028169014084507043,
+    "illegal_steps": 4,
+    "mask_blocked_ratio": 0.5351257588898526,
+    "mask_all_blocked_steps": 4,
+    "avg_changed_dims": 10.711267605633802,
+    "files": 5,
+    "blocks": 26
+  },
+  "aggregate": {
+    "illegal_by_card_etype_label_reason": {
+      "summaryCard|paragraph|commit|type_mismatch": 3,
+      "targetStatCard|paragraph|button|type_mismatch": 1
+    },
+    "mask_all_by_card_etype": {
+      "summaryCard|paragraph": 3,
+      "targetStatCard|paragraph": 1
+    },
+    "illegal_by_file_card_etype_label": {
+      "03_functions_applications_notes.md|summaryCard|paragraph|commit": 1,
+      "04_advanced_calculus_hero.md|summaryCard|paragraph|commit": 1,
+      "04_advanced_calculus_hero.md|targetStatCard|paragraph|button": 1,
+      "05_showcase_media_blocks.md|summaryCard|paragraph|commit": 1
+    },
+    "mask_all_by_file_card_etype": {
+      "03_functions_applications_notes.md|summaryCard|paragraph": 1,
+      "04_advanced_calculus_hero.md|summaryCard|paragraph": 1,
+      "04_advanced_calculus_hero.md|targetStatCard|paragraph": 1,
+      "05_showcase_media_blocks.md|summaryCard|paragraph": 1
+    },
+    "illegal_event_count": 4,
+    "mask_all_event_count": 4
+  },
+  "diag_events_truncated": 0,
+  "illegal_samples": [
+    {
+      "kind": "illegal",
+      "file": "03_functions_applications_notes.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+      "label": "commit",
+      "label_idx": 2,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -1.7999999999999998
+    },
+    {
+      "kind": "illegal",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "summaryCard",
+      "bi": 0,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "<button>⬇ Export Full Wiki (PDF)</button>",
+      "label": "commit",
+      "label_idx": 2,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -1.7999999999999998
+    },
+    {
+      "kind": "illegal",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "targetStatCard",
+      "bi": 4,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "<button>查看报告</button>",
+      "label": "button",
+      "label_idx": 4,
+      "new_item": null,
+      "expected": [
+        "caption",
+        "title"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": 0.20000000000000018
+    },
+    {
+      "kind": "illegal",
+      "file": "05_showcase_media_blocks.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+      "label": "commit",
+      "label_idx": 2,
+      "new_item": null,
+      "expected": [
+        "text"
+      ],
+      "mismatch_etype": "paragraph",
+      "ir": 0,
+      "tm": 1,
+      "mutex": 0,
+      "reason": "type_mismatch",
+      "reward": -1.7999999999999998
+    }
+  ],
+  "mask_all_blocked_samples": [
+    {
+      "kind": "mask_all_blocked",
+      "file": "03_functions_applications_notes.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "Fig 1. Professor's derivation of the Domain and Range constraints.",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "backgroundImage": 1
+      },
+      "chosen": "commit",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "summaryCard",
+      "bi": 0,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "<button>⬇ Export Full Wiki (PDF)</button>",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "backgroundImage": 1
+      },
+      "chosen": "commit",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "04_advanced_calculus_hero.md",
+      "card": "targetStatCard",
+      "bi": 4,
+      "si": 4,
+      "ei": 4,
+      "et": "paragraph",
+      "ec": "<button>查看报告</button>",
+      "blocked": 5,
+      "total": 5,
+      "open_labels": [],
+      "blocked_labels": [
+        "subtitle",
+        "title",
+        "text",
+        "caption",
+        "button"
+      ],
+      "used": {
+        "subtitle": 1,
+        "title": 1,
+        "text": 1,
+        "caption": 1
+      },
+      "chosen": "button",
+      "new_item": null
+    },
+    {
+      "kind": "mask_all_blocked",
+      "file": "05_showcase_media_blocks.md",
+      "card": "summaryCard",
+      "bi": 2,
+      "si": 3,
+      "ei": 3,
+      "et": "paragraph",
+      "ec": "$$A ∪ B · A ∩ B · ¬(A ∪ B) = ¬A ∩ ¬B$$",
+      "blocked": 9,
+      "total": 9,
+      "open_labels": [],
+      "blocked_labels": [
+        "title",
+        "text",
+        "commit",
+        "commitWide",
+        "icon",
+        "preview",
+        "topImage",
+        "backgroundImage",
+        "command"
+      ],
+      "used": {
+        "title": 1,
+        "text": 1,
+        "backgroundImage": 1
+      },
+      "chosen": "commit",
+      "new_item": null
+    }
+  ]
+}

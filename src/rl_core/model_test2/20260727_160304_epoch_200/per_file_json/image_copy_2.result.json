@@ -1,0 +1,502 @@
+{
+  "file": "image_copy_2.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\expect\\image_copy_2.md",
+  "block_count": 4,
+  "step_count": 17,
+  "total_reward": 62.5,
+  "avg_reward": 3.676470588235294,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "textCard",
+      "step_count": 3,
+      "total_reward": 13.0,
+      "avg_reward": 4.333333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "定义域",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "你可以把它理解成函数的“准入名单”。不在名单里的输入值，函数就无法正常运算。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "高亮重点 · 重新生成 · 删除内容",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 9.3,
+      "md_cut_reason": "header_info_block"
+    },
+    {
+      "card_type": "textCard",
+      "step_count": 3,
+      "total_reward": 13.0,
+      "avg_reward": 4.333333333333333,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "核心定义",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "定义域是让函数有意义的全部输入值集合。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "通常也就是自变量 x 可以取到的所有范围。它也常被称为“自变量的取值范围”。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.3,
+      "md_cut_reason": "header_info_block"
+    },
+    {
+      "card_type": "contentDisplayCard",
+      "step_count": 7,
+      "total_reward": 17.0,
+      "avg_reward": 2.4285714285714284,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "定义域示意：f(x) = √x",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "rating",
+          "confidence": 0.998916745185852,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:平方根函数定义域图像, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/learn/domain-sqrt",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "平方根函数定义域图像",
+          "element_label": "",
+          "element_href": "https://example.com/learn/domain-sqrt",
+          "action": 0,
+          "pred_label": "image",
+          "confidence": 1.0,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "url",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 2.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "平方根函数定义域图像",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9998601675033569,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**允许输入的范围：**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.999998927116394,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "paragraph",
+          "element_text": "[0, +∞)",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 6,
+          "pred_label": "price",
+          "confidence": 0.9999803304672241,
+          "reward": 1.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "x ≥ 0",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.592424213886261,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "paragraph",
+          "element_text": "定义域",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.7487693428993225,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "image_with_entity_metadata"
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 19.5,
+      "avg_reward": 4.875,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "输入与输出的边界",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "每个函数都有自己的边界条件。定义域的作用，就是确保运算结果保持有效，避免出现除以零或根号内为负数等无意义情况。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:定义域概念示意图, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/learn/domain-concept",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "定义域概念示意图",
+          "element_label": "",
+          "element_href": "https://example.com/learn/domain-concept",
+          "action": 6,
+          "pred_label": "topImage",
+          "confidence": 0.9999855756759644,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "button",
+          "element_text": "label:继续学习, href:https://example.com/learn/domain-concept",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "继续学习",
+          "element_href": "https://example.com/learn/domain-concept",
+          "action": 2,
+          "pred_label": "commit",
+          "confidence": 0.9999991655349731,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 3.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 3,
+      "md_cut_score": 7.8,
+      "md_cut_reason": "compact_visual_summary"
+    }
+  ],
+  "labeled_md": "<layout:row>\n<textCard>\n  <text_title>定义域</text_title>\n  <text_text>你可以把它理解成函数的“准入名单”。不在名单里的输入值，函数就无法正常运算。</text_text>\n  <text_subtitle>高亮重点 · 重新生成 · 删除内容</text_subtitle>\n</textCard>\n\n<textCard>\n  <text_title>核心定义</text_title>\n  <text_text>定义域是让函数有意义的全部输入值集合。</text_text>\n  <text_subtitle>通常也就是自变量 x 可以取到的所有范围。它也常被称为“自变量的取值范围”。</text_subtitle>\n</textCard>\n</layout:row>\n\n\n<contentDisplayCard>\n  <rating>定义域示意：f(x) = √x</rating>\n  <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/domain-sqrt\"></image>\n  <tags>平方根函数定义域图像</tags>\n  <tags>**允许输入的范围：**</tags>\n  <price>[0, +∞)</price>\n  <title>x ≥ 0</title>\n  <tags>定义域</tags>\n</contentDisplayCard>\n\n<summaryCard>\n  <title>输入与输出的边界</title>\n  <text>每个函数都有自己的边界条件。定义域的作用，就是确保运算结果保持有效，避免出现除以零或根号内为负数等无意义情况。</text>\n  <topImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/domain-concept\"></topImage>\n  <commit href=\"https://example.com/learn/domain-concept\">继续学习</commit>\n</summaryCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <layout:row>\n    <textCard>\n      <text_title>定义域</text_title>\n      <text_text>你可以把它理解成函数的“准入名单”。不在名单里的输入值，函数就无法正常运算。</text_text>\n      <text_subtitle>高亮重点 · 重新生成 · 删除内容</text_subtitle>\n    </textCard>\n\n    <textCard>\n      <text_title>核心定义</text_title>\n      <text_text>定义域是让函数有意义的全部输入值集合。</text_text>\n      <text_subtitle>通常也就是自变量 x 可以取到的所有范围。它也常被称为“自变量的取值范围”。</text_subtitle>\n    </textCard>\n    </layout:row>\n\n    <contentDisplayCard>\n      <rating>定义域示意：f(x) = √x</rating>\n      <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/domain-sqrt\"></image>\n      <tags>平方根函数定义域图像</tags>\n      <tags>**允许输入的范围：**</tags>\n      <price>[0, +∞)</price>\n      <title>x ≥ 0</title>\n      <tags>定义域</tags>\n    </contentDisplayCard>\n\n    <summaryCard>\n      <title>输入与输出的边界</title>\n      <text>每个函数都有自己的边界条件。定义域的作用，就是确保运算结果保持有效，避免出现除以零或根号内为负数等无意义情况。</text>\n      <topImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/learn/domain-concept\"></topImage>\n      <commit href=\"https://example.com/learn/domain-concept\">继续学习</commit>\n    </summaryCard>\n\n  </layout:column>\n</layout:root>\n"
+}

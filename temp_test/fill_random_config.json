@@ -1,0 +1,12 @@
+{
+  "files": [
+    "rl_orchestrator/mock/source"
+  ],
+  "legal_only": false,
+  "out": "fill_random_result.txt",
+  "html_check": true,
+  "html_url": null,
+  "save_html": true,
+  "save_html_dir": "html_dumps",
+  "preview_lines": 80
+}

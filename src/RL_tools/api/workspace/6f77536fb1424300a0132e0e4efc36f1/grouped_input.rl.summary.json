@@ -1,0 +1,25 @@
+{
+  "model_path": "C:\\songql\\songql2\\MY_test_lab\\topic_clustering\\rl\\env_online_data\\rl\\rl_core(env2)\\models\\20260409_185812\\model2_epoch_16500.pth",
+  "model_tag": "20260409_185812_epoch_16500",
+  "device": "cuda:0",
+  "deterministic": true,
+  "block_count": 9,
+  "step_count": 40,
+  "total_reward": 152.5,
+  "avg_reward": 3.8125,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 7,
+  "image_label_fallback_enabled": true,
+  "image_label_fallback_corrections": 0,
+  "supported_card_types": [
+    "actionCard",
+    "contentDisplayCard",
+    "eventCard",
+    "feedListCard",
+    "heroCard",
+    "metricCard",
+    "statusCard",
+    "tableCard"
+  ]
+}

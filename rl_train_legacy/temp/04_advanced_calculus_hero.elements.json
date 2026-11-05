@@ -1,0 +1,236 @@
+{
+  "file": "04_advanced_calculus_hero.md",
+  "source_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\rl_train\\data\\exam_prep\\04_advanced_calculus_hero.md",
+  "blocks_count": 7,
+  "blocks": [
+    {
+      "block_index": 0,
+      "card_type": "summaryCard",
+      "elements": [
+        {
+          "id": "h1_1",
+          "type": "h1",
+          "text": "Advanced Calculus",
+          "content": "Advanced Calculus"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "QUICK REFERENCE CARD",
+          "content": "QUICK REFERENCE CARD"
+        },
+        {
+          "id": "image_1",
+          "type": "image",
+          "alt": "Holographic calculus structure",
+          "src": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900",
+          "content": "alt:Holographic calculus structure, src:https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=900"
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "<button>⬇ Export Full Wiki (PDF)</button>",
+          "content": "<button>⬇ Export Full Wiki (PDF)</button>"
+        }
+      ]
+    },
+    {
+      "block_index": 1,
+      "card_type": "textCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "Subject",
+          "content": "Subject"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Mathematical Analysis",
+          "content": "Mathematical Analysis"
+        }
+      ]
+    },
+    {
+      "block_index": 2,
+      "card_type": "textCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "Core Unit",
+          "content": "Core Unit"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Functions & Limits",
+          "content": "Functions & Limits"
+        }
+      ]
+    },
+    {
+      "block_index": 3,
+      "card_type": "targetStatCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "MASTER",
+          "content": "MASTER"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Calculus in 14 Days.",
+          "content": "Calculus in 14 Days."
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "240",
+          "content": "240"
+        },
+        {
+          "id": "paragraph_3",
+          "type": "paragraph",
+          "text": "PROBLEMS",
+          "content": "PROBLEMS"
+        }
+      ]
+    },
+    {
+      "block_index": 4,
+      "card_type": "targetStatCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "WEEKLY",
+          "content": "WEEKLY"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Ship 5 review sets.",
+          "content": "Ship 5 review sets."
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "128",
+          "content": "128"
+        },
+        {
+          "id": "paragraph_3",
+          "type": "paragraph",
+          "text": "USERS",
+          "content": "USERS"
+        },
+        {
+          "id": "paragraph_4",
+          "type": "paragraph",
+          "text": "<button>查看报告</button>",
+          "content": "<button>查看报告</button>"
+        }
+      ]
+    },
+    {
+      "block_index": 5,
+      "card_type": "targetStatCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "DAILY",
+          "content": "DAILY"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "Tasks completed.",
+          "content": "Tasks completed."
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "89",
+          "content": "89"
+        },
+        {
+          "id": "paragraph_3",
+          "type": "paragraph",
+          "text": "ITEMS",
+          "content": "ITEMS"
+        }
+      ]
+    },
+    {
+      "block_index": 6,
+      "card_type": "mistakesCard",
+      "elements": [
+        {
+          "id": "h2_1",
+          "type": "h2",
+          "text": "Weak Spots",
+          "content": "Weak Spots"
+        },
+        {
+          "id": "h3_1",
+          "type": "h3",
+          "text": "Multivariable Calculus",
+          "content": "Multivariable Calculus"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "paragraph",
+          "text": "38% Mastery",
+          "content": "38% Mastery"
+        },
+        {
+          "id": "paragraph_2",
+          "type": "paragraph",
+          "text": "12 Mistakes",
+          "content": "12 Mistakes"
+        },
+        {
+          "id": "h3_2",
+          "type": "h3",
+          "text": "Linear Algebra (Matrix)",
+          "content": "Linear Algebra (Matrix)"
+        },
+        {
+          "id": "paragraph_3",
+          "type": "paragraph",
+          "text": "warning · 52% Mastery",
+          "content": "warning · 52% Mastery"
+        },
+        {
+          "id": "paragraph_4",
+          "type": "paragraph",
+          "text": "8 Mistakes",
+          "content": "8 Mistakes"
+        },
+        {
+          "id": "h3_3",
+          "type": "h3",
+          "text": "Vector Spaces",
+          "content": "Vector Spaces"
+        },
+        {
+          "id": "paragraph_5",
+          "type": "paragraph",
+          "text": "61% Mastery",
+          "content": "61% Mastery"
+        },
+        {
+          "id": "paragraph_6",
+          "type": "paragraph",
+          "text": "5 Mistakes",
+          "content": "5 Mistakes"
+        }
+      ]
+    }
+  ]
+}

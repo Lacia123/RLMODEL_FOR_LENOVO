@@ -1,0 +1,5718 @@
+[
+  {
+    "card_type": "actionCard",
+    "num_elements": 2,
+    "total_reward": 10.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "新闻概述范围",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "核心范围：2025年11月下旬至12月26日AI领域最新新闻，涵盖技术竞争、基础设施、应用落地、政策监管、争议挑战及未来趋势六大维度",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/sj516o7qh4664k8y3ld13ak3...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "Google 发布 Gemini 3 Flash",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 核心优势：响应速度、成本、性能突破；✨ 关键表现：代码能力与博士级推理的越级实力；✨ 定位：AI智能体大规模应用的技术基座。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Gemini3",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Google",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://blog.google/products/gemini/gemini-3-flash/, href:https://blog.goo...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/ar0m5bjdsfsb3chlwj286yi2...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "OpenAI 紧急推出 GPT-5.2",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 推出背景：应对Google Gemini 3的“code red”紧急响应； ✨ 产品形态：Instant、Thinking、Pro三种变体； ✨ 核心成绩...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "OPENAI",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "CHATGPT",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "GPT-5.2",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://openai.com/index/introducing-gpt-5-2/, href:https://openai.com/ind...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 31.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/wu3qejryv24z7d9xmj80nq56...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "Claude Opus 4.5创纪录",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 关键突破：工程测试超越人类应聘者；✨ 性能数据：SWE-bench Verified得分80.9%，行业新高；✨ 优势：3倍成本优势+提升安全性。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "招聘",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "SWE-bench Verified",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "安全",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://aiproducthub.cn/sites/claude-opus-4-5.html, href:https://aiproduct...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/gua378t87znglrpwc51gclum...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "模型竞赛对行业的影响",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 加速技术迭代：倒逼各企业提升模型核心能力；✨ 降低应用门槛：轻量级高性价比模型推动AI普及；✨ 聚焦实用导向：竞赛重心向AI智能体等落地场景倾斜。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "竞赛",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI导向",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "轻量级",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://www.stcn.com/article/detail/3557353.html, href:https://www.stcn.co...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/t9hcjliubw5oqsqtceuvarlq...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "Nvidia收购Groq核心团队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 核心动作：收购核心团队+获得推理技术非独家授权；✨ 战略目的：强化低延迟AI推理竞争力，加速端侧部署；✨ 配套链接：官方公告、交易详情、行业分析；✨ 配套链...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Gemini3",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Google",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://blog.google/products/gemini/gemini-3-flash/, href:https://blog.goo...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/quzvl4wblolqrgcz0cyl23oo...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "国产AI芯片突破",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 重点成果：“智芯2.0”训练芯片流片，性能比肩国际主流； ✨ 量产规划：预计2026上半年实现商用落地； ✨ 其他进展：摩尔线程“花港”GPU、天数智芯“智...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "芯片",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "GPU",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "2026",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://digital.gmw.cn/2025-12/25/content_38500002.html, href:https://digi...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 31.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/q1ho82xe0zcg99d58vcwrsrq...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "AI算力基础设施升级",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 数据中心建设：多地推进AI专用数据中心集群布局；✨ 算力网络构建：跨区域算力调度平台逐步落地；✨ 能耗优化：液冷等低碳技术在算力中心广泛应用；✨ 应用价值：...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "招聘",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "SWE-bench Verified",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "安全",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://www.anl.gov/article/argonne-expands-nations-ai-infrastructure-with...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/ig3j85138ea3l2462mjhsstq...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "芯片产业链协同发展",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 设计环节：国产EDA工具适配AI芯片研发需求；✨ 制造环节：先进制程产能向AI芯片倾斜；✨ 封装测试：高集成度封装技术提升芯片性能；✨ 上下游联动：形成从设...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Nvidia",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Groq",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "收购",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://www.chinaicm.com.cn/ai-chip-industry-chain, href:https://www.china...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/2kjbc8akq6e8owxrc3ig38rb...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "医疗健康领域",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 中国首个AI创新药进入III期临床：德睿智药MDR-001； ✨ 全球最大医疗开源模型发布：蚂蚁集团“安诊儿”； ✨ AI医疗应用普及：百强医院部署大模型、...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI医疗",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "蚂蚁阿福",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "健康AI",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://medical.ai.cn/ai-diagnosis-coverage/, href:https://medical.ai.cn/a...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 32.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/fynxnpo6edp3d1yjn3wzyne5...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "自动驾驶里程碑",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 中国L3级自动驾驶正式商用：长安深蓝SL03等获专用号牌；✨ 国际Robotaxi扩张：文远知行与Uber迪拜合作、Waymo/百度萝卜快跑订单增长；✨ 技...",
+        "chosen_label": "location",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "自动驾驶",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "长安深蓝",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "驾驶安全",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://auto.163.com/dy/article/KHB888800514888.html, href:https://auto.16...",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 链接",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:image, src:https://sop-cdn.dingcloud.com/aigui/file/ixe4bdy8uqktvfp8n4vn9aed...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 6,
+    "total_reward": 24.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "其他创新应用",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✨ 声智科技发布多模态AI时尚耳机；✨ AI+教育升级：猿辅导“AI课堂2.0”、腾讯扣叮AI通识课程落地；✨ AI+金融：智能投顾、风险监控模型精准度提升；✨...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI耳机",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI教育",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AI金融",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:https://www.chinaicm.com.cn/ai-chip-industry-chain, href:https://www.china...",
+        "chosen_label": "cta",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "顶级AI系统难应对真实世界全部复杂性。",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 2,
+    "total_reward": 5.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**世界杯总览**",
+        "chosen_label": "tag",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "statusCard",
+    "num_elements": 8,
+    "total_reward": -18.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "🏆 2026年世界杯宏观总览",
+        "chosen_label": "message",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "全面展示本届世界杯的淘汰赛树状图、关键数据KPI卡片以及各种趋势图，助你一目了然掌握赛事动态。",
+        "chosen_label": "status_type",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "参赛球队",
+        "chosen_label": "timestamp",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "32 队",
+        "chosen_label": "cta",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "+5新增",
+        "chosen_label": "progress",
+        "reward": -10.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "比赛场次",
+        "chosen_label": "status_type",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "48 场",
+        "chosen_label": "status_type",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "+8 新增",
+        "chosen_label": "status_type",
+        "reward": -4.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "statusCard",
+    "num_elements": 8,
+    "total_reward": -18.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "总进球数",
+        "chosen_label": "message",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "117 球",
+        "chosen_label": "status_type",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "平均 2/场",
+        "chosen_label": "timestamp",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "红牌总数",
+        "chosen_label": "cta",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "18 红",
+        "chosen_label": "progress",
+        "reward": -10.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "较上届 -3%",
+        "chosen_label": "status_type",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "VAR 使用",
+        "chosen_label": "status_type",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "63 次",
+        "chosen_label": "status_type",
+        "reward": -4.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "影响 18 个判罚",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 12,
+    "total_reward": -5.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "⚽️ 参赛球队数",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "总数",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 参赛球队数 | 48 |",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯共有48支球队参赛。",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊 比赛总场次",
+        "chosen_label": "badge",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "总数",
+        "chosen_label": "title",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 比赛总场次 | 80 |",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯共进行80场比赛。",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⚽️ 总进球数",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "总数",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 总进球数 | 250 |",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯共打进250个进球。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 12,
+    "total_reward": -5.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📊 平均进球",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "平均每场",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 平均每场进球 | 3.13 |",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：平均每场比赛打进3.13个进球。",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🟨 红黄牌总数",
+        "chosen_label": "badge",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "总数",
+        "chosen_label": "title",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 黄牌总数 | 300 |\n| 红牌总数 | 20 |",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯共产生300张黄牌和20张红牌。",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🎥 VAR介入次数",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "总数",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| VAR介入次数 | 150 |",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯VAR共介入150次。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "👴 最年长球队平均年龄",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "平均年龄",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 最年长球队平均年龄 | 28.5岁 |",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯最年长球队的平均年龄为28.5岁。",
+        "chosen_label": "footer",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "🧒 最年轻球队平均年龄",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "平均年龄",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 数值 |\n|------|------|\n| 最年轻球队平均年龄 | 24.5岁 |",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **简介**：本届世界杯最年轻球队的平均年龄为24.5岁。",
+        "chosen_label": "footer",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 2,
+    "total_reward": 10.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "详细球队档案与能力分析",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "涵盖每个球队的队徽、国旗、主教练、队长、世界排名、夺冠赔率等信息，以及六维或八维能力评估和攻防数据对比。实时更新新闻与动态。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "巴西国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:巴西国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.sv...",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Braz...",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：蒂特\n队长：内马尔\n世界排名：1\n夺冠赔率：1.5",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "阿根廷国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:阿根廷国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/argentina/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/argentina/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：斯卡洛尼\n队长：梅西\n世界排名：2\n夺冠赔率：2.0",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "西班牙国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:西班牙国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/spain/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/spain/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：恩里克\n队长：布斯克茨\n世界排名：7\n夺冠赔率：1.5",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "德国国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:德国国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/germany/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/germany/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：弗里克\n队长：基米希\n世界排名：11\n夺冠赔率：2.0",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "葡萄牙国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:葡萄牙国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/portugal/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/portugal/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：桑托斯\n队长：C罗\n世界排名：9\n夺冠赔率：1.5",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.5/10\n🛡 **防守**：8.8/10\n🎯 **中场控制**：9.2/10\n🔄 **板凳深度**：8.5/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 12,
+    "total_reward": 35.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "法国国家队",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:法国国旗, src:https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**队徽：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/france/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**国旗：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://cdn.countryflags.com/thumbs/france/flag-400.png",
+        "chosen_label": "cover_image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "主教练：德尚\n队长：姆巴佩\n世界排名：3\n夺冠赔率：2.0",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标签：** 进攻｜防守｜中场控制",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**能力评分：**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "⚔ **进攻**：9.4/10\n🛡 **防守**：8.7/10\n🎯 **中场控制**：9.1/10\n🔄 **板凳深度**：8.4/10\n📐 **战术纪律**：8...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/play",
+        "chosen_label": "cta_primary",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 3,
+    "total_reward": 17.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "巴西国家队攻防数据",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 数据项 | 数值 |\n|--------|------|\n| 预期进球（xG） | 2.5 |\n| 场均射门 | 15.0 |\n| 场均射正 | 6.0 |...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **数据简介**：巴西国家队在进攻端表现出色，场均射门和射正次数较高，控球率也占据优势。防守端抢断数较多，但犯规数也相对较高。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 3,
+    "total_reward": 17.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "阿根廷国家队攻防数据",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 数据项 | 数值 |\n|--------|------|\n| 预期进球（xG） | 2.4 |\n| 场均射门 | 14.5 |\n| 场均射正 | 5.8 |...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **数据简介**：阿根廷国家队在进攻端表现同样出色，场均射门和射正次数较高，控球率略低于巴西。防守端抢断数和犯规数都相对较低。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 3,
+    "total_reward": 8.0,
+    "steps": [
+      {
+        "element_type": "ul",
+        "text": "📰 内马尔因伤缺席下一场热身赛。",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⏱ 1 小时前",
+        "chosen_label": "trend_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news",
+        "chosen_label": "metric_label",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 3,
+    "total_reward": 8.0,
+    "steps": [
+      {
+        "element_type": "ul",
+        "text": "📰 巴西国家队公布最新一期大名单。",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⏱ 2 小时前",
+        "chosen_label": "trend_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news",
+        "chosen_label": "metric_label",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 3,
+    "total_reward": 6.5,
+    "steps": [
+      {
+        "element_type": "ul",
+        "text": "📰 巴西国家队主帅蒂特接受媒体采访，谈备战计划。",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⏱ 昨天",
+        "chosen_label": "metric_label",
+        "reward": 2.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news",
+        "chosen_label": "trend_value",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 6,
+    "total_reward": 9.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/2.png",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Target(K $) 673,600.00",
+        "chosen_label": "event_time",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2指标",
+        "chosen_label": "tag",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/mg7yr1wx3y6vl1bthnavybx7m84xn...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "FCST(K $) 691,856.00",
+        "chosen_label": "event_title",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2指标",
+        "chosen_label": "cta",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 6,
+    "total_reward": 4.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/1.png",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "完成率:103%",
+        "chosen_label": "tag",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2指标",
+        "chosen_label": "event_time",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/eilrbkiru3886h9b01qj8l40715i3...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "YoY +27%",
+        "chosen_label": "cta",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2指标",
+        "chosen_label": "event_title",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 3,
+    "total_reward": 7.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://upms-cdn.dingcloud.com/back/aigui/4.png",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "GP 8%",
+        "chosen_label": "tag",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2指标",
+        "chosen_label": "event_time",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 3,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📊 产线经营数据",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2经营数据",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 产线 | Target(K$) |FCST(K$) |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- | ...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 3,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📊 区域经营数据",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2经营数据",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 区域 | Target(K$) |FCST(K$)） |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- |...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 3,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📊 行业经营数据",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "Q2经营数据",
+        "chosen_label": "description",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 行业 | Target(K$) |FCST(K$)） |完成率|时间|YoY|\n| --- | --- | --- | --- | --- |  --- |...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 15.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/420251210174021349.jpg",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**高增长业务领域**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "ESG解决方案（YoY 160%）与xCloud智能云（YoY 123%）表现亮眼，反映绿色科技与云服务市场需求爆发式增长，建议优先配置资源抢占市场。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "政府（YoY 25%）与教育行业（YoY 32%）受政策驱动显著，可联合推出定制化解决方案，强化政企合作渠道。",
+        "chosen_label": "metrics",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 15.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/520251210174144865.jpg",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**区域发展潜力**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "近中东（113%完成率）与华北（103%）超预期增长，建议设立区域中心，复制成功经验至其他地区。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "西北/东北完成率低于95%，需警惕经济下行对本地化业务的冲击，探索轻资产运营模式",
+        "chosen_label": "metrics",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 7,
+    "total_reward": 19.0,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**臻算服务目标偏差**",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b736...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "icon",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "paragraph",
+        "text": "问题：完成率95%（目标224Kvs实际212K），YoY 105%显示需求增长但目标设定过高。",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16...",
+        "chosen_label": "title",
+        "reward": -3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true,
+        "new_item": 0
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "title",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "paragraph",
+        "text": "建议：①重新校准目标，参考历史数据与市场容量调整KPI；②分析未达标客户案例，优化报价策略与交付周期。",
+        "chosen_label": "subtitle",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 7,
+    "total_reward": 19.0,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**制造/金融行业增长停滞**",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b736...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "icon",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "paragraph",
+        "text": "问题：制造行业完成率92%（YoY 22%），金融行业完成率92%（YoY 20%），均低于行业均值（105%），且同比增速显著落后于高增长领域（如ESG、教育...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16...",
+        "chosen_label": "title",
+        "reward": -3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true,
+        "new_item": 0
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "title",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "paragraph",
+        "text": "建议：①核查原始数据录入准确性，明确目标定义口径；②分若数据无误，需拆分服务模块，区分高/低价值客户贡献度。",
+        "chosen_label": "subtitle",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 7,
+    "total_reward": 19.0,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**西南区域增长乏力**",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/c1a5b736...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "icon",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "paragraph",
+        "text": "问题：完成率87%（YoY 18%），显著低于区域均值。",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://gitlab.dingdao.com/groups/dingdao/ding-chat/-/uploads/2efbde16...",
+        "chosen_label": "title",
+        "reward": -3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true,
+        "new_item": 0
+      },
+      {
+        "element_type": "icon",
+        "text": "📌",
+        "chosen_label": "title",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "long_p",
+        "text": "建议：①行业深度分析：调研客户痛点，针对性开发轻量化、低成本的解决方案（如SaaS化工具）；②生态合作：联合行业ISV（独立软件开发商）或咨询公司，提供“技术+...",
+        "chosen_label": "subtitle",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 7,
+    "total_reward": 26.5,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "基金分析与评估报表",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**基金简介**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**基金名称：华夏成长混合**",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "基金代码：000001",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "基金类型：混合型",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "基金经理：张三",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "成立时间：2010-01-01",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 8,
+    "total_reward": 21.0,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**正常**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "最新净值",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "单位净值：1.2345",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "+0.02%",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**正常**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "日涨跌幅",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "涨跌幅：-0.5%",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "-0.1%",
+        "chosen_label": "tags",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 8,
+    "total_reward": 25.0,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**正常**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "近一年收益",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "年化收益率：15.2%",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "+1.5%",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**正常**",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "夏普比率",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "夏普比率：0.8",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "+0.1",
+        "chosen_label": "metrics",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 4,
+    "total_reward": 12.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**正常**",
+        "chosen_label": "status",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "最大回撤",
+        "chosen_label": "metric_value",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "最大回撤：-12.5%",
+        "chosen_label": "trend_value",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "-0.5%",
+        "chosen_label": "metric_label",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 4,
+    "total_reward": 14.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**分红公告**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "华夏成长混合基金将于2023年12月31日进行年度分红，每份分红金额为0.1元。",
+        "chosen_label": "price",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "分红",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/dividend",
+        "chosen_label": "cta",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**基金经理变动**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "自2023年10月1日起，原基金经理李四离职，新任基金经理王五接任。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "经理变动",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/manager-change",
+        "chosen_label": "cta",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**定期报告摘要**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "华夏成长混合基金2023年第三季度报告已发布，主要内容包括持仓调整、业绩回顾和未来展望。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "定期报告",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/report",
+        "chosen_label": "cta",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 5,
+    "total_reward": 16.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**新能源政策热点**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "近期国家发改委发布了《关于促进新能源汽车产业高质量发展的指导意见》，旨在推动新能源汽车产业发展。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "政策",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📈 政策利好",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/policy",
+        "chosen_label": "cta",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 5,
+    "total_reward": 16.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**消费行业舆情热点**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "双十一购物节期间，消费行业表现强劲，多家电商平台销售额创新高，市场信心提振。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "舆情",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊 消费增长",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/consumer-news",
+        "chosen_label": "cta",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📊 综合评价",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 1,
+    "total_reward": 7.0,
+    "steps": [
+      {
+        "element_type": "table",
+        "text": "| 评价维度 | 评分 |\n| ------ | ------ |\n| 业绩 | 4.5/5 |\n| 风险 | 3.8/5 |\n| 稳定性 | 4.2/5 |\n...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "focus_paragraph",
+        "text": "**适合场景**",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "华夏成长混合基金适合“长期定投”。该基金具备良好的业绩表现和稳定的管理团队，适合长期持有并逐步积累财富。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "长期定投",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/suitable-scenario",
+        "chosen_label": "cta",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 4,
+    "total_reward": 14.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "🚀 行动建议",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "基于当前市场位置和基金特性，建议投资者继续持有华夏成长混合基金。尽管短期内市场波动较大，但该基金长期表现稳定，具备较好的投资价值。",
+        "chosen_label": "badge",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:继续持有, href:https://example.com/hold",
+        "chosen_label": "cta_primary",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:订阅更新, href:https://example.com/subscribe",
+        "chosen_label": "cta_secondary",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "🚀 推荐理由",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": -1.0,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📅 2025年12月",
+        "chosen_label": "metric_value",
+        "reward": -1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 2,
+    "total_reward": 10.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "女生最喜欢的影视剧",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "爱情轻喜剧、古装仙侠、治愈系日常三类内容上的观看时长同比增长。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 10,
+    "total_reward": 17.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "爱情轻喜剧",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "热度TOP3",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 排名 | 剧名 | 播放量(亿) | 综合评分 |\n|------|------|------------|----------|\n| 1 | 《偷偷藏不住...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 剧情简介：从校园懵懂到职场重逢，双向奔赴的成长型恋爱故事，细节真实动人。",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "古装仙侠",
+        "chosen_label": "badge",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "热度TOP3",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 排名 | 剧名 | 播放量(亿) | 综合评分 |\n|------|------|------------|----------|\n| 1 | 《长月烬明·...",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 剧情简介：跨越三生三世的宿命之战，一人分饰三角，视觉特效媲美电影级质感。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 10,
+    "total_reward": 17.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "治愈系日常",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "热度TOP3",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 排名 | 剧名 | 播放量(亿) | 综合评分 |\n|------|------|------------|----------|\n| 1 | 《去有风的地...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 剧情简介：远离都市喧嚣，在云南民宿中重启人生，与温柔男主共度四季烟火。",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "悬疑推理",
+        "chosen_label": "badge",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "热度TOP3",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 排名 | 剧名 | 播放量(亿) | 综合评分 |\n|------|------|------------|----------|\n| 1 | 《沉默的真相...",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 剧情简介：一场婚礼背后的连环谋杀案，六位嫌疑人各怀秘密，真相层层反转。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 12,
+    "total_reward": 18.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/n2p3zvxj9vh3ihtuqdbylnfdbbr83...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "《偷偷藏不住》—— 今夏最甜初恋",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 简介：女主桑稚高中时期暗恋哥哥好友段嘉许，五年后重逢，两人在误解与心动间逐渐靠近。剧情细腻，情感递进自然。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：校园恋爱｜姐弟恋｜成长治愈",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🍬 **糖分超标但不腻**：互动甜而不尬，眼神拉丝感十足；❤️ **人物立体有成长**：男女主皆非“傻白甜”设定；🎬 **画面清新如电影**：色调柔和，构图极具...",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/n2p3zvxj9vh3ihtuqdbylnfdbbr83...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "《长月烬明·月影篇》—— 东方奇幻巅峰",
+        "chosen_label": "rating",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 简介：魔神转世的女主与正道领袖相恋，却注定要毁灭世界。一人分饰凡人、魔神、仙尊三重身份，演技炸裂。",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：仙侠虐恋｜命运轮回｜视觉盛宴",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "👘 **服化道封神**：汉服设计考究，每套造型皆可出圈；✨ **特效电影级**：战场、幻境、法术效果震撼；💔 **虐恋情深不狗血**：牺牲与救赎的情感逻辑严密；...",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 12,
+    "total_reward": 18.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/n2p3zvxj9vh3ihtuqdbylnfdbbr83...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "《去有风的地方》—— 心灵疗愈之旅",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 简介：都市白领辞职前往云南小镇经营民宿，在慢生活中找回自我，邂逅温暖男主。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：田园治愈｜中年重启｜情感沉淀",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🌿 **节奏舒缓治愈**：适合压力大时放松心情；🏞️ **风景如画**：每一帧都是壁纸级美景；💬 **情绪价值拉满**：关于孤独、成长与和解的深刻探讨；👨‍👩‍...",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://sop-cdn.dingcloud.com/aigui/file/n2p3zvxj9vh3ihtuqdbylnfdbbr83...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h1",
+        "text": "《沉默的真相·终章》—— 高智商人性拷问",
+        "chosen_label": "rating",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📖 简介：检察官为查清十年前冤案，不惜以生命为代价布下惊天棋局，三条时间线交织推进。",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：社会派推理｜正义追寻｜多线叙事",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🧠 **剧本严密无漏洞**：每一条线索都有伏笔回收；🎭 **全员演技在线**：特别是主角的崩溃戏令人动容；⚖️ **社会意义深刻**：对司法、舆论、人性的多重反...",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "✅ 推荐优点",
+        "chosen_label": "tags",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "📌 温馨提示",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 3,
+    "total_reward": 10.5,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "宅家追剧健康指南",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⏰ 单次观看建议≤2小时，起身活动5分钟；💡 保持适度照明，避免完全黑暗中看屏幕；🍵 备好温水或花茶，少喝含糖饮料；🎧 使用耳机时控制音量，保护听力；🧘 观影结...",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "🔔",
+        "chosen_label": "cta_primary",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 2,
+    "total_reward": 10.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "订阅我们的追剧计划生成器",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "获取最新的影视剧更新、行业资讯和独家优惠信息。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 2,
+    "total_reward": 8.5,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "多资产投资组合概览",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "总市值：$1,200,000\n今日盈亏：+ $5,000\n年化收益率：8.5%",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 6,
+    "total_reward": 15.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "股票市值",
+        "chosen_label": "metric_label",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "状态：正常\n时间范围：当前\n股票市值：$600,000\n变动：+1.2%",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "chart",
+        "text": "| 类型 | 占比 |\n|------|------|\n| 大盘股 | 40% |\n| 中小盘股 | 60% |",
+        "chosen_label": "chart_mini",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "基金市值",
+        "chosen_label": "status",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "状态：正常\n时间范围：当前\n基金市值：$300,000\n变动：+0.8%",
+        "chosen_label": "trend_value",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "chart",
+        "text": "| 类型 | 占比 |\n|------|------|\n| 指数基金 | 50% |\n| 主动管理基金 | 50% |",
+        "chosen_label": "status",
+        "reward": -3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 6,
+    "total_reward": 15.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "债券市值",
+        "chosen_label": "metric_label",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "状态：正常\n时间范围：当前\n债券市值：$200,000\n变动：+0.5%",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "chart",
+        "text": "| 类型 | 占比 |\n|------|------|\n| 国债 | 30% |\n| 企业债 | 70% |",
+        "chosen_label": "chart_mini",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "现金及其他",
+        "chosen_label": "status",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "状态：正常\n时间范围：当前\n现金及其他：$100,000\n变动：+0.3%",
+        "chosen_label": "trend_value",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "chart",
+        "text": "| 类型 | 占比 |\n|------|------|\n| 现金 | 60% |\n| 黄金 | 40% |",
+        "chosen_label": "status",
+        "reward": -3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 12,
+    "total_reward": 26.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=4...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "央行调整利率",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "央行为应对通胀压力，上调基准利率0.25个百分点。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：货币政策｜利率调整",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **重要性**：高",
+        "chosen_label": "rating",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news/central-bank-rate-hike",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=4...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "最新经济数据发布",
+        "chosen_label": "location",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "国家统计局发布最新GDP数据，同比增长6.5%。",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：经济数据｜GDP",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **重要性**：中",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news/latest-gdp-data",
+        "chosen_label": "tags",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 12,
+    "total_reward": 26.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=4...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "国际事件影响",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "美中贸易谈判取得进展，双方达成初步协议。",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：国际事件｜贸易谈判",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **重要性**：高",
+        "chosen_label": "rating",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news/us-china-trade-talks",
+        "chosen_label": "cta",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=4...",
+        "chosen_label": "image",
+        "reward": -5.0,
+        "is_illegal_repeat": true,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "地缘政治风险",
+        "chosen_label": "location",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "中东地区紧张局势升级，油价上涨。",
+        "chosen_label": "price",
+        "reward": 1.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：地缘政治｜油价波动",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **重要性**：中",
+        "chosen_label": "tags",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/news/middle-east-tensions",
+        "chosen_label": "tags",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 10,
+    "total_reward": 17.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "股债风险溢价",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "当前与历史对比",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 项目 | 当前值 | 历史均值 | 偏离度 |\n|------|--------|----------|-------|\n| 股票风险溢价 | 3.5% |...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：当前股票和债券的风险溢价均高于历史均值，表明市场情绪较为谨慎。",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "市场整体估值水位",
+        "chosen_label": "badge",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "各大指数估值对比",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 指数 | PE Ratio | PB Ratio | 历史百分位 |\n|------|---------|---------|-----------|\n| ...",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：沪深300和中证500的估值处于历史中位数附近，中债综指估值较低。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 10,
+    "total_reward": 17.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "恐慌指数(VIX)",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "近期变化趋势",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 日期 | VIX值 | 变动 |\n|------|-------|------|\n| 2023-10-01 | 15.0 | - |\n| 2023-10-0...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：VIX指数近期略有上升，市场情绪趋于谨慎。",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📊",
+        "chosen_label": "footer",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "市场情绪综合指标",
+        "chosen_label": "badge",
+        "reward": -0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "多项情绪指标汇总",
+        "chosen_label": "icon",
+        "reward": -2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "table",
+        "text": "| 指标 | 当前值 | 历史均值 | 偏离度 |\n|------|--------|----------|-------|\n| 投资者信心指数 | 105 |...",
+        "chosen_label": "icon",
+        "reward": -5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：投资者信心指数和交易量指数均高于历史均值，期权隐含波动率也有所上升。",
+        "chosen_label": "icon",
+        "reward": 0.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": true
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&h=...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 5,
+    "total_reward": 21.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "投资组合净值走势图",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "与沪深300、中债综指对比",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：净值走势｜指数对比",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **关键点**：组合净值稳步增长，表现优于沪深300但略低于中债综指。",
+        "chosen_label": "rating",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/chart/portfolio-net-value",
+        "chosen_label": "cta",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 5,
+    "total_reward": 25.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "组合波动率",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "历史波动率变化",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 日期 | 波动率 | 历史均值 | 偏离度 |\n|------|--------|----------|-------|\n| 2023-10-01 | 1....",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：组合波动率近期有所上升，但仍处于可控范围内。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 5,
+    "total_reward": 25.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "组合最大回撤",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "历史最大回撤情况",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 日期 | 最大回撤 | 历史均值 | 偏离度 |\n|------|---------|----------|-------|\n| 2023-10-01 | ...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **解释**：组合最大回撤近期有所增加，需关注风险控制。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:, src:https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=4...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 5,
+    "total_reward": 21.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "资产相关性热力图",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "显示组合内各资产间的相关性",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "标签：相关性分析｜分散效果",
+        "chosen_label": "tags",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "⭐ **关键点**：股票与债券的相关性较低，有助于分散风险。",
+        "chosen_label": "rating",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详情, href:https://example.com/chart/correlation-heatmap",
+        "chosen_label": "cta",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 5,
+    "total_reward": 25.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "目标配置比例",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "各类资产的目标配置比例",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 资产类别 | 目标比例 | 实际比例 | 偏离度 |\n|----------|----------|----------|-------|\n| 股票 | 5...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **建议**：适当减少股票仓位，增加债券仓位以达到目标配置。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 5,
+    "total_reward": 25.5,
+    "steps": [
+      {
+        "element_type": "icon",
+        "text": "📊",
+        "chosen_label": "icon",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "战术调整建议",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "基于宏观研判的微调方向",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 资产类别 | 当前策略 | 微调方向 | 建议原因 |\n|----------|----------|----------|----------|\n| 股票...",
+        "chosen_label": "table",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 **建议**：根据当前市场环境，适时调整资产配置，以优化组合表现。",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 1,
+    "total_reward": 1.5,
+    "steps": [
+      {
+        "element_type": "paragraph",
+        "text": "🚀 立即行动",
+        "chosen_label": "metric_value",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 4,
+    "total_reward": 22.5,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "调整投资组合",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "根据当前市场环境和战术调整建议，优化您的投资组合。",
+        "chosen_label": "description",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:立即调整, href:https://example.com/action/rebalance",
+        "chosen_label": "cta_primary",
+        "reward": 6.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "link",
+        "text": "label:查看详细建议, href:https://example.com/action/tactical-adjustment",
+        "chosen_label": "cta_secondary",
+        "reward": 7.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:封面, src:https://sop-cdn.dingcloud.com/aigui/file/mzbnl7fwnums4gqzz7clx1b76ka...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 1,
+    "total_reward": 5.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "目录",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 6,
+    "total_reward": 23.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "CONTTENTS",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "1.引言",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "2.行业发展态势",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "3.头部对象市场格局与数据分析",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "4.驱动因素与未来趋势",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "5.报告总结",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:封面, src:https://sop-cdn.dingcloud.com/aigui/file/420251210174126224.jpg",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "contentDisplayCard",
+    "num_elements": 4,
+    "total_reward": 13.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "2.2 技术迭代方向",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "多模态输入理解：以**Figma AI**为例，支持文本、草图、语音等多种输入方式，用户只需描述“一个电商首页，有搜索框、轮播图和商品卡片”，系统即可自动生成可...",
+        "chosen_label": "subtitle",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "实时协同生成：Adobe Firefly集成于Creative Cloud中，允许多名设计师与开发人员在同一项目中通过自然语言指令同步修改界面元素，实现跨角色高...",
+        "chosen_label": "price",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "跨平台自适应渲染：GitHub Copilot Studio支持一键输出Web、iOS、Android三端适配代码，结合响应式布局引擎，确保界面在不同设备上保持...",
+        "chosen_label": "tags",
+        "reward": 1.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 6,
+    "total_reward": 27.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "📊  **3.1 头部对象市场份额**",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:行业图, src:https://sop-cdn.dingcloud.com/aigui/file/tylp8vwjz4jw6nzz1yf125j9n3...",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "AIGUI行业在技术进步与场景拓展驱动下快速发展，具备广阔前景。",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "当前市场头部对象主要包括：Figma AI、Adobe Firefly、GitHub Copilot Studio、阿里云通义万相、百度文心一格",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "long_p",
+        "text": "Figma AI凭借强大的设计生态与社区影响力，在创意设计领域占据领先地位；Adobe Firefly依托其成熟的创意工具矩阵，构建了高质量生成内容壁垒；Git...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "未来，行业竞争将进一步聚焦于生成质量（如细节还原度）、工程化能力（如输出代码可执行性）与生态整合（如与主流开发/设计平台无缝对接），而开发者信任度与数据安全合规...",
+        "chosen_label": "metrics",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "市场定位",
+        "chosen_label": "subtitle",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "面向全球设计师、产品经理及初创团队，专注于“从想法到原型”的快速转化，强调创意表达与视觉一致性，适配敏捷开发流程。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h5",
+        "text": "核心竞争力",
+        "chosen_label": "title",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "深度集成于Figma生态，支持实时协作与版本管理；基于大型视觉模型训练，能精准还原复杂设计语言；拥有活跃的设计素材库与插件市场，形成正向循环。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "细分市场表现",
+        "chosen_label": "subtitle",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "在互联网产品、APP设计、SaaS平台原型构建等领域表现卓越，尤其在高端品牌设计与用户体验优化场景中广受青睐。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h5",
+        "text": "特色策略",
+        "chosen_label": "title",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "推出“AI Design Assistant”功能，支持自然语言生成组件与动效预览；联合举办年度设计大赛激励创作者；提供API接口供企业定制私有化部署方案。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "市场定位",
+        "chosen_label": "subtitle",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "面向开发者与软件工程团队，致力于将自然语言转化为可运行的前端代码，实现“写代码像说话一样简单”，提升开发效率。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h5",
+        "text": "核心竞争力",
+        "chosen_label": "title",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "深度集成于GitHub生态系统，支持上下文感知代码补全；具备真实项目级代码生成能力，输出结构规范、注释完整；支持多种框架（React、Vue、Next.js等）...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 12.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "细分市场表现",
+        "chosen_label": "subtitle",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "在企业内部工具开发、后台管理系统、API接口封装等场景中广泛应用，尤其受到中大型科技公司青睐。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h5",
+        "text": "特色策略",
+        "chosen_label": "title",
+        "reward": 0.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "推出“AI Code Sprint”限时挑战赛激发开发者参与；提供企业版私有模型部署选项；开放SDK供第三方平台集成。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/qsrkpl6qxax26wuvhui761r...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 2,
+    "total_reward": 6.5,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "**4.2 未来趋势展望**",
+        "chosen_label": "title",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "价格趋势：高端企业级服务定价上浮，体现高价值；轻量级个人版趋于免费或极低门槛，扩大用户基数。\n技术趋势：生成结果将更接近真实开发标准，支持代码可执行性校验、错误...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 6,
+    "total_reward": 24.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/smllkz6iecw3nlx0uuuw2t62sdk...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 AIGUI产品正处于爆发前夜，技术突破与市场需求共振，市场规模高速增长，具备巨大发展潜力。",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/au8q5h5i7ji50d5uhs9jkx3gkyz...",
+        "chosen_label": "icon",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 以Figma AI、Adobe Firefly、GitHub Copilot Studio为代表的头部平台各具优势，市场呈现多元共治格局，竞争焦点逐步从功能...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/7akzajqn4c3431cwyq4xk8k6svn...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 未来，在政策支持、技术演进与场景深化共同作用下，AIGUI将在生成质量、跨平台能力与安全合规方面持续突破，有望成为下一代数字产品构建的核心基础设施。",
+        "chosen_label": "text",
+        "reward": 2.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/ht8nwsdf8ogebkezjcv9pb8...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "metricCard",
+    "num_elements": 2,
+    "total_reward": 8.5,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "当前监控的股票",
+        "chosen_label": "metric_label",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "**股票名称**：📎\n**股票代码**：AAPL\n**所属板块**：科技\n**上市市场**：📎",
+        "chosen_label": "metric_value",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 2,
+    "total_reward": 13.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "今日核心数据",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 指标 | 数值 | 变化 |\n|------|------|------|\n| 实时股价 | $150.23 | +2.5% |\n| 涨跌幅 | +2.5%...",
+        "chosen_label": "table",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 2,
+    "total_reward": 8.5,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "最新资讯",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "🟢 苹果公司发布第三季度财报，净利润同比增长10%（1小时前）\n🟢 分析师预测苹果公司将推出新款 iPhone，市场反应积极（2小时前）\n🟢 行业报告指出，科技...",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:交互式K线图, src:https://sop-cdn.dingcloud.com/aigui/file/sj516o7qh4664k8y3ld13ak...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:对比分析图, src:https://sop-cdn.dingcloud.com/aigui/file/ar0m5bjdsfsb3chlwj286yi2...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 4,
+    "total_reward": 16.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "当前模型信号：",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "focus_paragraph",
+        "text": "**中性偏多（观望 / 轻仓）**",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "ul",
+        "text": "MACD 处于正值区间\nRSI 处于 50-60 区间（未超买）\n股价接近 52 周高位压力区",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "📌 建议结合成交量变化与市场整体趋势进行综合判断。",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/bftjo5vfx81m48doejrgwnbqr...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 1,
+    "total_reward": 5.0,
+    "steps": [
+      {
+        "element_type": "h1",
+        "text": "目录",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 6,
+    "total_reward": 23.0,
+    "steps": [
+      {
+        "element_type": "h2",
+        "text": "CONTTENTS",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "前言：AI-PC，开启个人计算新纪元",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "一、技术内核：从 “硬件重构” 到 “软硬协同”，AI-PC 的底层逻辑革新",
+        "chosen_label": "subtitle",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "二、市场格局：区域分化、需求分层，AI-PC 进入差异化竞争阶段",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "三、用户价值：从 “效率提升” 到 “体验重构”，AI-PC 重塑个人计算场景",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "四、挑战与风险：技术瓶颈、生态壁垒、市场认知，制约 AI-PC 发展",
+        "chosen_label": "metrics",
+        "reward": 3.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 2,
+    "total_reward": 9.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "AI-PC 与传统 PC 的本质差异，始于硬件架构的根本性重构。传统 PC 以 “CPU 为核心，GPU 辅助图形计算”，而 AI-PC 则构建了 “CPU+G...",
+        "chosen_label": "event_title",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/qu0dtmk5eojxb85vmntt9qgam...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/00220251211095023562.jpg",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/sym844m745sv4vlk9a6wdtk91...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 2,
+    "total_reward": 9.0,
+    "steps": [
+      {
+        "element_type": "h5",
+        "text": "硬件是基础，软件生态是 AI-PC 实现 “用户价值” 的关键。2025 年，AI-PC 软件生态已形成 “分层建设、精准适配” 的格局，不同定位的产品呈现差异...",
+        "chosen_label": "event_title",
+        "reward": 4.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "image",
+        "text": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/5uhppbhc4s0qqwi6rmr66xi...",
+        "chosen_label": "image",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 7,
+    "total_reward": 33.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "企业端：教育、医疗、金融成核心应用领域：",
+        "chosen_label": "title",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/xg0fal1vpstjz9s4wom9w87w9...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "long_p",
+        "text": "**教育领域**：学校采购 AI-PC 用于 “智能教学”，例如，教师通过 AI-PC 的 “课件生成功能”，输入教学主题（如 “初中数学一元二次方程”），设备...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/xg0fal1vpstjz9s4wom9w87w9...",
+        "chosen_label": "icon",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "long_p",
+        "text": "**医疗领域**：医院采购 AI-PC 用于 “医学影像分析”，本地运行轻量化医学 AI 模型（如肺结节检测模型），医生上传 CT 影像后，设备可在 30 秒内...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/xg0fal1vpstjz9s4wom9w87w9...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**金融领域**：银行、券商通过 AI-PC 进行 “客户风险评估”，基于客户的交易数据、资产情况，本地运行风险模型，实时生成评估报告，辅助客户经理制定理财方案...",
+        "chosen_label": "text",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 5,
+    "total_reward": 23.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "消费端：两极分化，高端与入门级需求并存",
+        "chosen_label": "title",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/ua6jk2uekz1dxh0y1gy3plwna...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "long_p",
+        "text": "**高端消费市场**：面向 AI 开发者、创作者的高端 AI-PC（售价 10000-15000 元）需求旺盛，这类产品配备高算力 NPU（80TOPS 以上）...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/ua6jk2uekz1dxh0y1gy3plwna...",
+        "chosen_label": "icon",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "long_p",
+        "text": "**入门消费市场**：面向普通用户的入门级 AI-PC（售价 5000-8000 元）聚焦 “实用型 AI 功能”，如智能语音助手（支持离线唤醒，执行打开软件、...",
+        "chosen_label": "text",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "tableCard",
+    "num_elements": 2,
+    "total_reward": 11.0,
+    "steps": [
+      {
+        "element_type": "h4",
+        "text": "使用AIPC可显著提升工作效率，降低工作失误与成本",
+        "chosen_label": "title",
+        "reward": 3.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "table",
+        "text": "| 指标 | 传统工作方式 | AI-PC工作方式 |\n|--|--|--|\n| **整体耗时** | ⏱️ 8小时 | ⏱️ 4.5小时（大幅缩短） |\n| ...",
+        "chosen_label": "table",
+        "reward": 8.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 3,
+    "total_reward": 16.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://upms-cdn.dingcloud.com/back/aigui/1.png",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "🖼️ 图像设计",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "long_p",
+        "text": "设计师使用 AI-PC 的 “本地文生图” 功能，输入创意描述（如 “未来科技风格的城市夜景，蓝紫色调，赛博朋克元素，细节丰富”），设备可在 10 秒内生成多张...",
+        "chosen_label": "metrics",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "heroCard",
+    "num_elements": 3,
+    "total_reward": 16.5,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://upms-cdn.dingcloud.com/back/aigui/2.png",
+        "chosen_label": "cover_image",
+        "reward": 7.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "h3",
+        "text": "🎬 视频制作",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "long_p",
+        "text": "视频创作者通过 AI-PC 的 “智能剪辑” 功能，导入拍摄素材后，AI 自动识别精彩片段（如人物特写、动作镜头），生成多版剪辑方案，支持自动添加字幕（识别语音...",
+        "chosen_label": "metrics",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://upms-cdn.dingcloud.com/back/aigui/3.png",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "actionCard",
+    "num_elements": 2,
+    "total_reward": 10.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "🎧 音频创作",
+        "chosen_label": "title",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      },
+      {
+        "element_type": "paragraph",
+        "text": "自媒体人使用 AI-PC 的 “声音克隆” 功能，录制 3-5 分钟的个人声音样本，即可生成个性化语音模型，支持将文字内容转换为个人声音的语音（如生成视频旁白、...",
+        "chosen_label": "description",
+        "reward": 5.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "eventCard",
+    "num_elements": 1,
+    "total_reward": 2.0,
+    "steps": [
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/r9z5w6y27nmhyr2yi0ptnzn36...",
+        "chosen_label": "image",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 5,
+    "total_reward": 23.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "尽管 AI-PC 技术快速发展，但仍面临两大核心技术瓶颈：",
+        "chosen_label": "title",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/dyxrninp62a5x6c7wu9hrwvzo...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "long_p",
+        "text": "**算力调度效率不足**：AI-PC 的 “CPU+GPU+NPU” 异构架构，需要高效的算力调度机制，实现不同任务在多芯片间的最优分配。目前，行业缺乏统一的调...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/dyxrninp62a5x6c7wu9hrwvzo...",
+        "chosen_label": "icon",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "long_p",
+        "text": "**本地模型轻量化与功能平衡**：本地运行大模型需在 “轻量化” 与 “功能完整性” 间平衡。目前，7B-13B 参数的本地模型在 “文本生成、简单图像分析” ...",
+        "chosen_label": "text",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  },
+  {
+    "card_type": "feedListCard",
+    "num_elements": 5,
+    "total_reward": 23.0,
+    "steps": [
+      {
+        "element_type": "h3",
+        "text": "AI-PC 的软件生态仍处于建设阶段，面临 “应用数量不足、标准不统一” 的问题：",
+        "chosen_label": "title",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/oti87leurk13iot4n7f7ic2an...",
+        "chosen_label": "avatar",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "long_p",
+        "text": "**应用适配不足**：目前，专为 AI-PC 优化的原生应用数量有限，多数应用仍基于传统 PC 开发，无法充分发挥 AI-PC 的硬件优势。例如，部分办公软件虽...",
+        "chosen_label": "text",
+        "reward": 4.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      },
+      {
+        "element_type": "image",
+        "text": "alt:icon, src:https://sop-cdn.dingcloud.com/aigui/file/oti87leurk13iot4n7f7ic2an...",
+        "chosen_label": "icon",
+        "reward": 2.0,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 1
+      },
+      {
+        "element_type": "paragraph",
+        "text": "**标准不统一**：不同厂商对 AI-PC 的定义、NPU 算力评测标准存在差异，导致用户选购困难。例如，英特尔以 “NPU 算力≥40TOPS”。",
+        "chosen_label": "text",
+        "reward": 5.5,
+        "is_illegal_repeat": false,
+        "is_type_mismatch": false,
+        "new_item": 0
+      }
+    ]
+  }
+]

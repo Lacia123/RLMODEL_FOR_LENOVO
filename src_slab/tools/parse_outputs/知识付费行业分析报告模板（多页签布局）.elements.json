@@ -1,0 +1,886 @@
+{
+  "source": "C:\\songql\\songql2\\Lenovo_rlmodel\\src\\some_data\\old_data\\md\\知识付费行业分析报告模板（多页签布局）.md",
+  "element_count": 117,
+  "type_counts": {
+    "image": 14,
+    "h1": 1,
+    "h2": 6,
+    "paragraph": 36,
+    "hr": 8,
+    "h3": 16,
+    "h4": 11,
+    "long_p": 4,
+    "h5": 10,
+    "chart": 9,
+    "ul": 2
+  },
+  "elements": [
+    {
+      "id": "image_1",
+      "type": "image",
+      "alt": "封面",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/mzbnl7fwnums4gqzz7clx1b76ka6vmm520251210174750216.png",
+      "content": "alt:封面, src:https://sop-cdn.dingcloud.com/aigui/file/mzbnl7fwnums4gqzz7clx1b76ka6vmm520251210174750216.png"
+    },
+    {
+      "id": "h1_1",
+      "type": "h1",
+      "text": "目录",
+      "content": "目录"
+    },
+    {
+      "id": "h2_1",
+      "type": "h2",
+      "text": "CONTTENTS",
+      "content": "CONTTENTS"
+    },
+    {
+      "id": "paragraph_1",
+      "type": "paragraph",
+      "text": "1.引言",
+      "content": "1.引言"
+    },
+    {
+      "id": "paragraph_2",
+      "type": "paragraph",
+      "text": "2.行业发展态势",
+      "content": "2.行业发展态势"
+    },
+    {
+      "id": "paragraph_3",
+      "type": "paragraph",
+      "text": "3.头部对象市场格局与数据分析",
+      "content": "3.头部对象市场格局与数据分析"
+    },
+    {
+      "id": "paragraph_4",
+      "type": "paragraph",
+      "text": "4.驱动因素与未来趋势",
+      "content": "4.驱动因素与未来趋势"
+    },
+    {
+      "id": "paragraph_5",
+      "type": "paragraph",
+      "text": "5.报告总结",
+      "content": "5.报告总结"
+    },
+    {
+      "id": "hr_1",
+      "type": "hr"
+    },
+    {
+      "id": "h2_2",
+      "type": "h2",
+      "text": "01",
+      "content": "01"
+    },
+    {
+      "id": "h3_1",
+      "type": "h3",
+      "text": "引言",
+      "content": "引言"
+    },
+    {
+      "id": "paragraph_6",
+      "type": "paragraph",
+      "text": "AIGUI产品作为人工智能驱动的图形用户界面生成平台，正迎来技术革新与市场需求双重推动下的快速发展期。",
+      "content": "AIGUI产品作为人工智能驱动的图形用户界面生成平台，正迎来技术革新与市场需求双重推动下的快速发展期。"
+    },
+    {
+      "id": "image_2",
+      "type": "image",
+      "alt": "优雅设计",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/242zdc3uij8zbddcwxeytsvpduinly6420251211080508302.png",
+      "content": "alt:优雅设计, src:https://sop-cdn.dingcloud.com/aigui/file/242zdc3uij8zbddcwxeytsvpduinly6420251211080508302.png"
+    },
+    {
+      "id": "h4_1",
+      "type": "h4",
+      "text": "1.1 宏观环境分析",
+      "content": "1.1 宏观环境分析"
+    },
+    {
+      "id": "long_p_1",
+      "type": "long_p",
+      "text": "当前，人工智能技术持续突破，大模型能力显著提升，为AIGUI产品的落地提供了坚实的技术基础。企业数字化转型加速，对高效、智能的前端开发工具需求激增，推动AIGUI从概念走向规模化应用。政策层面，国家大力支持AI产业发展，鼓励技术创新与产业融合，营造了良好的发展生态。同时，开发者群体对低代码、自动化工具的接受度不断提高，市场对“以自然语言生成界面”这一模式表现出强烈兴趣。AIGUI在智能设计、快速原型搭建和跨平台兼容方面展现出巨大潜力，已成为下一代人机交互基础设施的重要组成部分。",
+      "content": "当前，人工智能技术持续突破，大模型能力显著提升，为AIGUI产品的落地提供了坚实的技术基础。企业数字化转型加速，对高效、智能的前端开发工具需求激增，推动AIGUI从概念走向规模化应用。政策层面，国家大力支持AI产业发展，鼓励技术创新与产业融合，营造了良好的发展生态。同时，开发者群体对低代码、自动化工具的接受度不断提高，市场对“以自然语言生成界面”这一模式表现出强烈兴趣。AIGUI在智能设计、快速原型搭建和跨平台兼容方面展现出巨大潜力，已成为下一代人机交互基础设施的重要组成部分。"
+    },
+    {
+      "id": "image_3",
+      "type": "image",
+      "alt": "优雅设计",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/f6d2mafsg5sijb328mr5ld6uu73zcema20251211080701153.png",
+      "content": "alt:优雅设计, src:https://sop-cdn.dingcloud.com/aigui/file/f6d2mafsg5sijb328mr5ld6uu73zcema20251211080701153.png"
+    },
+    {
+      "id": "h4_2",
+      "type": "h4",
+      "text": "1.2 研究周期与范围",
+      "content": "1.2 研究周期与范围"
+    },
+    {
+      "id": "long_p_2",
+      "type": "long_p",
+      "text": "本报告聚焦2023年至2025年AIGUI产品的发展动态，涵盖技术演进、主流厂商布局、用户采纳情况及商业化路径。据行业预测，2023年全球AIGUI市场规模约为12.8亿美元，2024年增长至19.5亿美元，预计2025年将达32.7亿美元，年复合增长率超过50%。目前，该领域仍处于成长初期，渗透率较低，但增长势头强劲。随着技术成熟与应用场景拓展，未来三年内有望在金融、医疗、教育、制造等多个垂直行业实现深度落地，形成多元化服务生态。",
+      "content": "本报告聚焦2023年至2025年AIGUI产品的发展动态，涵盖技术演进、主流厂商布局、用户采纳情况及商业化路径。据行业预测，2023年全球AIGUI市场规模约为12.8亿美元，2024年增长至19.5亿美元，预计2025年将达32.7亿美元，年复合增长率超过50%。目前，该领域仍处于成长初期，渗透率较低，但增长势头强劲。随着技术成熟与应用场景拓展，未来三年内有望在金融、医疗、教育、制造等多个垂直行业实现深度落地，形成多元化服务生态。"
+    },
+    {
+      "id": "hr_2",
+      "type": "hr"
+    },
+    {
+      "id": "h2_3",
+      "type": "h2",
+      "text": "02",
+      "content": "02"
+    },
+    {
+      "id": "h3_2",
+      "type": "h3",
+      "text": "行业发展态势",
+      "content": "行业发展态势"
+    },
+    {
+      "id": "paragraph_7",
+      "type": "paragraph",
+      "text": "AIGUI市场2023-2025年预计从12.8亿增至32.7亿美元，年复合增长率超50%，技术迭代迅速，涵盖多模态输入理解、实时协同生成与跨平台自适应渲染。",
+      "content": "AIGUI市场2023-2025年预计从12.8亿增至32.7亿美元，年复合增长率超50%，技术迭代迅速，涵盖多模态输入理解、实时协同生成与跨平台自适应渲染。"
+    },
+    {
+      "id": "image_4",
+      "type": "image",
+      "alt": "封面",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/420251210174126224.jpg",
+      "content": "alt:封面, src:https://sop-cdn.dingcloud.com/aigui/file/420251210174126224.jpg"
+    },
+    {
+      "id": "h3_3",
+      "type": "h3",
+      "text": "2.1核心研究领域",
+      "content": "2.1核心研究领域"
+    },
+    {
+      "id": "long_p_3",
+      "type": "long_p",
+      "text": "近年来，AIGUI产品在技术突破与商业落地双轮驱动下快速演进。2023年市场规模约为12.8亿美元，2024年增长至19.5亿美元，预计2025年将达32.7亿美元，全球年复合增长率超过50%。当前市场尚处早期阶段，用户认知度逐步提升，但尚未形成统一标准。未来增长点主要来自对低代码开发效率的迫切需求、企业对数字化转型速度的要求，以及AI生成内容（AIGC）在界面设计中的深度融合。",
+      "content": "近年来，AIGUI产品在技术突破与商业落地双轮驱动下快速演进。2023年市场规模约为12.8亿美元，2024年增长至19.5亿美元，预计2025年将达32.7亿美元，全球年复合增长率超过50%。当前市场尚处早期阶段，用户认知度逐步提升，但尚未形成统一标准。未来增长点主要来自对低代码开发效率的迫切需求、企业对数字化转型速度的要求，以及AI生成内容（AIGC）在界面设计中的深度融合。"
+    },
+    {
+      "id": "image_5",
+      "type": "image",
+      "alt": "封面",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/rsxvfplbgsmp7gaw3nt0ah6or8j05i8a20251210174922932.png",
+      "content": "alt:封面, src:https://sop-cdn.dingcloud.com/aigui/file/rsxvfplbgsmp7gaw3nt0ah6or8j05i8a20251210174922932.png"
+    },
+    {
+      "id": "h3_4",
+      "type": "h3",
+      "text": "2.2 技术迭代方向",
+      "content": "2.2 技术迭代方向"
+    },
+    {
+      "id": "paragraph_8",
+      "type": "paragraph",
+      "text": "多模态输入理解：以**Figma AI**为例，支持文本、草图、语音等多种输入方式，用户只需描述“一个电商首页，有搜索框、轮播图和商品卡片”，系统即可自动生成可交互原型，大幅提升设计效率。",
+      "content": "多模态输入理解：以**Figma AI**为例，支持文本、草图、语音等多种输入方式，用户只需描述“一个电商首页，有搜索框、轮播图和商品卡片”，系统即可自动生成可交互原型，大幅提升设计效率。"
+    },
+    {
+      "id": "paragraph_9",
+      "type": "paragraph",
+      "text": "实时协同生成：Adobe Firefly集成于Creative Cloud中，允许多名设计师与开发人员在同一项目中通过自然语言指令同步修改界面元素，实现跨角色高效协作。",
+      "content": "实时协同生成：Adobe Firefly集成于Creative Cloud中，允许多名设计师与开发人员在同一项目中通过自然语言指令同步修改界面元素，实现跨角色高效协作。"
+    },
+    {
+      "id": "paragraph_10",
+      "type": "paragraph",
+      "text": "跨平台自适应渲染：GitHub Copilot Studio支持一键输出Web、iOS、Android三端适配代码，结合响应式布局引擎，确保界面在不同设备上保持一致体验，降低开发维护成本。",
+      "content": "跨平台自适应渲染：GitHub Copilot Studio支持一键输出Web、iOS、Android三端适配代码，结合响应式布局引擎，确保界面在不同设备上保持一致体验，降低开发维护成本。"
+    },
+    {
+      "id": "hr_3",
+      "type": "hr"
+    },
+    {
+      "id": "h2_4",
+      "type": "h2",
+      "text": "03",
+      "content": "03"
+    },
+    {
+      "id": "h3_5",
+      "type": "h3",
+      "text": "头部对象市场格局与数据分析",
+      "content": "头部对象市场格局与数据分析"
+    },
+    {
+      "id": "paragraph_11",
+      "type": "paragraph",
+      "text": "AIGUI头部平台竞争将聚焦生成质量、工程化能力与生态整合，推动行业向高可用、全链路智能化演进。",
+      "content": "AIGUI头部平台竞争将聚焦生成质量、工程化能力与生态整合，推动行业向高可用、全链路智能化演进。"
+    },
+    {
+      "id": "h3_6",
+      "type": "h3",
+      "text": "📊  **3.1 头部对象市场份额**",
+      "content": "📊  **3.1 头部对象市场份额**"
+    },
+    {
+      "id": "image_6",
+      "type": "image",
+      "alt": "行业图",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/tylp8vwjz4jw6nzz1yf125j9n3iqzphu20251211081012600.png",
+      "content": "alt:行业图, src:https://sop-cdn.dingcloud.com/aigui/file/tylp8vwjz4jw6nzz1yf125j9n3iqzphu20251211081012600.png"
+    },
+    {
+      "id": "paragraph_12",
+      "type": "paragraph",
+      "text": "AIGUI行业在技术进步与场景拓展驱动下快速发展，具备广阔前景。",
+      "content": "AIGUI行业在技术进步与场景拓展驱动下快速发展，具备广阔前景。"
+    },
+    {
+      "id": "paragraph_13",
+      "type": "paragraph",
+      "text": "当前市场头部对象主要包括：Figma AI、Adobe Firefly、GitHub Copilot Studio、阿里云通义万相、百度文心一格",
+      "content": "当前市场头部对象主要包括：Figma AI、Adobe Firefly、GitHub Copilot Studio、阿里云通义万相、百度文心一格"
+    },
+    {
+      "id": "long_p_4",
+      "type": "long_p",
+      "text": "Figma AI凭借强大的设计生态与社区影响力，在创意设计领域占据领先地位；Adobe Firefly依托其成熟的创意工具矩阵，构建了高质量生成内容壁垒；GitHub Copilot Studio以开发效率为核心，深挖程序员真实痛点；阿里云通义万相聚焦中文语境下的本地化生成能力，助力本土企业快速落地；百度文心一格则在视觉风格化生成方面表现突出，适合品牌美学设计。",
+      "content": "Figma AI凭借强大的设计生态与社区影响力，在创意设计领域占据领先地位；Adobe Firefly依托其成熟的创意工具矩阵，构建了高质量生成内容壁垒；GitHub Copilot Studio以开发效率为核心，深挖程序员真实痛点；阿里云通义万相聚焦中文语境下的本地化生成能力，助力本土企业快速落地；百度文心一格则在视觉风格化生成方面表现突出，适合品牌美学设计。"
+    },
+    {
+      "id": "paragraph_14",
+      "type": "paragraph",
+      "text": "未来，行业竞争将进一步聚焦于生成质量（如细节还原度）、工程化能力（如输出代码可执行性）与生态整合（如与主流开发/设计平台无缝对接），而开发者信任度与数据安全合规将成为关键准入门槛，推动行业向高可用、全链路智能化方向演进。",
+      "content": "未来，行业竞争将进一步聚焦于生成质量（如细节还原度）、工程化能力（如输出代码可执行性）与生态整合（如与主流开发/设计平台无缝对接），而开发者信任度与数据安全合规将成为关键准入门槛，推动行业向高可用、全链路智能化方向演进。"
+    },
+    {
+      "id": "h3_7",
+      "type": "h3",
+      "text": "Figma AI",
+      "content": "Figma AI"
+    },
+    {
+      "id": "h4_3",
+      "type": "h4",
+      "text": "25%-28%",
+      "content": "25%-28%"
+    },
+    {
+      "id": "paragraph_15",
+      "type": "paragraph",
+      "text": "市场份额",
+      "content": "市场份额"
+    },
+    {
+      "id": "h3_8",
+      "type": "h3",
+      "text": "Adobe Firefly",
+      "content": "Adobe Firefly"
+    },
+    {
+      "id": "h4_4",
+      "type": "h4",
+      "text": "20%-23%",
+      "content": "20%-23%"
+    },
+    {
+      "id": "paragraph_16",
+      "type": "paragraph",
+      "text": "市场份额",
+      "content": "市场份额"
+    },
+    {
+      "id": "h3_9",
+      "type": "h3",
+      "text": "GitHub Copilot Studio",
+      "content": "GitHub Copilot Studio"
+    },
+    {
+      "id": "h4_5",
+      "type": "h4",
+      "text": "18%-21%",
+      "content": "18%-21%"
+    },
+    {
+      "id": "paragraph_17",
+      "type": "paragraph",
+      "text": "市场份额",
+      "content": "市场份额"
+    },
+    {
+      "id": "h3_10",
+      "type": "h3",
+      "text": "阿里云通义万相",
+      "content": "阿里云通义万相"
+    },
+    {
+      "id": "h4_6",
+      "type": "h4",
+      "text": "12%-15%",
+      "content": "12%-15%"
+    },
+    {
+      "id": "paragraph_18",
+      "type": "paragraph",
+      "text": "市场份额",
+      "content": "市场份额"
+    },
+    {
+      "id": "h3_11",
+      "type": "h3",
+      "text": "百度文心一格",
+      "content": "百度文心一格"
+    },
+    {
+      "id": "h4_7",
+      "type": "h4",
+      "text": "8%-10%",
+      "content": "8%-10%"
+    },
+    {
+      "id": "paragraph_19",
+      "type": "paragraph",
+      "text": "市场份额",
+      "content": "市场份额"
+    },
+    {
+      "id": "hr_4",
+      "type": "hr"
+    },
+    {
+      "id": "h3_12",
+      "type": "h3",
+      "text": "📊 **3.2 头部对象分析-Figma AI**",
+      "content": "📊 **3.2 头部对象分析-Figma AI**"
+    },
+    {
+      "id": "h5_1",
+      "type": "h5",
+      "text": "市场定位",
+      "content": "市场定位"
+    },
+    {
+      "id": "paragraph_20",
+      "type": "paragraph",
+      "text": "面向全球设计师、产品经理及初创团队，专注于“从想法到原型”的快速转化，强调创意表达与视觉一致性，适配敏捷开发流程。",
+      "content": "面向全球设计师、产品经理及初创团队，专注于“从想法到原型”的快速转化，强调创意表达与视觉一致性，适配敏捷开发流程。"
+    },
+    {
+      "id": "h5_2",
+      "type": "h5",
+      "text": "核心竞争力",
+      "content": "核心竞争力"
+    },
+    {
+      "id": "paragraph_21",
+      "type": "paragraph",
+      "text": "深度集成于Figma生态，支持实时协作与版本管理；基于大型视觉模型训练，能精准还原复杂设计语言；拥有活跃的设计素材库与插件市场，形成正向循环。",
+      "content": "深度集成于Figma生态，支持实时协作与版本管理；基于大型视觉模型训练，能精准还原复杂设计语言；拥有活跃的设计素材库与插件市场，形成正向循环。"
+    },
+    {
+      "id": "h5_3",
+      "type": "h5",
+      "text": "细分市场表现",
+      "content": "细分市场表现"
+    },
+    {
+      "id": "paragraph_22",
+      "type": "paragraph",
+      "text": "在互联网产品、APP设计、SaaS平台原型构建等领域表现卓越，尤其在高端品牌设计与用户体验优化场景中广受青睐。",
+      "content": "在互联网产品、APP设计、SaaS平台原型构建等领域表现卓越，尤其在高端品牌设计与用户体验优化场景中广受青睐。"
+    },
+    {
+      "id": "h5_4",
+      "type": "h5",
+      "text": "特色策略",
+      "content": "特色策略"
+    },
+    {
+      "id": "paragraph_23",
+      "type": "paragraph",
+      "text": "推出“AI Design Assistant”功能，支持自然语言生成组件与动效预览；联合举办年度设计大赛激励创作者；提供API接口供企业定制私有化部署方案。",
+      "content": "推出“AI Design Assistant”功能，支持自然语言生成组件与动效预览；联合举办年度设计大赛激励创作者；提供API接口供企业定制私有化部署方案。"
+    },
+    {
+      "id": "chart_1",
+      "type": "chart",
+      "chart_type": "barh",
+      "title": "年销售额（亿）",
+      "headers": [
+        "年度",
+        "年销售额（亿）"
+      ],
+      "rows": [
+        [
+          "2022",
+          "1.2（亿）"
+        ],
+        [
+          "2023",
+          "2.5（亿）"
+        ],
+        [
+          "2024",
+          "4.8（亿）"
+        ]
+      ],
+      "content": "| 年度 | 年销售额（亿） |\n|------|----------|\n| 2022 | 1.2（亿） |\n| 2023 | 2.5（亿） |\n| 2024 | 4.8（亿） |"
+    },
+    {
+      "id": "chart_2",
+      "type": "chart",
+      "chart_type": "bar",
+      "title": "年销售额增长率%",
+      "headers": [
+        "年度",
+        "增长率"
+      ],
+      "rows": [
+        [
+          "2022",
+          "120%"
+        ],
+        [
+          "2023",
+          "100%"
+        ],
+        [
+          "2024",
+          "92%"
+        ]
+      ],
+      "content": "| 年度 | 增长率 |\n|------|----------|\n| 2022 | 120% |\n| 2023 | 100% |\n| 2024 | 92% |"
+    },
+    {
+      "id": "chart_3",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "高端设计服务细分市场占比",
+      "headers": [
+        "类型",
+        "占比"
+      ],
+      "rows": [
+        [
+          "高端设计服务细分市场",
+          "45%"
+        ],
+        [
+          "其他产品",
+          "55%"
+        ]
+      ],
+      "content": "| 类型 | 占比 |\n|------|------|\n| 高端设计服务细分市场 | 45% |\n| 其他产品 | 55% |"
+    },
+    {
+      "id": "hr_5",
+      "type": "hr"
+    },
+    {
+      "id": "h3_13",
+      "type": "h3",
+      "text": "📊 **3.3 头部对象分析-Adobe Firefly**",
+      "content": "📊 **3.3 头部对象分析-Adobe Firefly**"
+    },
+    {
+      "id": "image_7",
+      "type": "image",
+      "alt": "市场定位",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/qu0dtmk5eojxb85vmntt9qgamds59mqa20251210180921820.png",
+      "content": "alt:市场定位, src:https://sop-cdn.dingcloud.com/aigui/file/qu0dtmk5eojxb85vmntt9qgamds59mqa20251210180921820.png"
+    },
+    {
+      "id": "h4_8",
+      "type": "h4",
+      "text": "市场定位",
+      "content": "市场定位"
+    },
+    {
+      "id": "paragraph_24",
+      "type": "paragraph",
+      "text": "聚焦专业设计师与创意团队，提供高品质、版权清晰的AI生成内容，服务于品牌视觉、广告创意与影视后期等高要求场景。",
+      "content": "聚焦专业设计师与创意团队，提供高品质、版权清晰的AI生成内容，服务于品牌视觉、广告创意与影视后期等高要求场景。"
+    },
+    {
+      "id": "image_8",
+      "type": "image",
+      "alt": "核心竞争力",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/z5p49byl79g08cucfrlj2104ynja4h3r20251210180838122.png",
+      "content": "alt:核心竞争力, src:https://sop-cdn.dingcloud.com/aigui/file/z5p49byl79g08cucfrlj2104ynja4h3r20251210180838122.png"
+    },
+    {
+      "id": "h4_9",
+      "type": "h4",
+      "text": "核心竞争力",
+      "content": "核心竞争力"
+    },
+    {
+      "id": "paragraph_25",
+      "type": "paragraph",
+      "text": "依托Adobe Creative Cloud强大生态，支持无缝接入Photoshop、Illustrator等软件；采用负责任的训练数据策略，确保生成内容无侵权风险；具备精细控制参数，可调节风格强度与细节程度。",
+      "content": "依托Adobe Creative Cloud强大生态，支持无缝接入Photoshop、Illustrator等软件；采用负责任的训练数据策略，确保生成内容无侵权风险；具备精细控制参数，可调节风格强度与细节程度。"
+    },
+    {
+      "id": "image_9",
+      "type": "image",
+      "alt": "细分市场表现",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/sym844m745sv4vlk9a6wdtk911bofgvg20251210180811284.png",
+      "content": "alt:细分市场表现, src:https://sop-cdn.dingcloud.com/aigui/file/sym844m745sv4vlk9a6wdtk911bofgvg20251210180811284.png"
+    },
+    {
+      "id": "h4_10",
+      "type": "h4",
+      "text": "细分市场表现",
+      "content": "细分市场表现"
+    },
+    {
+      "id": "paragraph_26",
+      "type": "paragraph",
+      "text": "品牌形象设计、广告海报制作、短视频封面生成等领域表现领先，客户包括知名品牌与大型广告公司，用户粘性极高。",
+      "content": "品牌形象设计、广告海报制作、短视频封面生成等领域表现领先，客户包括知名品牌与大型广告公司，用户粘性极高。"
+    },
+    {
+      "id": "image_10",
+      "type": "image",
+      "alt": "特色策略",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/l7aot7hsrkutzf74az93e3bvzvpg8g1o20251210180659151.png",
+      "content": "alt:特色策略, src:https://sop-cdn.dingcloud.com/aigui/file/l7aot7hsrkutzf74az93e3bvzvpg8g1o20251210180659151.png"
+    },
+    {
+      "id": "h4_11",
+      "type": "h4",
+      "text": "特色策略",
+      "content": "特色策略"
+    },
+    {
+      "id": "paragraph_27",
+      "type": "paragraph",
+      "text": "推出“Creative Cloud AI Pack”订阅包，整合多款AI工具；与高校合作开展AI设计教育课程；建立原创内容验证机制，增强用户信任。",
+      "content": "推出“Creative Cloud AI Pack”订阅包，整合多款AI工具；与高校合作开展AI设计教育课程；建立原创内容验证机制，增强用户信任。"
+    },
+    {
+      "id": "chart_4",
+      "type": "chart",
+      "chart_type": "grouped_line",
+      "title": "年销售额（亿）",
+      "headers": [
+        "年度",
+        "年销售额（亿）"
+      ],
+      "rows": [
+        [
+          "2022",
+          "1.8（亿）"
+        ],
+        [
+          "2023",
+          "3.2（亿）"
+        ],
+        [
+          "2024",
+          "5.6（亿）"
+        ]
+      ],
+      "content": "| 年度 | 年销售额（亿） |\n|------|----------|\n| 2022 | 1.8（亿） |\n| 2023 | 3.2（亿） |\n| 2024 | 5.6（亿） |"
+    },
+    {
+      "id": "chart_5",
+      "type": "chart",
+      "chart_type": "bar",
+      "title": "年销售额增长率%",
+      "headers": [
+        "年度",
+        "增长率"
+      ],
+      "rows": [
+        [
+          "2022",
+          "150%"
+        ],
+        [
+          "2023",
+          "120%"
+        ],
+        [
+          "2024",
+          "75%"
+        ]
+      ],
+      "content": "| 年度 | 增长率 |\n|------|----------|\n| 2022 | 150% |\n| 2023 | 120% |\n| 2024 | 75% |"
+    },
+    {
+      "id": "chart_6",
+      "type": "chart",
+      "chart_type": "donut_chart",
+      "title": "高端设计服务细分市场占比",
+      "headers": [
+        "类型",
+        "占比"
+      ],
+      "rows": [
+        [
+          "高端设计服务细分市场",
+          "50%"
+        ],
+        [
+          "其他产品",
+          "50%"
+        ]
+      ],
+      "content": "| 类型 | 占比 |\n|------|------|\n| 高端设计服务细分市场 | 50% |\n| 其他产品 | 50% |"
+    },
+    {
+      "id": "hr_6",
+      "type": "hr"
+    },
+    {
+      "id": "h3_14",
+      "type": "h3",
+      "text": "📊 **3.4 头部对象分析-GitHub Copilot Studio**",
+      "content": "📊 **3.4 头部对象分析-GitHub Copilot Studio**"
+    },
+    {
+      "id": "h5_5",
+      "type": "h5",
+      "text": "市场定位",
+      "content": "市场定位"
+    },
+    {
+      "id": "paragraph_28",
+      "type": "paragraph",
+      "text": "面向开发者与软件工程团队，致力于将自然语言转化为可运行的前端代码，实现“写代码像说话一样简单”，提升开发效率。",
+      "content": "面向开发者与软件工程团队，致力于将自然语言转化为可运行的前端代码，实现“写代码像说话一样简单”，提升开发效率。"
+    },
+    {
+      "id": "h5_6",
+      "type": "h5",
+      "text": "核心竞争力",
+      "content": "核心竞争力"
+    },
+    {
+      "id": "paragraph_29",
+      "type": "paragraph",
+      "text": "深度集成于GitHub生态系统，支持上下文感知代码补全；具备真实项目级代码生成能力，输出结构规范、注释完整；支持多种框架（React、Vue、Next.js等）自动适配。",
+      "content": "深度集成于GitHub生态系统，支持上下文感知代码补全；具备真实项目级代码生成能力，输出结构规范、注释完整；支持多种框架（React、Vue、Next.js等）自动适配。"
+    },
+    {
+      "id": "h5_7",
+      "type": "h5",
+      "text": "细分市场表现",
+      "content": "细分市场表现"
+    },
+    {
+      "id": "paragraph_30",
+      "type": "paragraph",
+      "text": "在企业内部工具开发、后台管理系统、API接口封装等场景中广泛应用，尤其受到中大型科技公司青睐。",
+      "content": "在企业内部工具开发、后台管理系统、API接口封装等场景中广泛应用，尤其受到中大型科技公司青睐。"
+    },
+    {
+      "id": "h5_8",
+      "type": "h5",
+      "text": "特色策略",
+      "content": "特色策略"
+    },
+    {
+      "id": "paragraph_31",
+      "type": "paragraph",
+      "text": "推出“AI Code Sprint”限时挑战赛激发开发者参与；提供企业版私有模型部署选项；开放SDK供第三方平台集成。",
+      "content": "推出“AI Code Sprint”限时挑战赛激发开发者参与；提供企业版私有模型部署选项；开放SDK供第三方平台集成。"
+    },
+    {
+      "id": "chart_7",
+      "type": "chart",
+      "chart_type": "bar",
+      "title": "年销售额（亿）",
+      "headers": [
+        "年度",
+        "年销售额（亿）"
+      ],
+      "rows": [
+        [
+          "2022",
+          "1.0（亿）"
+        ],
+        [
+          "2023",
+          "2.4（亿）"
+        ],
+        [
+          "2024",
+          "4.5（亿）"
+        ]
+      ],
+      "content": "| 年度 | 年销售额（亿） |\n|------|----------|\n| 2022 | 1.0（亿） |\n| 2023 | 2.4（亿） |\n| 2024 | 4.5（亿） |"
+    },
+    {
+      "id": "chart_8",
+      "type": "chart",
+      "chart_type": "bar",
+      "title": "年销售额增长率%",
+      "headers": [
+        "年度",
+        "增长率"
+      ],
+      "rows": [
+        [
+          "2022",
+          "140%"
+        ],
+        [
+          "2023",
+          "140%"
+        ],
+        [
+          "2024",
+          "87%"
+        ]
+      ],
+      "content": "| 年度 | 增长率 |\n|------|----------|\n| 2022 | 140% |\n| 2023 | 140% |\n| 2024 | 87% |"
+    },
+    {
+      "id": "chart_9",
+      "type": "chart",
+      "chart_type": "pie",
+      "title": "高级开发服务细分市场占比",
+      "headers": [
+        "类型",
+        "占比"
+      ],
+      "rows": [
+        [
+          "高级开发服务细分市场",
+          "60%"
+        ],
+        [
+          "其他产品",
+          "40%"
+        ]
+      ],
+      "content": "| 类型 | 占比 |\n|------|------|\n| 高级开发服务细分市场 | 60% |\n| 其他产品 | 40% |"
+    },
+    {
+      "id": "hr_7",
+      "type": "hr"
+    },
+    {
+      "id": "h2_5",
+      "type": "h2",
+      "text": "04",
+      "content": "04"
+    },
+    {
+      "id": "h3_15",
+      "type": "h3",
+      "text": "驱动因素与未来趋势",
+      "content": "驱动因素与未来趋势"
+    },
+    {
+      "id": "paragraph_32",
+      "type": "paragraph",
+      "text": "AIGUI头部平台竞争将聚焦生成质量、工程化能力与生态整合，推动行业向高可用、全链路智能化演进。",
+      "content": "AIGUI头部平台竞争将聚焦生成质量、工程化能力与生态整合，推动行业向高可用、全链路智能化演进。"
+    },
+    {
+      "id": "image_11",
+      "type": "image",
+      "alt": "企业Logo",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/qsrkpl6qxax26wuvhui761rejdh0um7r20251211083600259.png",
+      "content": "alt:企业Logo, src:https://sop-cdn.dingcloud.com/aigui/file/qsrkpl6qxax26wuvhui761rejdh0um7r20251211083600259.png"
+    },
+    {
+      "id": "h5_9",
+      "type": "h5",
+      "text": "**4.1 驱动因素**",
+      "content": "**4.1 驱动因素**"
+    },
+    {
+      "id": "ul_1",
+      "type": "ul",
+      "items": [
+        "政策上，国家大力推动AI+产业融合，出台多项扶持政策，鼓励AI工具在研发、设计等环节的应用。技术方面，大模型推理效率提升、边缘计算普及，使AIGUI可实时运行于本地设备。用户需求层面，企业面临人力成本上升与交付周期缩短的双重压力，亟需通过AI降低开发门槛，提高产出效率。Figma AI借助生态优势抢占先机；Adobe Firefly凭借版权保障赢得专业用户信任；GitHub Copilot Studio抓住开发者刚需，均受益于此。"
+      ],
+      "list_type": "ul",
+      "content": "政策上，国家大力推动AI+产业融合，出台多项扶持政策，鼓励AI工具在研发、设计等环节的应用。技术方面，大模型推理效率提升、边缘计算普及，使AIGUI可实时运行于本地设备。用户需求层面，企业面临人力成本上升与交付周期缩短的双重压力，亟需通过AI降低开发门槛，提高产出效率。Figma AI借助生态优势抢占先机；Adobe Firefly凭借版权保障赢得专业用户信任；GitHub Copilot Studio抓住开发者刚需，均受益于此。"
+    },
+    {
+      "id": "h5_10",
+      "type": "h5",
+      "text": "**4.2 未来趋势展望**",
+      "content": "**4.2 未来趋势展望**"
+    },
+    {
+      "id": "ul_2",
+      "type": "ul",
+      "items": [
+        "价格趋势：高端企业级服务定价上浮，体现高价值；轻量级个人版趋于免费或极低门槛，扩大用户基数。",
+        "技术趋势：生成结果将更接近真实开发标准，支持代码可执行性校验、错误自动修复；多模态交互升级，支持语音+手势+文本混合输入。",
+        "场景趋势：向政务系统、医疗健康、智能制造等高安全性领域渗透。在政务中实现电子表单自动生成；医疗中辅助医生设计患者随访界面；制造中用于工业控制面板可视化设计，推动跨行业深度融合。"
+      ],
+      "list_type": "ul",
+      "content": "价格趋势：高端企业级服务定价上浮，体现高价值；轻量级个人版趋于免费或极低门槛，扩大用户基数。\n技术趋势：生成结果将更接近真实开发标准，支持代码可执行性校验、错误自动修复；多模态交互升级，支持语音+手势+文本混合输入。\n场景趋势：向政务系统、医疗健康、智能制造等高安全性领域渗透。在政务中实现电子表单自动生成；医疗中辅助医生设计患者随访界面；制造中用于工业控制面板可视化设计，推动跨行业深度融合。"
+    },
+    {
+      "id": "hr_8",
+      "type": "hr"
+    },
+    {
+      "id": "h2_6",
+      "type": "h2",
+      "text": "05",
+      "content": "05"
+    },
+    {
+      "id": "h3_16",
+      "type": "h3",
+      "text": "报告总结",
+      "content": "报告总结"
+    },
+    {
+      "id": "paragraph_33",
+      "type": "paragraph",
+      "text": "AIGUI多强争霸，智能生成重塑人机交互边界。",
+      "content": "AIGUI多强争霸，智能生成重塑人机交互边界。"
+    },
+    {
+      "id": "image_12",
+      "type": "image",
+      "alt": "头像",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/smllkz6iecw3nlx0uuuw2t62sdktf7ks20251211081623362.png",
+      "content": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/smllkz6iecw3nlx0uuuw2t62sdktf7ks20251211081623362.png"
+    },
+    {
+      "id": "paragraph_34",
+      "type": "paragraph",
+      "text": "📌 AIGUI产品正处于爆发前夜，技术突破与市场需求共振，市场规模高速增长，具备巨大发展潜力。",
+      "content": "📌 AIGUI产品正处于爆发前夜，技术突破与市场需求共振，市场规模高速增长，具备巨大发展潜力。"
+    },
+    {
+      "id": "image_13",
+      "type": "image",
+      "alt": "头像",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/au8q5h5i7ji50d5uhs9jkx3gkyz3w12x20251211081733338.png",
+      "content": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/au8q5h5i7ji50d5uhs9jkx3gkyz3w12x20251211081733338.png"
+    },
+    {
+      "id": "paragraph_35",
+      "type": "paragraph",
+      "text": "📌 以Figma AI、Adobe Firefly、GitHub Copilot Studio为代表的头部平台各具优势，市场呈现多元共治格局，竞争焦点逐步从功能比拼转向生态整合与工程化能力。",
+      "content": "📌 以Figma AI、Adobe Firefly、GitHub Copilot Studio为代表的头部平台各具优势，市场呈现多元共治格局，竞争焦点逐步从功能比拼转向生态整合与工程化能力。"
+    },
+    {
+      "id": "image_14",
+      "type": "image",
+      "alt": "头像",
+      "src": "https://sop-cdn.dingcloud.com/aigui/file/7akzajqn4c3431cwyq4xk8k6svni34v720251211081825024.png",
+      "content": "alt:头像, src:https://sop-cdn.dingcloud.com/aigui/file/7akzajqn4c3431cwyq4xk8k6svni34v720251211081825024.png"
+    },
+    {
+      "id": "paragraph_36",
+      "type": "paragraph",
+      "text": "📌 未来，在政策支持、技术演进与场景深化共同作用下，AIGUI将在生成质量、跨平台能力与安全合规方面持续突破，有望成为下一代数字产品构建的核心基础设施。",
+      "content": "📌 未来，在政策支持、技术演进与场景深化共同作用下，AIGUI将在生成质量、跨平台能力与安全合规方面持续突破，有望成为下一代数字产品构建的核心基础设施。"
+    }
+  ]
+}

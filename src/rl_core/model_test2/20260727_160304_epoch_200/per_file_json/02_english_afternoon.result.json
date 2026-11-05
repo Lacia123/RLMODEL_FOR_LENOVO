@@ -1,0 +1,348 @@
+{
+  "file": "02_english_afternoon.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\schedule\\02_english_afternoon.md",
+  "block_count": 3,
+  "step_count": 14,
+  "total_reward": 55.5,
+  "avg_reward": 3.9642857142857144,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 20.5,
+      "avg_reward": 5.125,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "大学英语 · 口语工作室",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:14:00 - 15:30, href:https://example.com/schedule/1400-1530",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "14:00 - 15:30",
+          "element_href": "https://example.com/schedule/1400-1530",
+          "action": 6,
+          "pred_label": "primaryAction",
+          "confidence": 0.9993047714233398,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "语言中心 210 教室",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 1.0,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "Harper 老师",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 1.0,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 4.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "confirmableCard",
+      "step_count": 4,
+      "total_reward": 20.5,
+      "avg_reward": 5.125,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "写作诊所 · 答疑时段",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:16:00 - 16:45, href:https://example.com/schedule/1600-1645",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "16:00 - 16:45",
+          "element_href": "https://example.com/schedule/1600-1645",
+          "action": 6,
+          "pred_label": "primaryAction",
+          "confidence": 0.9993047714233398,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "线上 · Teams A 房间",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "tag",
+          "confidence": 1.0,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "辅导老师 Megan",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "body",
+          "confidence": 1.0,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 4.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "heading_body_cta_panel"
+    },
+    {
+      "card_type": "heroCard",
+      "step_count": 6,
+      "total_reward": 14.5,
+      "avg_reward": 2.4166666666666665,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "metrics",
+          "confidence": 0.9999995231628418,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "1 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "metrics",
+          "confidence": 0.9999897480010986,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:雅思话题卡合集, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "雅思话题卡合集",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "action": 4,
+          "pred_label": "metrics",
+          "confidence": 0.9999805688858032,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**今日练习题组**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "metrics",
+          "confidence": 0.9999997615814209,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:雅思话题卡, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "雅思话题卡",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1",
+          "action": 6,
+          "pred_label": "cta_primary",
+          "confidence": 0.999376118183136,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "820KB · Harper 老师已共享",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "metrics",
+          "confidence": 0.9997642636299133,
+          "reward": 2.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": -1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 0.9173728813559322,
+      "md_cut_reason": "weighted_signals"
+    }
+  ],
+  "labeled_md": "<layout:row>\n<confirmableCard>\n  <title>大学英语 · 口语工作室</title>\n  <primaryAction href=\"https://example.com/schedule/1400-1530\">14:00 - 15:30</primaryAction>\n  <tag>语言中心 210 教室</tag>\n  <body>Harper 老师</body>\n</confirmableCard>\n\n<confirmableCard>\n  <title>写作诊所 · 答疑时段</title>\n  <primaryAction href=\"https://example.com/schedule/1600-1645\">16:00 - 16:45</primaryAction>\n  <tag>线上 · Teams A 房间</tag>\n  <body>辅导老师 Megan</body>\n</confirmableCard>\n</layout:row>\n\n\n<heroCard>\n  <metrics>相关文件</metrics>\n  <metrics>1 个相关文件</metrics>\n  <metrics>alt:雅思话题卡合集, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&amp;title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1</metrics>\n  <metrics>**今日练习题组**</metrics>\n  <cta_primary href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&amp;title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1\">雅思话题卡</cta_primary>\n  <metrics>820KB · Harper 老师已共享</metrics>\n</heroCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <layout:row>\n    <confirmableCard>\n      <title>大学英语 · 口语工作室</title>\n      <primaryAction href=\"https://example.com/schedule/1400-1530\">14:00 - 15:30</primaryAction>\n      <tag>语言中心 210 教室</tag>\n      <body>Harper 老师</body>\n    </confirmableCard>\n\n    <confirmableCard>\n      <title>写作诊所 · 答疑时段</title>\n      <primaryAction href=\"https://example.com/schedule/1600-1645\">16:00 - 16:45</primaryAction>\n      <tag>线上 · Teams A 房间</tag>\n      <body>辅导老师 Megan</body>\n    </confirmableCard>\n    </layout:row>\n\n    <heroCard>\n      <metrics>相关文件</metrics>\n      <metrics>1 个相关文件</metrics>\n      <metrics>alt:雅思话题卡合集, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&amp;title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1</metrics>\n      <metrics>**今日练习题组**</metrics>\n      <cta_primary href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F雅思话题卡.docx&amp;title=%E9%9B%85%E6%80%9D%E8%AF%9D%E9%A2%98%E5%8D%A1\">雅思话题卡</cta_primary>\n      <metrics>820KB · Harper 老师已共享</metrics>\n    </heroCard>\n\n  </layout:column>\n</layout:root>\n"
+}

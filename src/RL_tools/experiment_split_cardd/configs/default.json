@@ -1,0 +1,8 @@
+{
+  "len_tol": 100,
+  "repeat_min_len": 3,
+  "repeat_max_len": 15,
+  "xml_dir": "data/raw",
+  "records_dir": "data/records",
+  "model_prefix": "models/boundary_lr"
+}

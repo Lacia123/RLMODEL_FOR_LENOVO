@@ -1,0 +1,32 @@
+{
+  "model_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\src\\rl_core\\Model\\20260727_160304\\model2_epoch_200.pth",
+  "num_element_types": 23,
+  "num_card_types": 19,
+  "max_labels": 9,
+  "dim_num": 2,
+  "dim_binary": 10,
+  "dim_struct": 10,
+  "dim_ctx_num": 4,
+  "dim_ctx_type": 23,
+  "cards": {
+    "bannerImagePanel": 2,
+    "commonStyleList": 4,
+    "commonStyleListItemRow": 3,
+    "commonStyleServiceList": 4,
+    "commonStyleServiceListCompact": 4,
+    "commonStyleServiceListDesc": 3,
+    "confirmableCard": 7,
+    "contentDisplayCard": 9,
+    "heroCard": 8,
+    "label": 1,
+    "labelLink": 1,
+    "layeredActionCard": 7,
+    "multiActionCard": 6,
+    "pairedImageTextCard": 9,
+    "summaryCard": 9,
+    "table_commonStyle": 2,
+    "textCard": 4,
+    "textCenterCard": 3,
+    "titleCenterCard": 2
+  }
+}

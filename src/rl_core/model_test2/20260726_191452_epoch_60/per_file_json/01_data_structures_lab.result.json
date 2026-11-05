@@ -1,0 +1,895 @@
+{
+  "file": "01_data_structures_lab.md",
+  "file_path": "c:\\songql\\songql2\\Lenovo_rlmodel\\data\\train_all\\session_menu\\01_data_structures_lab.md",
+  "block_count": 6,
+  "step_count": 30,
+  "total_reward": 86.5,
+  "avg_reward": 2.8833333333333333,
+  "illegal_repeat_rate": 0.0,
+  "type_mismatch_rate": 0.0,
+  "skipped_blocks": 0,
+  "blocks": [
+    {
+      "card_type": "textCard",
+      "step_count": 2,
+      "total_reward": 7.5,
+      "avg_reward": 3.75,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h1",
+          "element_text": "0321 数据结构实验课",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_title",
+          "confidence": 0.9999998807907104,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "实验楼 B2-03 · 李伟老师",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_subtitle",
+          "confidence": 1.0,
+          "reward": 2.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 0,
+      "md_cut_score": 6.9,
+      "md_cut_reason": "heading_with_fact_line"
+    },
+    {
+      "card_type": "contentDisplayCard",
+      "step_count": 15,
+      "total_reward": 23.5,
+      "avg_reward": 1.5666666666666667,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 6,
+          "pred_label": "price",
+          "confidence": 0.9901275634765625,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "5 个相关文件",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 4,
+          "pred_label": "rating",
+          "confidence": 0.9786489605903625,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:链表热身, src:https://placehold.co/800x600.png?text=training-image, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "链表热身",
+          "element_label": "",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "action": 0,
+          "pred_label": "image",
+          "confidence": 0.8843564391136169,
+          "reward": 6.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "url",
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "focus_paragraph",
+          "element_text": "**今日实验起步材料**",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 5,
+          "pred_label": "location",
+          "confidence": 0.8703905344009399,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 4,
+          "element_type": "film",
+          "element_text": "label:链表热身, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "链表热身",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB",
+          "action": 1,
+          "pred_label": "title",
+          "confidence": 0.9970138072967529,
+          "reward": -2.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 5,
+          "element_type": "paragraph",
+          "element_text": "6MB · 由李伟老师发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999909400939941,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 6,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.999968409538269,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 7,
+          "element_type": "film",
+          "element_text": "label:实验清单, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "实验清单",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9978547692298889,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 8,
+          "element_type": "paragraph",
+          "element_text": "助教小陈 20 分钟前发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999979734420776,
+          "reward": 0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "time",
+              "short"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 2.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 9,
+          "element_type": "icon",
+          "element_text": "📊",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999895095825195,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 10,
+          "element_type": "film",
+          "element_text": "label:运行耗时记录表, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F运行耗时记录表.xlsx&title=%E8%BF%90%E8%A1%8C%E8%80%97%E6%97%B6%E8%AE%B0%E5%BD%95%E8%A1%A8",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "运行耗时记录表",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F运行耗时记录表.xlsx&title=%E8%BF%90%E8%A1%8C%E8%80%97%E6%97%B6%E8%AE%B0%E5%BD%95%E8%A1%A8",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9980875849723816,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 11,
+          "element_type": "paragraph",
+          "element_text": "Maggie 3 月 20 日创建",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999953508377075,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 12,
+          "element_type": "icon",
+          "element_text": "📄",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999788999557495,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 13,
+          "element_type": "film",
+          "element_text": "label:常见指针错误, href:ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F常见指针错误.docx&title=%E5%B8%B8%E8%A7%81%E6%8C%87%E9%92%88%E9%94%99%E8%AF%AF",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "常见指针错误",
+          "element_href": "ding://navigate-internal?action=open_smart_doc&url=file%3A%2F%2F%2Fstorage%2Fdoc%2F常见指针错误.docx&title=%E5%B8%B8%E8%A7%81%E6%8C%87%E9%92%88%E9%94%99%E8%AF%AF",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.997713565826416,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [
+              "trend",
+              "long"
+            ],
+            "top": [
+              {
+                "label": "tableCard",
+                "score": 4.1
+              },
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "element_index": 14,
+          "element_type": "paragraph",
+          "element_text": "助教小陈 1 小时前发送",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 3,
+          "pred_label": "tags",
+          "confidence": 0.9999860525131226,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [
+              "short"
+            ],
+            "top": [
+              {
+                "label": "card:minimalistChartCard",
+                "score": 0.1
+              },
+              {
+                "label": "tableCard",
+                "score": 0.1
+              }
+            ]
+          }
+        }
+      ],
+      "block_index": 1,
+      "md_cut_score": 9.0,
+      "md_cut_reason": "image_with_entity_metadata"
+    },
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 10.5,
+      "avg_reward": 3.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "课堂转写",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "paragraph",
+          "element_text": "现场编码要点：单链表与双链表、哨兵节点，以及 O(1) 插入仍需仔细维护指针。",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9999557733535767,
+          "reward": 3.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "button",
+          "element_text": "label:查看 AI 摘要, href:https://example.com/ai/summary",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "查看 AI 摘要",
+          "element_href": "https://example.com/ai/summary",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 1.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 2,
+      "md_cut_score": 0.9173553719008265,
+      "md_cut_reason": "weighted_signals"
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 3,
+      "total_reward": 13.5,
+      "avg_reward": 4.5,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "智能相机",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:白板指针示意图, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/smart-camera",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "白板指针示意图",
+          "element_label": "",
+          "element_href": "https://example.com/smart-camera",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9999995231628418,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "6 张图片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 3.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 1.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 3,
+      "md_cut_score": 7.8,
+      "md_cut_reason": "compact_visual_summary"
+    },
+    {
+      "card_type": "summaryCard",
+      "step_count": 4,
+      "total_reward": 20.0,
+      "avg_reward": 5.0,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "知识卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 0,
+          "pred_label": "title",
+          "confidence": 1.0,
+          "reward": 5.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "image",
+          "element_text": "alt:哨兵节点模式, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/knowledge/sentinel-node",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "哨兵节点模式",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/sentinel-node",
+          "action": 7,
+          "pred_label": "backgroundImage",
+          "confidence": 0.9999984502792358,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "image",
+          "element_text": "alt:摊销代价直觉, src:https://placehold.co/800x600.png?text=training-image, href:https://example.com/knowledge/amortized-cost",
+          "element_src": "https://placehold.co/800x600.png?text=training-image",
+          "element_alt": "摊销代价直觉",
+          "element_label": "",
+          "element_href": "https://example.com/knowledge/amortized-cost",
+          "action": 5,
+          "pred_label": "preview",
+          "confidence": 0.9998492002487183,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 3,
+          "element_type": "paragraph",
+          "element_text": "已生成 8 张卡片",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text",
+          "confidence": 1.0,
+          "reward": 4.0,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 4,
+      "md_cut_score": 7.8,
+      "md_cut_reason": "compact_visual_summary"
+    },
+    {
+      "card_type": "textCenterCard",
+      "step_count": 3,
+      "total_reward": 11.5,
+      "avg_reward": 3.8333333333333335,
+      "illegal_repeat_steps": 0,
+      "type_mismatch_steps": 0,
+      "steps": [
+        {
+          "element_index": 0,
+          "element_type": "h2",
+          "element_text": "随堂测验",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 1,
+          "pred_label": "text_title",
+          "confidence": 1.0,
+          "reward": 5.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 1,
+          "element_type": "button",
+          "element_text": "label:开始 5 题检查点, href:https://example.com/quiz/ds-lab-0321",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "开始 5 题检查点",
+          "element_href": "https://example.com/quiz/ds-lab-0321",
+          "action": 0,
+          "pred_label": "text_subtitle",
+          "confidence": 0.9997990727424622,
+          "reward": -0.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": false,
+          "episode_reward_addon": 0.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        },
+        {
+          "element_index": 2,
+          "element_type": "paragraph",
+          "element_text": "预计 4 分钟",
+          "element_src": "",
+          "element_alt": "",
+          "element_label": "",
+          "element_href": "",
+          "action": 2,
+          "pred_label": "text_text",
+          "confidence": 1.0,
+          "reward": 6.5,
+          "is_illegal_repeat": false,
+          "is_type_mismatch": false,
+          "done": true,
+          "episode_reward_addon": 2.0,
+          "prior_debug": {
+            "features": [],
+            "top": []
+          }
+        }
+      ],
+      "block_index": 5,
+      "md_cut_score": 0.9173553719008265,
+      "md_cut_reason": "weighted_signals"
+    }
+  ],
+  "labeled_md": "<textCard>\n  <text_title>0321 数据结构实验课</text_title>\n  <text_subtitle>实验楼 B2-03 · 李伟老师</text_subtitle>\n</textCard>\n\n<contentDisplayCard>\n  <price>相关文件</price>\n  <rating>5 个相关文件</rating>\n  <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\"></image>\n  <location>**今日实验起步材料**</location>\n  <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\">链表热身</title>\n  <tags>6MB · 由李伟老师发送</tags>\n  <tags>📄</tags>\n  <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&amp;title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95\">实验清单</tags>\n  <tags>助教小陈 20 分钟前发送</tags>\n  <tags>📊</tags>\n  <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F运行耗时记录表.xlsx&amp;title=%E8%BF%90%E8%A1%8C%E8%80%97%E6%97%B6%E8%AE%B0%E5%BD%95%E8%A1%A8\">运行耗时记录表</tags>\n  <tags>Maggie 3 月 20 日创建</tags>\n  <tags>📄</tags>\n  <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F常见指针错误.docx&amp;title=%E5%B8%B8%E8%A7%81%E6%8C%87%E9%92%88%E9%94%99%E8%AF%AF\">常见指针错误</tags>\n  <tags>助教小陈 1 小时前发送</tags>\n</contentDisplayCard>\n\n<textCenterCard>\n  <text_title>课堂转写</text_title>\n  <text_subtitle>现场编码要点：单链表与双链表、哨兵节点，以及 O(1) 插入仍需仔细维护指针。</text_subtitle>\n  <text_text>label:查看 AI 摘要, href:https://example.com/ai/summary</text_text>\n</textCenterCard>\n\n<layout:row>\n<summaryCard>\n  <title>智能相机</title>\n  <backgroundImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/smart-camera\"></backgroundImage>\n  <text>6 张图片</text>\n</summaryCard>\n\n<summaryCard>\n  <title>知识卡片</title>\n  <backgroundImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/knowledge/sentinel-node\"></backgroundImage>\n  <preview src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/knowledge/amortized-cost\"></preview>\n  <text>已生成 8 张卡片</text>\n</summaryCard>\n</layout:row>\n\n\n<textCenterCard>\n  <text_title>随堂测验</text_title>\n  <text_subtitle>label:开始 5 题检查点, href:https://example.com/quiz/ds-lab-0321</text_subtitle>\n  <text_text>预计 4 分钟</text_text>\n</textCenterCard>\n",
+  "psuip_text": "<layout:root>\n  <layout:column alignItems=\"stretch\">\n\n    <textCard>\n      <text_title>0321 数据结构实验课</text_title>\n      <text_subtitle>实验楼 B2-03 · 李伟老师</text_subtitle>\n    </textCard>\n\n    <contentDisplayCard>\n      <price>相关文件</price>\n      <rating>5 个相关文件</rating>\n      <image src=\"https://placehold.co/800x600.png?text=training-image\" href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\"></image>\n      <location>**今日实验起步材料**</location>\n      <title href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F链表热身.pptx&amp;title=%E9%93%BE%E8%A1%A8%E7%83%AD%E8%BA%AB\">链表热身</title>\n      <tags>6MB · 由李伟老师发送</tags>\n      <tags>📄</tags>\n      <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F实验清单.pdf&amp;title=%E5%AE%9E%E9%AA%8C%E6%B8%85%E5%8D%95\">实验清单</tags>\n      <tags>助教小陈 20 分钟前发送</tags>\n      <tags>📊</tags>\n      <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F运行耗时记录表.xlsx&amp;title=%E8%BF%90%E8%A1%8C%E8%80%97%E6%97%B6%E8%AE%B0%E5%BD%95%E8%A1%A8\">运行耗时记录表</tags>\n      <tags>Maggie 3 月 20 日创建</tags>\n      <tags>📄</tags>\n      <tags href=\"ding://navigate-internal?action=open_smart_doc&amp;url=file%3A%2F%2F%2Fstorage%2Fdoc%2F常见指针错误.docx&amp;title=%E5%B8%B8%E8%A7%81%E6%8C%87%E9%92%88%E9%94%99%E8%AF%AF\">常见指针错误</tags>\n      <tags>助教小陈 1 小时前发送</tags>\n    </contentDisplayCard>\n\n    <textCenterCard>\n      <text_title>课堂转写</text_title>\n      <text_subtitle>现场编码要点：单链表与双链表、哨兵节点，以及 O(1) 插入仍需仔细维护指针。</text_subtitle>\n      <text_text>label:查看 AI 摘要, href:https://example.com/ai/summary</text_text>\n    </textCenterCard>\n\n    <layout:row>\n    <summaryCard>\n      <title>智能相机</title>\n      <backgroundImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/smart-camera\"></backgroundImage>\n      <text>6 张图片</text>\n    </summaryCard>\n\n    <summaryCard>\n      <title>知识卡片</title>\n      <backgroundImage src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/knowledge/sentinel-node\"></backgroundImage>\n      <preview src=\"https://placehold.co/800x600.png?text=training-image\" href=\"https://example.com/knowledge/amortized-cost\"></preview>\n      <text>已生成 8 张卡片</text>\n    </summaryCard>\n    </layout:row>\n\n    <textCenterCard>\n      <text_title>随堂测验</text_title>\n      <text_subtitle>label:开始 5 题检查点, href:https://example.com/quiz/ds-lab-0321</text_subtitle>\n      <text_text>预计 4 分钟</text_text>\n    </textCenterCard>\n\n  </layout:column>\n</layout:root>\n"
+}
